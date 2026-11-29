@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T18:21:53+00:00",
+ "generated_at": "2026-11-29T18:48:32+00:00",
  "sources": {
   "rmli": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "tca": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "lib-emmaclark": {
    "ok": true,
-   "count": 2
+   "count": 0
   },
   "lib-longbeach": {
    "ok": true,
@@ -147,7 +147,7 @@
   },
   "lib-quogue": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "lib-southcountry": {
    "ok": true,
@@ -251,7 +251,7 @@
   },
   "lib-northbellmore": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "lib-plainedge": {
    "ok": true,
@@ -295,7 +295,7 @@
   },
   "sofo": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "li-museum": {
    "ok": true,
@@ -329,44 +329,6 @@
  },
  "events": [
   {
-   "source_id": "lib-quogue",
-   "source_uid": "49049@2026-11-28T19:00:00+00:00",
-   "title": "3D Printing Innovators",
-   "start": "2026-11-28T19:00:00+00:00",
-   "end": "2026-11-28T19:45:00+00:00",
-   "all_day": false,
-   "category": "makers",
-   "location": {
-    "name": "Quogue Library",
-    "address": "Quogue Library, Quogue, NY",
-    "lat": 40.8189844,
-    "lon": -72.5993501
-   },
-   "url": "https://quogue.librarycalendar.com/event/3d-printing-innovators-49049",
-   "description": "3D printing fun for everyone! Bring the whole family to this all-ages, beginner-friendly workshop. You will learn how 3D printing works to design a unique project. Because 3D prints take time to create, your finished items will be ready for pickup within two weeks.",
-   "source_name": "Quogue Library",
-   "id": "724c4e72a8f3dad8"
-  },
-  {
-   "source_id": "lib-quogue",
-   "source_uid": "39797@2026-11-28T23:00:00+00:00",
-   "title": "Dungeons and Dragons",
-   "start": "2026-11-28T23:00:00+00:00",
-   "end": "2026-11-29T01:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Quogue Library",
-    "address": "Quogue Library, Quogue, NY",
-    "lat": 40.8189844,
-    "lon": -72.5993501
-   },
-   "url": "https://quogue.librarycalendar.com/event/dungeons-and-dragons-39797",
-   "description": "Quogue Library's very own Dungeon Master, Stephen Jordan invites D&D newbies and experts to join the club! Use a pre-made character or make your own. Zoom link will be emailed to all registrants 24 hours prior to program.",
-   "source_name": "Quogue Library",
-   "id": "7ff8f675efbe0658"
-  },
-  {
    "source_id": "lib-gardencity",
    "source_uid": "LibCal-21254-17908409@2026-11-28T12:00:00-05:00",
    "title": "Edward Sierra lecture \"Silent Submarine Service: History & Recollections of a Navy Veteran\"",
@@ -384,63 +346,6 @@
    "description": "“Torpedo in the Water!” Edward A. Sierra vividly remembers hearing those terrifying words loudly come across the speakers while submerged aboard a nuclear-powered fast attack submarine in the Mediterranean Sea. Ed joined the United States Navy at age 17, having just graduated from High School in Medford, NY. Upon completion of an intense two-year Naval training program, Ed reported to the Electrical Division onboard the U.S.S. Billfish SSN-676. In this talk he reviews early submarine history and",
    "source_name": "Garden City Public Library",
    "id": "36d3bf8fda13858a"
-  },
-  {
-   "source_id": "lib-emmaclark",
-   "source_uid": "61439@2026-11-28T17:00:00+00:00",
-   "title": "Monster of the Week: A Tabletop RPG",
-   "start": "2026-11-28T17:00:00+00:00",
-   "end": "2026-11-28T19:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Emma S. Clark Memorial Library",
-    "address": "Emma S. Clark Memorial Library, Setauket, NY",
-    "lat": 40.9448735,
-    "lon": -73.1119697
-   },
-   "url": "https://emmaclark.librarycalendar.com/event/monster-week-tabletop-rpg-61439",
-   "description": "Monster enthusiasts unite for this tabletop roleplaying game about a secret team of heroes protecting the modern world from monsters. The players will have to solve the mystery of the monster before they can defeat it. Led by Game Master (and Librarian) River. No prior experience necessary. Must be able to attend all 5 sessions, to keep a cohesive team.",
-   "source_name": "Emma S. Clark Memorial Library",
-   "id": "2512b3affabcbfae"
-  },
-  {
-   "source_id": "sofo",
-   "source_uid": "40466-1795824000-1795910399@sofo.org@2026-11-28",
-   "title": "SOFO’s Annual Thanksgiving Open House",
-   "start": "2026-11-28",
-   "end": "2026-11-28",
-   "all_day": true,
-   "category": "outdoors",
-   "location": {
-    "name": "SOFO",
-    "address": "",
-    "lat": 34.1023985,
-    "lon": -84.1399906
-   },
-   "url": "https://sofo.org/calendar/sofos-annual-thanksgiving-open-house/",
-   "description": "Free admission for all ages!",
-   "source_name": "South Fork Natural History Museum (SoFo)",
-   "id": "26e1d3c75d4bfce3"
-  },
-  {
-   "source_id": "rmli",
-   "source_uid": "10472-1795881600-1795896000@www.rmli.org@2026-11-28T16:00:00-05:00",
-   "title": "Sayville Village Holiday Fair - Toy Train Outreach",
-   "start": "2026-11-28T16:00:00-05:00",
-   "end": "2026-11-28T20:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Sayville",
-    "address": "Sayville, NY",
-    "lat": 40.745349,
-    "lon": -73.0885161
-   },
-   "url": "https://www.rmli.org/event/sayville_village_holiday_fair/",
-   "description": "",
-   "source_name": "Railroad Museum of Long Island",
-   "id": "2f23b0d398c89f48"
   },
   {
    "source_id": "li-museum",
@@ -482,7 +387,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "cd63c8d1-7c84-4d37-9c20-fa47d482074e@2026-11-29T06:00:00-05:00",
+   "source_uid": "e9307c4b-e586-47cf-a4ee-afb5470f2589@2026-11-29T06:00:00-05:00",
    "title": "Thanksgiving Weekend at the Cradle of Aviation Museum",
    "start": "2026-11-29T06:00:00-05:00",
    "end": "2026-11-29T06:00:01-05:00",
@@ -497,7 +402,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Spend Thanksgiving weekend at the Museum! Learn about NASA's Voyager spacecraft, enjoy a free hands-on craft activity, and take in a planetarium show.</b> Friday - Sunday, November 27 - 29 Museum Hours: 10 am - 5 pm Activity: 12 pm - 4 pm <b>Celebrating Voyager</b> This November, NASA's Voyager 1 reaches a remarkable milestone, traveling more than one light-day from Earth! Launched in 1977, Voyager 1 has traveled beyond our solar system into interstellar space and is now the most distant huma",
    "source_name": "Cradle of Aviation Museum",
-   "id": "b6f151c21f9c8945"
+   "id": "619e7bb16318af41"
   },
   {
    "source_id": "lib-levittown",
@@ -862,7 +767,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "c8050f14-383c-4da5-874e-2f043e749e6d@2026-12-05T10:00:00-05:00",
+   "source_uid": "36248d83-5d1b-467c-809c-f0ffb3e1eda7@2026-12-05T10:00:00-05:00",
    "title": "Festival of Games",
    "start": "2026-12-05T10:00:00-05:00",
    "end": "2026-12-06T10:00:00-05:00",
@@ -877,7 +782,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
    "source_name": "Cradle of Aviation Museum",
-   "id": "a268463fb7fcc392"
+   "id": "b31a9141acba0e5f"
   },
   {
    "source_id": "lib-goldcoast",
@@ -1755,7 +1660,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "a37dad9c-0699-4315-8ea9-ad4809b59d04@2026-12-18T17:30:00-05:00",
+   "source_uid": "4343cae8-f386-41a3-ba8b-93d12e0e6c5f@2026-12-18T17:30:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T17:30:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1770,7 +1675,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>5:30 pm – 7:00 pm</b> Activities & Meet the Grinch • More details to come <b>7:00 pm</b> Watch The Grinch (2018) Grab your hot chocolate and cookies (nut-free) and meet in the theater for The Grinch (2018)—where a grumpy green grouch tries to stop Christmas until Cindy-Lou ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "a7ffea14771e7156"
+   "id": "f0cab0566da6a303"
   },
   {
    "source_id": "lib-sachem",
@@ -2037,6 +1942,25 @@
    "description": "Magic: The Gathering Do you love playing the trading card game Magic: The Gathering? Or perhaps you'd like to learn how to play, or have an interest in role playing games or the fantasy genre. If that's the case, then this program is for you! Don't worry if you don't have cards, the library has cards for you to use. This program is for ages 12 & up.",
    "source_name": "Long Beach Public Library",
    "id": "6fad69e057e5f380"
+  },
+  {
+   "source_id": "lib-northbellmore",
+   "source_uid": "LibCal-20879-17620276@2026-12-28T12:00:00-05:00",
+   "title": "Under the Dome: A Planetarium Adventure Session 1",
+   "start": "2026-12-28T12:00:00-05:00",
+   "end": "2026-12-28T12:50:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "North Bellmore Public Library",
+    "address": "North Bellmore Public Library, North Bellmore, NY",
+    "lat": 40.6892935,
+    "lon": -73.5369169
+   },
+   "url": "https://northbellmorelibrary.libcal.com/event/17620276",
+   "description": "Ages Grades K-3 ONLY! Event Description Get ready for an out-of-this-world adventure! Join us Under the Dome for an exciting planetarium experience where we’ll explore the wonders of space, discover amazing celestial sights, and journey through the universe. *This event will be held at the Newbridge Road Elementary School Registration *Please be mindful of the grade limits, you will be removed if you are outside the grade limits NBPL registration begins on Monday, December 21st at 10 AM Out of D",
+   "source_name": "North Bellmore Public Library",
+   "id": "10b1c497e870774b"
   },
   {
    "source_id": "lib-northbellmore",
