@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:48:32+00:00",
+ "generated_at": "2026-11-30T23:34:24+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "cradle-of-aviation": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "lib-brentwood": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "lib-emmaclark": {
    "ok": true,
-   "count": 0
+   "count": 1
   },
   "lib-longbeach": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "lib-portjeff": {
    "ok": true,
-   "count": 7
+   "count": 8
   },
   "lib-massapequa": {
    "ok": true,
@@ -91,7 +91,7 @@
   },
   "lib-eastislip": {
    "ok": true,
-   "count": 7
+   "count": 8
   },
   "lib-babylon": {
    "ok": true,
@@ -206,8 +206,9 @@
    "count": 0
   },
   "lib-gardencity": {
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='gardencitypl.libcal.com', port=443): Read timed out. (read timeout=30)",
+   "count": 0
   },
   "lib-glencove": {
    "ok": true,
@@ -218,7 +219,8 @@
    "count": 0
   },
   "lib-hempstead": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='hempsteadlibrary.libcal.com', port=443): Read timed out. (read timeout=30)",
    "count": 0
   },
   "lib-hicksville": {
@@ -278,7 +280,8 @@
    "count": 0
   },
   "gov-hempstead": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='hempsteadny.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='hempsteadny.gov'",
    "count": 0
   },
   "gov-brookhaven": {
@@ -286,20 +289,23 @@
    "count": 0
   },
   "gov-smithtown": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.smithtownny.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.smithtow",
    "count": 0
   },
   "gov-babylon": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.townofbabylonny.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.town",
    "count": 0
   },
   "sofo": {
-   "ok": true,
+   "ok": false,
+   "error": "Found no components where exactly one is required: b''",
    "count": 0
   },
   "li-museum": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "old-westbury-gardens": {
    "ok": true,
@@ -328,82 +334,6 @@
   }
  },
  "events": [
-  {
-   "source_id": "lib-gardencity",
-   "source_uid": "LibCal-21254-17908409@2026-11-28T12:00:00-05:00",
-   "title": "Edward Sierra lecture \"Silent Submarine Service: History & Recollections of a Navy Veteran\"",
-   "start": "2026-11-28T12:00:00-05:00",
-   "end": "2026-11-28T13:30:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "Garden City Public Library",
-    "address": "Garden City Public Library, Garden City, NY",
-    "lat": 40.7237394,
-    "lon": -73.6392638
-   },
-   "url": "https://gardencitypl.libcal.com/event/17908409",
-   "description": "“Torpedo in the Water!” Edward A. Sierra vividly remembers hearing those terrifying words loudly come across the speakers while submerged aboard a nuclear-powered fast attack submarine in the Mediterranean Sea. Ed joined the United States Navy at age 17, having just graduated from High School in Medford, NY. Upon completion of an intense two-year Naval training program, Ed reported to the Electrical Division onboard the U.S.S. Billfish SSN-676. In this talk he reviews early submarine history and",
-   "source_name": "Garden City Public Library",
-   "id": "36d3bf8fda13858a"
-  },
-  {
-   "source_id": "li-museum",
-   "source_uid": "10000288-1795960800-1795968000@longislandmuseum.org@2026-11-29T14:00:00-05:00",
-   "title": "Dickens in the Carriage Museum",
-   "start": "2026-11-29T14:00:00-05:00",
-   "end": "2026-11-29T16:00:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "The Long Island Museum",
-    "address": "1200 Route 25A, Stony Brook, NY 11790",
-    "lat": 40.9302945,
-    "lon": -73.1151874
-   },
-   "url": "https://longislandmuseum.org/event/dickens-in-the-carriage-museum/2026-11-29/",
-   "description": "In celebration of the 30th Annual Charles Dickens Festival in Port Jefferson Village, stop by the Carriage Museum to meet roaming costumed street characters from the Dickensian era as they magically transform the galleries into London of a bygone century. Included with museum admission. In collaboration with the Port Jefferson Arts Council. Included with museum admission. No registration is required.",
-   "source_name": "The Long Island Museum",
-   "id": "479e6b102ee93625"
-  },
-  {
-   "source_id": "lib-portjeff",
-   "source_uid": "35240@2026-11-29T18:30:00+00:00",
-   "title": "Dungeons & Dragons",
-   "start": "2026-11-29T18:30:00+00:00",
-   "end": "2026-11-29T20:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Port Jefferson Free Library",
-    "address": "Port Jefferson Free Library, Port Jefferson, NY",
-    "lat": 40.9469225,
-    "lon": -73.0664401
-   },
-   "url": "https://portjeff.librarycalendar.com/event/dungeons-dragons-35240",
-   "description": "Journey on a side quest story. See Khan for help to build your character ahead of the program.",
-   "source_name": "Port Jefferson Free Library",
-   "id": "51cb4ef0dd173cb9"
-  },
-  {
-   "source_id": "cradle-of-aviation",
-   "source_uid": "e9307c4b-e586-47cf-a4ee-afb5470f2589@2026-11-29T06:00:00-05:00",
-   "title": "Thanksgiving Weekend at the Cradle of Aviation Museum",
-   "start": "2026-11-29T06:00:00-05:00",
-   "end": "2026-11-29T06:00:01-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "Cradle of Aviation Museum",
-    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
-    "lat": 40.7271175,
-    "lon": -73.6044605
-   },
-   "url": "https://www.cradleofaviation.org/",
-   "description": "<b>Spend Thanksgiving weekend at the Museum! Learn about NASA's Voyager spacecraft, enjoy a free hands-on craft activity, and take in a planetarium show.</b> Friday - Sunday, November 27 - 29 Museum Hours: 10 am - 5 pm Activity: 12 pm - 4 pm <b>Celebrating Voyager</b> This November, NASA's Voyager 1 reaches a remarkable milestone, traveling more than one light-day from Earth! Launched in 1977, Voyager 1 has traveled beyond our solar system into interstellar space and is now the most distant huma",
-   "source_name": "Cradle of Aviation Museum",
-   "id": "619e7bb16318af41"
-  },
   {
    "source_id": "lib-levittown",
    "source_uid": "36430@2026-11-30T22:30:00+00:00",
@@ -767,7 +697,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "36248d83-5d1b-467c-809c-f0ffb3e1eda7@2026-12-05T10:00:00-05:00",
+   "source_uid": "1740d2f3-647c-4848-886c-60eb031b29ce@2026-12-05T10:00:00-05:00",
    "title": "Festival of Games",
    "start": "2026-12-05T10:00:00-05:00",
    "end": "2026-12-06T10:00:00-05:00",
@@ -782,7 +712,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
    "source_name": "Cradle of Aviation Museum",
-   "id": "b31a9141acba0e5f"
+   "id": "58fba758fd647027"
   },
   {
    "source_id": "lib-goldcoast",
@@ -954,6 +884,25 @@
    "description": "Take a break from holiday prep and visit our two fall exhibitions: Enduring Heart: Native American Long Island and American Palette: LIMarts Members’ Exhibition; step back in time in our Carriage Museum, and enjoy mini pop-up Gilded Age carriage tours, and learn about New York in the age of opulence. Admission is free for all! No registration is required.",
    "source_name": "The Long Island Museum",
    "id": "17f4a50e6aabfa34"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "36431@2026-12-07T22:30:00+00:00",
+   "title": "Adult Program: Dungeons & Dragons",
+   "start": "2026-12-07T22:30:00+00:00",
+   "end": "2026-12-08T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/adult-program-dungeons-dragons-36431",
+   "description": "This program is a continuation from Sept - October.",
+   "source_name": "Levittown Public Library",
+   "id": "f3d510d36d4fb9cb"
   },
   {
    "source_id": "lib-brentwood",
@@ -1317,6 +1266,25 @@
    "id": "4551c4840838c416"
   },
   {
+   "source_id": "lib-emmaclark",
+   "source_uid": "66511@2026-12-12T16:00:00+00:00",
+   "title": "Musical Journey (Ages 4-7 yrs.) (RESCHEDULED)",
+   "start": "2026-12-12T16:00:00+00:00",
+   "end": "2026-12-12T16:45:00+00:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Emma S. Clark Memorial Library",
+    "address": "Emma S. Clark Memorial Library, Setauket, NY",
+    "lat": 40.9448735,
+    "lon": -73.1119697
+   },
+   "url": "https://emmaclark.librarycalendar.com/event/musical-journey-ages-4-7-yrs-rescheduled-66511",
+   "description": "Children will help bring The Polar Express to life using musical instruments! Join Healing with Music for a lively, hands-on experience that encourages creativity, listening, and teamwork.",
+   "source_name": "Emma S. Clark Memorial Library",
+   "id": "af724d68756993c4"
+  },
+  {
    "source_id": "rmli",
    "source_uid": "10511-1797071400-1797084000@www.rmli.org@2026-12-12T10:30:00-05:00",
    "title": "Open House with Santa at Greenport",
@@ -1660,7 +1628,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "4343cae8-f386-41a3-ba8b-93d12e0e6c5f@2026-12-18T17:30:00-05:00",
+   "source_uid": "0270e2c0-df2d-450e-b72c-c9e1891cfa20@2026-12-18T17:30:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T17:30:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1673,9 +1641,9 @@
     "lon": -73.6044605
    },
    "url": "https://www.cradleofaviation.org/",
-   "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>5:30 pm – 7:00 pm</b> Activities & Meet the Grinch • More details to come <b>7:00 pm</b> Watch The Grinch (2018) Grab your hot chocolate and cookies (nut-free) and meet in the theater for The Grinch (2018)—where a grumpy green grouch tries to stop Christmas until Cindy-Lou ",
+   "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>5:30 pm – 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "f0cab0566da6a303"
+   "id": "02792871665b6de5"
   },
   {
    "source_id": "lib-sachem",
@@ -1790,25 +1758,6 @@
    "description": "Join us for our Third Annual Polar Express Night! Come dressed in your favorite pajamas and enjoy a cozy evening with hot chocolate and a special screening of The Polar Express.",
    "source_name": "Hampton Bays Public Library",
    "id": "f1f707488b6c80fe"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "36433@2026-12-21T22:30:00+00:00",
-   "title": "Adult Program: Dungeons & Dragons",
-   "start": "2026-12-21T22:30:00+00:00",
-   "end": "2026-12-22T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/adult-program-dungeons-dragons-36433",
-   "description": "This program is a continuation from Sept - October.",
-   "source_name": "Levittown Public Library",
-   "id": "4961d377a69aa8c8"
   },
   {
    "source_id": "lib-portjeff",
@@ -2077,6 +2026,25 @@
    "id": "16ae81d18e118116"
   },
   {
+   "source_id": "lib-portjeff",
+   "source_uid": "37959@2027-01-07T17:00:00+00:00",
+   "title": "Historic Walking Tour with Ava",
+   "start": "2027-01-07T17:00:00+00:00",
+   "end": "2027-01-07T18:00:00+00:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/historic-walking-tour-ava-37959",
+   "description": "A guided group walking tour of Port Jefferson Village. Meet at the library and learn local history as you walk the village.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "17541bba6db03977"
+  },
+  {
    "source_id": "lib-syosset",
    "source_uid": "58627@2027-01-07T23:00:00+00:00",
    "title": "Long Island Coin club",
@@ -2170,6 +2138,25 @@
    "description": "[vc_row][vc_column][vc_column_text]Register For January Book Fair Book Fairies hosts monthly Book Fairs for schools and organizations supporting under-resourced areas across Long Island and New York City. Attendees can hand pick an unlimited number of gently used, high-interest, age-appropriate books to support literacy programming.*Schools must have Title I status or have at least 50% of their student body eligible to receive free/reduced lunch. The books will be separated into the following ca",
    "source_name": "The Book Fairies",
    "id": "e0fe6a025e9300bc"
+  },
+  {
+   "source_id": "lib-eastislip",
+   "source_uid": "31682@2027-01-11T23:00:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-11T23:00:00+00:00",
+   "end": "2027-01-12T02:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "East Islip Public Library",
+    "address": "East Islip Public Library, East Islip, NY",
+    "lat": 40.7358333,
+    "lon": -73.1733333
+   },
+   "url": "https://eastislip.librarycalendar.com/event/dungeons-dragons-31682",
+   "description": "Come play Dungeons & Dragons with some of the best game masters on the island! Perfect for new and experienced players alike. Join together to battle monsters, discover lost ruins, and triumph over evil! For grades 7-12.",
+   "source_name": "East Islip Public Library",
+   "id": "9d4bb885883c7dc7"
   },
   {
    "source_id": "lib-syosset",
@@ -3272,6 +3259,25 @@
    "description": "Gr. 3-5 Discover the birds in your backyard, then create a birdseed ornament to hang outside and attract feathered friends!",
    "source_name": "Farmingdale Public Library",
    "id": "276739d03a415012"
+  },
+  {
+   "source_id": "lib-portjeff",
+   "source_uid": "37960@2027-02-25T17:00:00+00:00",
+   "title": "Historic Walking Tour with Ava",
+   "start": "2027-02-25T17:00:00+00:00",
+   "end": "2027-02-25T18:00:00+00:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/historic-walking-tour-ava-37960",
+   "description": "A guided group walking tour of Port Jefferson Village. Meet at the library and learn local history as you walk the village.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "53a5f7e12204697d"
   },
   {
    "source_id": "lib-uniondale",
