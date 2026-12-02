@@ -60,6 +60,10 @@
   34.1315146,
   -118.0436037
  ],
+ "377 bridgehampton/sag harbor turnpike, bridgehampton, ny 11932": [
+  40.9480676,
+  -72.3010563
+ ],
  "416 griffing ave, riverhead, ny 11901": [
   40.9205153,
   -72.6662
@@ -88,6 +92,10 @@
  "brentwood, ny": [
   40.782634,
   -73.2566332
+ ],
+ "bridgehampton": [
+  40.9312839,
+  -72.3103724
  ],
  "center moriches free public library, center moriches, ny": [
   40.8004106,
@@ -228,9 +236,17 @@
   40.8319463,
   -73.6968479
  ],
+ "quogue": [
+  40.823177,
+  -72.6096451
+ ],
  "quogue library, quogue, ny": [
   40.8189844,
   -72.5993501
+ ],
+ "riverhead": [
+  40.9168692,
+  -72.6624189
  ],
  "sachem public library, holbrook, ny": null,
  "sayville library, sayville, ny": [
@@ -265,6 +281,10 @@
  "wantagh public library, wantagh, ny": [
   40.6741399,
   -73.5112102
+ ],
+ "westhampton": [
+  40.825042,
+  -72.6709984
  ],
  "wilson county fairgrounds, \"made in tennessee bldg\" \u2022 945 e baddour pkwy, lebanon, tennessee, 37087": null,
  "york expo center, 334 carlisle ave, york, pa, 17404": null,

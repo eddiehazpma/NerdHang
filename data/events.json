@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:34:24+00:00",
+ "generated_at": "2026-12-02T08:08:44+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "lib-longbeach": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "lib-sachem": {
    "ok": true,
@@ -147,7 +147,7 @@
   },
   "lib-quogue": {
    "ok": true,
-   "count": 5
+   "count": 9
   },
   "lib-southcountry": {
    "ok": true,
@@ -171,7 +171,7 @@
   },
   "lib-longwood": {
    "ok": true,
-   "count": 6
+   "count": 4
   },
   "lib-sayville": {
    "ok": true,
@@ -206,8 +206,7 @@
    "count": 0
   },
   "lib-gardencity": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='gardencitypl.libcal.com', port=443): Read timed out. (read timeout=30)",
+   "ok": true,
    "count": 0
   },
   "lib-glencove": {
@@ -219,8 +218,7 @@
    "count": 0
   },
   "lib-hempstead": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='hempsteadlibrary.libcal.com', port=443): Read timed out. (read timeout=30)",
+   "ok": true,
    "count": 0
   },
   "lib-hicksville": {
@@ -269,7 +267,7 @@
   },
   "lib-wantagh": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "lib-westbury": {
    "ok": true,
@@ -280,8 +278,7 @@
    "count": 0
   },
   "gov-hempstead": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='hempsteadny.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='hempsteadny.gov'",
+   "ok": true,
    "count": 0
   },
   "gov-brookhaven": {
@@ -289,19 +286,16 @@
    "count": 0
   },
   "gov-smithtown": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.smithtownny.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.smithtow",
+   "ok": true,
    "count": 0
   },
   "gov-babylon": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.townofbabylonny.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.town",
+   "ok": true,
    "count": 0
   },
   "sofo": {
-   "ok": false,
-   "error": "Found no components where exactly one is required: b''",
-   "count": 0
+   "ok": true,
+   "count": 10
   },
   "li-museum": {
    "ok": true,
@@ -334,120 +328,6 @@
   }
  },
  "events": [
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "36430@2026-11-30T22:30:00+00:00",
-   "title": "Adult Program: Dungeons & Dragons",
-   "start": "2026-11-30T22:30:00+00:00",
-   "end": "2026-12-01T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/adult-program-dungeons-dragons-36430",
-   "description": "This program is a continuation from Sept - October.",
-   "source_name": "Levittown Public Library",
-   "id": "6a001aaaabc8fad3"
-  },
-  {
-   "source_id": "lib-brentwood",
-   "source_uid": "143526@2026-11-30T23:00:00+00:00",
-   "title": "Anime Night for Adults",
-   "start": "2026-11-30T23:00:00+00:00",
-   "end": "2026-12-01T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Brentwood Public Library",
-    "address": "Brentwood Public Library, Brentwood, NY",
-    "lat": 40.782634,
-    "lon": -73.2566332
-   },
-   "url": "https://brentwood.librarycalendar.com/event/anime-night-adults-143526",
-   "description": "Watch and discuss your favorite anime, discover new shows, or just come for the camaraderie.",
-   "source_name": "Brentwood Public Library",
-   "id": "85ec32fb9a92d645"
-  },
-  {
-   "source_id": "lib-longwood",
-   "source_uid": "201558@2026-11-30T23:00:00+00:00",
-   "title": "Dungeons & Dragons (Adults)",
-   "start": "2026-11-30T23:00:00+00:00",
-   "end": "2026-12-01T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Longwood Public Library",
-    "address": "Longwood Public Library, Middle Island, NY",
-    "lat": 40.8820789,
-    "lon": -72.9440591
-   },
-   "url": "https://www.longwoodlibrary.org/event/dungeons-dragons-adults-201558",
-   "description": "Join expert DM Jimmy for a D&D campaign involving mats, minifigs and higher-level characters. Bring your character from a previous campaign or create a new one prior to the first session.",
-   "source_name": "Longwood Public Library",
-   "id": "be506d55731a812e"
-  },
-  {
-   "source_id": "lib-longbeach",
-   "source_uid": "129880@2026-11-30T23:30:00+00:00",
-   "title": "Magic: The Gathering",
-   "start": "2026-11-30T23:30:00+00:00",
-   "end": "2026-12-01T01:15:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Long Beach Public Library",
-    "address": "Long Beach Public Library, Long Beach, NY",
-    "lat": 40.5889343,
-    "lon": -73.6675057
-   },
-   "url": "https://longbeachpl.librarycalendar.com/event/magic-gathering-129880",
-   "description": "Magic: The Gathering Do you love playing the trading card game Magic: The Gathering? Or perhaps you'd like to learn how to play, or have an interest in role playing games or the fantasy genre. If that's the case, then this program is for you! Don't worry if you don't have cards, the library has cards for you to use. This program is for ages 12 & up.",
-   "source_name": "Long Beach Public Library",
-   "id": "e3d4149e0cc7f239"
-  },
-  {
-   "source_id": "lib-longwood",
-   "source_uid": "195192@2026-12-01T15:00:00+00:00",
-   "title": "Guided Nature Hike at Hallock State Park Preserve",
-   "start": "2026-12-01T15:00:00+00:00",
-   "end": "2026-12-01T17:00:00+00:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Longwood Public Library",
-    "address": "Longwood Public Library, Middle Island, NY",
-    "lat": 40.8820789,
-    "lon": -72.9440591
-   },
-   "url": "https://www.longwoodlibrary.org/event/guided-nature-hike-hallock-state-park-preserve-195192",
-   "description": "Explore the woods, dunes, beachfront, and freshwater pond at Hallock State Park Preserve with author and naturalist Lee McAllister. You'll also learn the history of the property, including a small battle that took place near the shore in the War of 1812. Details to know before you go: - Hallock State Park Preserve is located at 6062 Sound Avenue, Jamesport, NY 11947 - Park in the second parking lot at the top of the hill. - Be prepared to walk 3.5 miles over some uneven ground and high bluffs. P",
-   "source_name": "Longwood Public Library",
-   "id": "b736789f4be50dfc"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "28192@2026-12-01T15:30:00+00:00",
-   "title": "Tabletop Game Days",
-   "start": "2026-12-01T15:30:00+00:00",
-   "end": "2026-12-01T20:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-28192",
-   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
-   "source_name": "Levittown Public Library",
-   "id": "d433ed13261a2a41"
-  },
   {
    "source_id": "lib-eastislip",
    "source_uid": "29447@2026-12-02T23:00:00+00:00",
@@ -658,6 +538,25 @@
    "id": "136548606c7333f8"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40470-1796468400-1796473800@sofo.org@2026-12-05T11:00:00-05:00",
+   "title": "Annual Decorate a Holiday Tree for the Birds",
+   "start": "2026-12-05T11:00:00-05:00",
+   "end": "2026-12-05T12:30:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/annual-decorate-a-holiday-tree-for-the-birds/",
+   "description": "Feeding wild birds in winter is especially important in our area, where development has removed a good deal of natural winter food resources for local birds. Join the SOFO staff in what has become a holiday tradition and make bird-friendly decorations for a holiday tree using seeds, dried fruits, and some surprising additions. You’ll also be able to make some of these treats to take home and use as decorations on your own “holiday tree” for the birds. Bring a shoebox or shopping bag to take home",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "c7ee16e3d81f2056"
+  },
+  {
    "source_id": "rmli",
    "source_uid": "10474-1796490000-1796500800@www.rmli.org@2026-12-05T17:00:00-05:00",
    "title": "Annual Member Appreciation Dinner - Birchwood of Polish Town",
@@ -696,8 +595,27 @@
    "id": "d3a3ce46c18606c3"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40498-1796482800-1796486400@sofo.org@2026-12-05T15:00:00-05:00",
+   "title": "East End Environment Series: Sea Turtle Conservation with Maxine Montello",
+   "start": "2026-12-05T15:00:00-05:00",
+   "end": "2026-12-05T16:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/east-end-environment-series-sea-turtle-conservation-with-maxine-montello/",
+   "description": "Maxine Montello, Executive Director of the New York Marine Rescue Center (NYMRC), will discuss the challenges facing sea turtles in New York waters, including cold-stunning, vessel strikes, and entanglement. The presentation will highlight NYMRC’s work rehabilitating stranded and injured sea turtles, as well as ongoing research efforts to better understand their health, ecology, and conservation needs. Maxine will also share findings from NYMRC’s research efforts, using satellite telemetry to tr",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "d958bea6541e5e49"
+  },
+  {
    "source_id": "cradle-of-aviation",
-   "source_uid": "1740d2f3-647c-4848-886c-60eb031b29ce@2026-12-05T10:00:00-05:00",
+   "source_uid": "daafd583-1aa7-47d1-98e5-ea7c9926d930@2026-12-05T10:00:00-05:00",
    "title": "Festival of Games",
    "start": "2026-12-05T10:00:00-05:00",
    "end": "2026-12-06T10:00:00-05:00",
@@ -712,7 +630,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
    "source_name": "Cradle of Aviation Museum",
-   "id": "58fba758fd647027"
+   "id": "a5333cc1aa6191d3"
   },
   {
    "source_id": "lib-goldcoast",
@@ -770,6 +688,25 @@
    "description": "",
    "source_name": "Railroad Museum of Long Island",
    "id": "c5bdc0922ef216db"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40507-1796464800-1796472000@sofo.org@2026-12-05T10:00:00-05:00",
+   "title": "Seal Cruise, co-sponsored with CRESLI",
+   "start": "2026-12-05T10:00:00-05:00",
+   "end": "2026-12-05T12:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Southampton",
+    "address": "",
+    "lat": 36.6959378,
+    "lon": -77.1586002
+   },
+   "url": "https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-24/",
+   "description": "For the fourth year in a row, the Coastal Research and Education Society of Long Island (CRESLI) and the South Fork Natural History Museum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a 2-hour expedition led by a CRESLI scientist to observe, photograph, and collect data on the variety and distribution of seals in Shinnecock Bay. You will discover the different seal species found in our waters, along with the traits and behaviors that help these animals flourish. Learn abo",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "0693d6174bbca13e"
   },
   {
    "source_id": "tca",
@@ -865,6 +802,25 @@
    "description": "",
    "source_name": "Railroad Museum of Long Island",
    "id": "6c6d3da3b72030f7"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40478-1796560200-1796560200@sofo.org@2026-12-06T12:30:00-05:00",
+   "title": "Seal Walk at Cupsogue County Park, Westhampton",
+   "start": "2026-12-06T12:30:00-05:00",
+   "end": "2026-12-06T12:30:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Westhampton",
+    "address": "",
+    "lat": 40.825042,
+    "lon": -72.6709984
+   },
+   "url": "https://sofo.org/calendar/seal-walk-at-cupsogue-county-park-westhampton/",
+   "description": "Several species of seals come to visit Long Island during the colder winter months in search of food. The three most common species that visit Long Island at this time of year are harbor seals, gray seals, and harp seals. Join us for a guided walk during low tide and learn more about these mammalian winter visitors and how to safely view them. Walk Leader: Rebecca Rogers, SOFO Environmental Educator This program is for adults & children ages 5 and up. For non-members, there is a $5 fee per perso",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "21c4f7b082a2b6ce"
   },
   {
    "source_id": "li-museum",
@@ -1247,6 +1203,25 @@
    "id": "afc7af589c68ba8e"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40480-1797073200-1797073200@sofo.org@2026-12-12T11:00:00-05:00",
+   "title": "Bugwatching Buddies Club Meeting⎯Where do Insects and Spiders go in Winter?",
+   "start": "2026-12-12T11:00:00-05:00",
+   "end": "2026-12-12T11:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Bridgehampton",
+    "address": "",
+    "lat": 40.9312839,
+    "lon": -72.3103724
+   },
+   "url": "https://sofo.org/calendar/bugwatching-buddies-club-meeting%e2%8e%afwhere-do-insects-and-spiders-go-in-winter/",
+   "description": "Explore under rocks and logs, between branches, and in the hollows of tree trunks! Bundle up and join club leader Moe Kennedy for a walking journey through the Sagg Swamp Preserve Trail to find out where our little critters take shelter from the cold winter weather each year. Club Leader: Moe Kennedy, SOFO Environmental Educator and emerging entomologist This FREE program is for children and teens ages 5-16. Advanced reservations are required for all events. Sign Up Here!",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "17a17de1b0e2403f"
+  },
+  {
    "source_id": "lib-quogue",
    "source_uid": "39799@2026-12-12T23:00:00+00:00",
    "title": "Dungeons and Dragons",
@@ -1380,6 +1355,25 @@
    "id": "d1a8fc27c1261906"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40482-1797161400-1797165000@sofo.org@2026-12-13T11:30:00-05:00",
+   "title": "Behind the Scenes Tour of the New York Marine Rescue Center",
+   "start": "2026-12-13T11:30:00-05:00",
+   "end": "2026-12-13T12:30:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Riverhead",
+    "address": "",
+    "lat": 40.9168692,
+    "lon": -72.6624189
+   },
+   "url": "https://sofo.org/calendar/behind-the-scenes-tour-of-the-new-york-marine-rescue-center/",
+   "description": "Learn about the New York Marine Rescue Center’s (NYMRC) marine mammal and sea turtle rescue efforts during a behind the scenes tour of their facility. We will have the chance to see how marine biologists care for these marine animals and hear about the importance of the work that the organization does. Program Leader: NYMRC Staff Coordinator: Sydney Mantione, SOFO Environmental Educator This program is for adults & children 8 and up For non-members, there is a $10 fee. For members, there is an $",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "5737e270db5a8f41"
+  },
+  {
    "source_id": "li-museum",
    "source_uid": "10000296-1797170400-1797177600@longislandmuseum.org@2026-12-13T14:00:00-05:00",
    "title": "Dickens in the Carriage Museum",
@@ -1416,6 +1410,25 @@
    "description": "",
    "source_name": "Railroad Museum of Long Island",
    "id": "f5a4406f4ef02e8c"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40509-1797163200-1797170400@sofo.org@2026-12-13T12:00:00-05:00",
+   "title": "Seal Cruise, co-sponsored with CRESLI",
+   "start": "2026-12-13T12:00:00-05:00",
+   "end": "2026-12-13T14:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Southampton",
+    "address": "",
+    "lat": 36.6959378,
+    "lon": -77.1586002
+   },
+   "url": "https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-25/",
+   "description": "For the fourth year in a row, the Coastal Research and Education Society of Long Island (CRESLI) and the South Fork Natural History Museum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a 2-hour expedition led by a CRESLI scientist to observe, photograph, and collect data on the variety and distribution of seals in Shinnecock Bay. You will discover the different seal species found in our waters, along with the traits and behaviors that help these animals flourish. Learn abo",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "74ff02c549403f85"
   },
   {
    "source_id": "tca",
@@ -1473,6 +1486,25 @@
    "description": "Doors open at 9:00 AM at the Shoreline Senior Center",
    "source_name": "Train Collectors Association",
    "id": "58a078e013833446"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40484-1797156000-1797156000@sofo.org@2026-12-13T10:00:00-05:00",
+   "title": "Young Birders Club Meeting",
+   "start": "2026-12-13T10:00:00-05:00",
+   "end": "2026-12-13T10:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SoFo",
+    "address": "377 Bridgehampton/Sag Harbor Turnpike, Bridgehampton, NY 11932",
+    "lat": 40.9480676,
+    "lon": -72.3010563
+   },
+   "url": "https://sofo.org/calendar/young-birders-club-meeting-31/",
+   "description": "Birding is a great way to make new friends, learn about the environment, and get outdoors. Join our Young Birders Club! The Club is open to anyone ages 8 to 18 who is interested in learning about birds. Since Long Island has many great habitats that are home to a wide variety of species, we concentrate on birding in local areas. Please bring binoculars if you have them (we will have a few pairs to lend) and a field guide to birds of the eastern United States. If you don’t have a field guide, we’",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "e9b3fc383e1b97e9"
   },
   {
    "source_id": "lib-levittown",
@@ -1628,7 +1660,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "0270e2c0-df2d-450e-b72c-c9e1891cfa20@2026-12-18T17:30:00-05:00",
+   "source_uid": "1eb0e00a-b2e1-450b-ba6b-a449b4cbebe4@2026-12-18T17:30:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T17:30:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1641,9 +1673,9 @@
     "lon": -73.6044605
    },
    "url": "https://www.cradleofaviation.org/",
-   "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>5:30 pm – 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
+   "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>5:30 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "02792871665b6de5"
+   "id": "4aa03f51e7b544f9"
   },
   {
    "source_id": "lib-sachem",
@@ -1760,6 +1792,44 @@
    "id": "f1f707488b6c80fe"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "36433@2026-12-21T22:30:00+00:00",
+   "title": "Adult Program: Dungeons & Dragons",
+   "start": "2026-12-21T22:30:00+00:00",
+   "end": "2026-12-22T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/adult-program-dungeons-dragons-36433",
+   "description": "This program is a continuation from Sept - October.",
+   "source_name": "Levittown Public Library",
+   "id": "4961d377a69aa8c8"
+  },
+  {
+   "source_id": "lib-brentwood",
+   "source_uid": "146681@2026-12-21T23:00:00+00:00",
+   "title": "Anime Night for Adults",
+   "start": "2026-12-21T23:00:00+00:00",
+   "end": "2026-12-22T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Brentwood Public Library",
+    "address": "Brentwood Public Library, Brentwood, NY",
+    "lat": 40.782634,
+    "lon": -73.2566332
+   },
+   "url": "https://brentwood.librarycalendar.com/event/anime-night-adults-146681",
+   "description": "Watch and discuss your favorite anime, discover new shows, or just come for the camaraderie.",
+   "source_name": "Brentwood Public Library",
+   "id": "f1a285ce5c2bdb1b"
+  },
+  {
    "source_id": "lib-portjeff",
    "source_uid": "33947@2026-12-21T23:00:00+00:00",
    "title": "Dungeons and Dragons Adult",
@@ -1834,6 +1904,63 @@
    "description": "Join Ms. Lois and other teens to hang out to watch Anime and talk about your favorite Manga/Anime series.",
    "source_name": "Uniondale Public Library",
    "id": "2efc0cb29fb18b3e"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "28195@2026-12-22T15:30:00+00:00",
+   "title": "Tabletop Game Days",
+   "start": "2026-12-22T15:30:00+00:00",
+   "end": "2026-12-22T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-28195",
+   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
+   "source_name": "Levittown Public Library",
+   "id": "fe7039721bd4a997"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40485-1798030800-1798038000@sofo.org@2026-12-23T13:00:00-05:00",
+   "title": "East End Outdoor Nature Education at Dwarf Pine Plains Preserve, Quogue: 10yrs+",
+   "start": "2026-12-23T13:00:00-05:00",
+   "end": "2026-12-23T15:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Quogue",
+    "address": "",
+    "lat": 40.823177,
+    "lon": -72.6096451
+   },
+   "url": "https://sofo.org/calendar/east-end-outdoor-nature-education-at-dwarf-pine-plains-preserve-quogue-2/",
+   "description": "SOFO is offering a monthly program for homeschooling families with older students which will take place on the 4th Wednesday of the month at 1 pm. We will enjoy identification and classification, nature journaling, graphing and data collection at various locations on Eastern Long Island. Students are encouraged to bring their own composition notebook for journaling and notes from available field guides. We will continue our adventures and surveys on Wednesday December 23, 2026 at Dwarf Pine Plai",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "d487198d432c65d9"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40486-1798045200-1798048800@sofo.org@2026-12-23T17:00:00-05:00",
+   "title": "Full Cold Super Moon Hike",
+   "start": "2026-12-23T17:00:00-05:00",
+   "end": "2026-12-23T18:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/full-cold-super-moon-hike-2/",
+   "description": "During this month the winter cold fastens its grip, and nights are at their longest and darkest. Sometimes this moon is also called the Long Night Moon as the winter nights lengthen and the moon spends more time above the horizon opposite a low sun. Join us for this leisurely paced one-hour hike in Vineyard Field, the field behind the South Fork Natural History Museum (SOFO). Co-sponsored by Friends of the Long Pond Greenbelt & the South Fork Natural History Museum (SOFO). Meet at the SOFO Museu",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "dd868b8c35687baf"
   },
   {
    "source_id": "lib-quogue",
@@ -2081,6 +2208,25 @@
    "description": "Adult adventurers of all skill levels are invited to play Dungeons & Dragons 5th Edition run by the Quest Masters Guild.",
    "source_name": "Sachem Public Library",
    "id": "dbd1374aaa7a3f24"
+  },
+  {
+   "source_id": "lib-quogue",
+   "source_uid": "52253@2027-01-09T19:00:00+00:00",
+   "title": "3D Printing Innovators",
+   "start": "2027-01-09T19:00:00+00:00",
+   "end": "2027-01-09T19:45:00+00:00",
+   "all_day": false,
+   "category": "makers",
+   "location": {
+    "name": "Quogue Library",
+    "address": "Quogue Library, Quogue, NY",
+    "lat": 40.8189844,
+    "lon": -72.5993501
+   },
+   "url": "https://quogue.librarycalendar.com/event/3d-printing-innovators-52253",
+   "description": "Want to learn to create amazing items with the 3D printer? Join this special program designed to let you learn about 3D printing, and express your creative talents.",
+   "source_name": "Quogue Library",
+   "id": "09d1b74278ee476b"
   },
   {
    "source_id": "tca",
@@ -2672,6 +2818,25 @@
    "id": "b6a6680f33984a19"
   },
   {
+   "source_id": "lib-quogue",
+   "source_uid": "51671@2027-01-27T23:00:00+00:00",
+   "title": "Titanic: Voyage and Legacy",
+   "start": "2027-01-27T23:00:00+00:00",
+   "end": "2027-01-28T00:00:00+00:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Quogue Library",
+    "address": "Quogue Library, Quogue, NY",
+    "lat": 40.8189844,
+    "lon": -72.5993501
+   },
+   "url": "https://quogue.librarycalendar.com/event/titanic-voyage-and-legacy-51671",
+   "description": "Learn the history of the ill-fated ship from its construction through its maiden voyage and discovery at the bottom of the Atlantic in 1985. Its legacy and continuing interest will also be explored in this lecture.",
+   "source_name": "Quogue Library",
+   "id": "fea4ec0851163def"
+  },
+  {
    "source_id": "lib-sayville",
    "source_uid": "94064@2027-01-27T22:00:00+00:00",
    "title": "Vinyl Night at Buddha Belly Records",
@@ -2729,6 +2894,25 @@
    "id": "601f9dc60ad139c0"
   },
   {
+   "source_id": "lib-quogue",
+   "source_uid": "51688@2027-01-29T05:00:00+00:00",
+   "title": "Grab 'N’ Go: History Crafters: Sci-Fi Fun",
+   "start": "2027-01-29T05:00:00+00:00",
+   "end": "2027-01-29T05:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Quogue Library",
+    "address": "Quogue Library, Quogue, NY",
+    "lat": 40.8189844,
+    "lon": -72.5993501
+   },
+   "url": "https://quogue.librarycalendar.com/event/grab-n-go-history-crafters-sci-fi-fun-51688",
+   "description": "Take home this kit to celebrate science fiction. Learn about a famous sci-fi author, and create a craft centered around science-fiction.",
+   "source_name": "Quogue Library",
+   "id": "7c4ff9c422671b06"
+  },
+  {
    "source_id": "lib-portwashington",
    "source_uid": "114016@2027-01-29T17:00:00+00:00",
    "title": "Sandwiched In with Eco-Photo Explorers - Shackleton's Shipwreck",
@@ -2746,6 +2930,25 @@
    "description": "Antarctica represented the last great adventure in the golden age of exploration during the early parts of the 20th century. Three years after Robert Scott became the first to reach the South Pole, Ernest Shackleton launched a futile expedition to trek across the continent in 1914. In this program, Eco-Photo Explorers will examine the story of this legendary journey, which was famously halted when the expedition ship Endurance became trapped in ice forcing the crew to survive the harsh Antarctic",
    "source_name": "Port Washington Public Library",
    "id": "86ec81423f39ac25"
+  },
+  {
+   "source_id": "lib-quogue",
+   "source_uid": "52254@2027-01-30T19:00:00+00:00",
+   "title": "3D Printing Innovators",
+   "start": "2027-01-30T19:00:00+00:00",
+   "end": "2027-01-30T19:45:00+00:00",
+   "all_day": false,
+   "category": "makers",
+   "location": {
+    "name": "Quogue Library",
+    "address": "Quogue Library, Quogue, NY",
+    "lat": 40.8189844,
+    "lon": -72.5993501
+   },
+   "url": "https://quogue.librarycalendar.com/event/3d-printing-innovators-52254",
+   "description": "Want to learn to create amazing items with the 3D printer? Join this special program designed to let you learn about 3D printing, and express your creative talents.",
+   "source_name": "Quogue Library",
+   "id": "80287a5db7d07d79"
   },
   {
    "source_id": "lib-massapequa",
@@ -2860,6 +3063,25 @@
    "description": "[vc_row][vc_column][vc_column_text]Register For February Book Fair Book Fairies hosts monthly Book Fairs for schools and organizations supporting under-resourced areas across Long Island and New York City. Attendees can hand pick an unlimited number of gently used, high-interest, age-appropriate books to support literacy programming.*Schools must have Title I status or have at least 50% of their student body eligible to receive free/reduced lunch. The books will be separated into the following c",
    "source_name": "The Book Fairies",
    "id": "dfbcc222f3108663"
+  },
+  {
+   "source_id": "lib-portjeff",
+   "source_uid": "37829@2027-02-08T23:00:00+00:00",
+   "title": "Adult Dungeons and Dragons",
+   "start": "2027-02-08T23:00:00+00:00",
+   "end": "2027-02-09T01:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/adult-dungeons-and-dragons-37829",
+   "description": "Veterans and novices are welcome. Create a character and bring a fantasy world to life. Each session is unique so attend one or both sessions.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "df787b9d32cf7207"
   },
   {
    "source_id": "lib-floralpark",
@@ -3012,25 +3234,6 @@
    "description": "Join us in the Great Backyard Bird Count, a global citizen science project! For four days in February, everyone is invited to spend time in their favorite places watching and counting as many birds as they can find and reporting them. You don’t even have to go outside - you can count the birds you see on your feeder while looking out the window! Pick up the Great Backyard Bird Count packets at the library starting February 1. Tally sheets from the Bird Counting Packet should be returned to the l",
    "source_name": "Longwood Public Library",
    "id": "da0bbbb7a35f6fe6"
-  },
-  {
-   "source_id": "lib-portjeff",
-   "source_uid": "37829@2027-02-15T23:00:00+00:00",
-   "title": "Adult Dungeons and Dragons",
-   "start": "2027-02-15T23:00:00+00:00",
-   "end": "2027-02-16T01:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Port Jefferson Free Library",
-    "address": "Port Jefferson Free Library, Port Jefferson, NY",
-    "lat": 40.9469225,
-    "lon": -73.0664401
-   },
-   "url": "https://portjeff.librarycalendar.com/event/adult-dungeons-and-dragons-37829",
-   "description": "Veterans and novices are welcome. Create a character and bring a fantasy world to life. Each session is unique so attend one or both sessions.",
-   "source_name": "Port Jefferson Free Library",
-   "id": "9d095371c89727e5"
   },
   {
    "source_id": "lib-syosset",
@@ -3582,6 +3785,25 @@
    "description": "Member Halls (Blue, Red, Silver, & White): Members OnlyFriday: 9 a.m. to 4:30 p.m.Saturday: 9 a.m. to 4 p.m. Dealer & Display Halls (Orange & Purple)Friday: 9 a.m. to 6:00 p.m.Saturday: 9 a.m. to 4 p.m. Purple Hall Pre-Show—Also Open to the Public!Tuesday: 10:00 a.m. to 4:00 p.m.Wednesday: 8:30 a.m. to 4:00 p.m.Thursday: 8:30 a.m. to 4:00 p.m. Dealer & Display Halls (orange & purple) are open to the public on Friday and Saturday for $10 per day (children under 18 admitted FREE with paying adult)",
    "source_name": "Train Collectors Association",
    "id": "482ea03760f5ea94"
+  },
+  {
+   "source_id": "lib-wantagh",
+   "source_uid": "LibCal-20951-17945255@2027-04-22T10:00:00-04:00",
+   "title": "Nature Walk / Guided Hike: Mill Pond",
+   "start": "2027-04-22T10:00:00-04:00",
+   "end": "2027-04-22T12:00:00-04:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Wantagh Public Library",
+    "address": "Wantagh Public Library, Wantagh, NY",
+    "lat": 40.6741399,
+    "lon": -73.5112102
+   },
+   "url": "https://wantaghlibrary.libcal.com/event/17945255",
+   "description": "Join us for a guided nature hike exploring the north side of Mill Pond. Led by retired science teacher and avid naturalist Peter Martin. Please wear appropriate attire and footwear, this is a low intensity hike. Bring binoculars if interested. We will meet at Wantagh Public Library before the nature walk begins. Registration: Wantagh Public Library Cardholders: Out of District Cardholders:",
+   "source_name": "Wantagh Public Library",
+   "id": "446f8f376d9205c2"
   },
   {
    "source_id": "lib-hillside",
