@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:08:44+00:00",
+ "generated_at": "2026-12-03T12:45:48+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "lib-levittown": {
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "lib-syosset": {
    "ok": true,
@@ -107,7 +107,7 @@
   },
   "lib-coldspringharbor": {
    "ok": true,
-   "count": 0
+   "count": 1
   },
   "lib-copiague": {
    "ok": true,
@@ -175,7 +175,7 @@
   },
   "lib-sayville": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "lib-wyandanch": {
    "ok": true,
@@ -329,44 +329,6 @@
  },
  "events": [
   {
-   "source_id": "lib-eastislip",
-   "source_uid": "29447@2026-12-02T23:00:00+00:00",
-   "title": "Dungeons & Dragons",
-   "start": "2026-12-02T23:00:00+00:00",
-   "end": "2026-12-03T02:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "East Islip Public Library",
-    "address": "East Islip Public Library, East Islip, NY",
-    "lat": 40.7358333,
-    "lon": -73.1733333
-   },
-   "url": "https://eastislip.librarycalendar.com/event/copy-dungeons-dragons-29447",
-   "description": "Come play Dungeons & Dragons with some of the best game masters on the island! Perfect for new and experienced players alike. Join together to battle monsters, discover lost ruins, and triumph over evil! For grades 7-12.",
-   "source_name": "East Islip Public Library",
-   "id": "1fb3af87d466d243"
-  },
-  {
-   "source_id": "lib-sayville",
-   "source_uid": "91337@2026-12-02T22:00:00+00:00",
-   "title": "Vinyl Night at Buddha Belly Records",
-   "start": "2026-12-02T22:00:00+00:00",
-   "end": "2026-12-03T00:00:00+00:00",
-   "all_day": false,
-   "category": "records",
-   "location": {
-    "name": "Sayville Library",
-    "address": "Sayville Library, Sayville, NY",
-    "lat": 40.7358333,
-    "lon": -73.08
-   },
-   "url": "https://www.sayvillelibrary.org/event/vinyl-night-buddha-belly-records-91337",
-   "description": "Join librarian Peter any time between 5:00 - 7:00pm at Buddha Belly Records for the first of what will become a regular Vinyl Night! For our first night, we'll be chatting about the best record we ever got as a gift and listening to some of our favorites! Feel free to bring some to share! Space is limited.",
-   "source_name": "Sayville Library",
-   "id": "9382abb989ad0c41"
-  },
-  {
    "source_id": "lib-portjeff",
    "source_uid": "35316@2026-12-03T17:00:00+00:00",
    "title": "Historic Walking Tour with Ava",
@@ -384,25 +346,6 @@
    "description": "A guided group walking tour of Port Jefferson Village. Meet at the library and learn local history as you walk the village.",
    "source_name": "Port Jefferson Free Library",
    "id": "7e681e5dde908153"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "26823@2026-12-03T00:30:00+00:00",
-   "title": "LIMARC Meeting",
-   "start": "2026-12-03T00:30:00+00:00",
-   "end": "2026-12-03T03:00:00+00:00",
-   "all_day": false,
-   "category": "ham-radio",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/hold-limarc-meeting-26823",
-   "description": "Monthly meeting of the Long Island Mobile Amateur Radio Club - LIMARC",
-   "source_name": "Levittown Public Library",
-   "id": "62af2fe59d13b13c"
   },
   {
    "source_id": "lib-syosset",
@@ -615,7 +558,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "daafd583-1aa7-47d1-98e5-ea7c9926d930@2026-12-05T10:00:00-05:00",
+   "source_uid": "c00d0046-481b-49cb-98dd-00dced13843b@2026-12-05T10:00:00-05:00",
    "title": "Festival of Games",
    "start": "2026-12-05T10:00:00-05:00",
    "end": "2026-12-06T10:00:00-05:00",
@@ -630,7 +573,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
    "source_name": "Cradle of Aviation Museum",
-   "id": "a5333cc1aa6191d3"
+   "id": "5c713f1c1c45b931"
   },
   {
    "source_id": "lib-goldcoast",
@@ -1660,9 +1603,9 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "1eb0e00a-b2e1-450b-ba6b-a449b4cbebe4@2026-12-18T17:30:00-05:00",
+   "source_uid": "8d8a8c0c-59e3-45aa-addd-ec313a508ccb@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
-   "start": "2026-12-18T17:30:00-05:00",
+   "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
    "all_day": false,
    "category": "museum",
@@ -1673,9 +1616,9 @@
     "lon": -73.6044605
    },
    "url": "https://www.cradleofaviation.org/",
-   "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>5:30 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
+   "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "4aa03f51e7b544f9"
+   "id": "e53cb3845f276e25"
   },
   {
    "source_id": "lib-sachem",
@@ -2742,6 +2685,25 @@
    "id": "9ca2d9331a7632be"
   },
   {
+   "source_id": "lib-coldspringharbor",
+   "source_uid": "43928@2027-01-23T19:00:00+00:00",
+   "title": "Model Train Show",
+   "start": "2027-01-23T19:00:00+00:00",
+   "end": "2027-01-23T21:00:00+00:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Cold Spring Harbor Library",
+    "address": "Cold Spring Harbor Library, Cold Spring Harbor, NY",
+    "lat": 40.8661743,
+    "lon": -73.4606399
+   },
+   "url": "https://coldspringharbor.librarycalendar.com/event/model-train-show-43928",
+   "description": "For children of all ages and their family For children & their families. All aboard! Join the Nassau Lionel Operating Engineers for an exciting train show filled with amazing model trains, fun train-themed crafts, and a chance to run a train yourself. Full steam ahead for family fun!",
+   "source_name": "Cold Spring Harbor Library",
+   "id": "8ddd6fdc97ae2c75"
+  },
+  {
    "source_id": "tca",
    "source_uid": "27154-1800694800-1800712800@www.tcatrains.org@2027-01-23T09:00:00-05:00",
    "title": "TCA Southern Division Train Show",
@@ -2816,6 +2778,25 @@
    "description": "The Oceanside Public Library is pleased to bring its patrons the opportunity to participate in the TTRPG, Tabletop Role play game, Dungeons and Dragons. We look forward to creating a welcoming and creative space for traveling, heist, adventures, and wherever your campaign leads you in the Oceanside Public Library's Civic Center's Community Rooms every 2nd and 4th Tuesday of the Month. For ages 18 +.",
    "source_name": "Oceanside Library",
    "id": "b6a6680f33984a19"
+  },
+  {
+   "source_id": "lib-eastislip",
+   "source_uid": "31683@2027-01-27T23:00:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-27T23:00:00+00:00",
+   "end": "2027-01-28T02:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "East Islip Public Library",
+    "address": "East Islip Public Library, East Islip, NY",
+    "lat": 40.7358333,
+    "lon": -73.1733333
+   },
+   "url": "https://eastislip.librarycalendar.com/event/dungeons-dragons-31683",
+   "description": "Come play Dungeons & Dragons with some of the best game masters on the island! Perfect for new and experienced players alike. Join together to battle monsters, discover lost ruins, and triumph over evil! For grades 7-12.",
+   "source_name": "East Islip Public Library",
+   "id": "3959a79bacb5e5e6"
   },
   {
    "source_id": "lib-quogue",
@@ -3084,25 +3065,6 @@
    "id": "df787b9d32cf7207"
   },
   {
-   "source_id": "lib-floralpark",
-   "source_uid": "LibCal-20970-18077871@2027-02-08T13:00:00-05:00",
-   "title": "Get Birding!",
-   "start": "2027-02-08T13:00:00-05:00",
-   "end": "2027-02-08T14:00:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Floral Park Public Library",
-    "address": "Floral Park Public Library, Floral Park, NY",
-    "lat": 40.7252297,
-    "lon": -73.7064372
-   },
-   "url": "https://floralparklibrary.libcal.com/event/18077871",
-   "description": "Doug Cioffi and Marina Horan lead a talk about birding while showing award winning bird photographs taken by Doug for the Floral Park Centennial Gardens and Bird Sanctuary. This program is an annual gift to the Library from Doug and Marina. They are big supporters of the Library, the Gardens and the Great American Bird Count. Please support them with your attendance! Register on line at the Reference Desk, or call 516 326-6330 beginning December 28th. If you feel you may have difficulty using th",
-   "source_name": "Floral Park Public Library",
-   "id": "d62d825e157ec395"
-  },
-  {
    "source_id": "limarc",
    "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-02-10T19:00:00-05:00",
    "title": "LIMARC General Meeting",
@@ -3139,6 +3101,25 @@
    "description": "Calling all Otakus, come hang out to talk about all things anime and manga. Activities, crafts and refreshments will be provided.",
    "source_name": "John Jermain Memorial Library",
    "id": "60e557f2c466a1f4"
+  },
+  {
+   "source_id": "lib-floralpark",
+   "source_uid": "LibCal-20970-18077871@2027-02-12T13:00:00-05:00",
+   "title": "Get Birding!",
+   "start": "2027-02-12T13:00:00-05:00",
+   "end": "2027-02-12T14:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Floral Park Public Library",
+    "address": "Floral Park Public Library, Floral Park, NY",
+    "lat": 40.7252297,
+    "lon": -73.7064372
+   },
+   "url": "https://floralparklibrary.libcal.com/event/18077871",
+   "description": "Doug Cioffi and Marina Horan lead a talk about birding while showing award winning bird photographs taken by Doug for the Floral Park Centennial Gardens and Bird Sanctuary. This program is an annual gift to the Library from Doug and Marina. They are big supporters of the Library, the Gardens and the Great American Bird Count. Please support them with your attendance! Register on line at the Reference Desk, or call 516 326-6330 beginning February 1st. If you feel you may have difficulty using the",
+   "source_name": "Floral Park Public Library",
+   "id": "af1fe17e9a118cc3"
   },
   {
    "source_id": "lib-longwood",
