@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:45:48+00:00",
+ "generated_at": "2026-12-04T19:18:08+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "li-press": {
    "ok": true,
-   "count": 0
+   "count": 2
   },
   "cradle-of-aviation": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "lib-longbeach": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "lib-sachem": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "lib-portjeff": {
    "ok": true,
-   "count": 8
+   "count": 12
   },
   "lib-massapequa": {
    "ok": true,
@@ -131,7 +131,7 @@
   },
   "lib-hamptonbays": {
    "ok": true,
-   "count": 11
+   "count": 10
   },
   "lib-mineola": {
    "ok": true,
@@ -298,7 +298,8 @@
    "count": 10
   },
   "li-museum": {
-   "ok": true,
+   "ok": false,
+   "error": "508 Server Error: Loop Detected for url: https://longislandmuseum.org/?ical=1",
    "count": 6
   },
   "old-westbury-gardens": {
@@ -329,44 +330,6 @@
  },
  "events": [
   {
-   "source_id": "lib-portjeff",
-   "source_uid": "35316@2026-12-03T17:00:00+00:00",
-   "title": "Historic Walking Tour with Ava",
-   "start": "2026-12-03T17:00:00+00:00",
-   "end": "2026-12-03T18:00:00+00:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Port Jefferson Free Library",
-    "address": "Port Jefferson Free Library, Port Jefferson, NY",
-    "lat": 40.9469225,
-    "lon": -73.0664401
-   },
-   "url": "https://portjeff.librarycalendar.com/event/historic-walking-tour-ava-35316",
-   "description": "A guided group walking tour of Port Jefferson Village. Meet at the library and learn local history as you walk the village.",
-   "source_name": "Port Jefferson Free Library",
-   "id": "7e681e5dde908153"
-  },
-  {
-   "source_id": "lib-syosset",
-   "source_uid": "43751@2026-12-03T23:00:00+00:00",
-   "title": "Long Island Coin club",
-   "start": "2026-12-03T23:00:00+00:00",
-   "end": "2026-12-04T02:00:00+00:00",
-   "all_day": false,
-   "category": "records",
-   "location": {
-    "name": "Syosset Public Library",
-    "address": "Syosset Public Library, Syosset, NY",
-    "lat": 40.7987691,
-    "lon": -73.5021128
-   },
-   "url": "https://syosset.librarycalendar.com/event/long-island-coin-club-43751",
-   "description": "All community group meetings must be open to the public as per New York State Education Law.",
-   "source_name": "Syosset Public Library",
-   "id": "8ad76425da4debb6"
-  },
-  {
    "source_id": "lib-wantagh",
    "source_uid": "LibCal-20951-17021375@2026-12-03T10:00:00-05:00",
    "title": "Nature Walk / Guided Hike: Stillwell Woods",
@@ -384,25 +347,6 @@
    "description": "Led by naturalist and author Lee McAllister. Please wear appropriate attire and footwear, this is a moderate intensity, longer hike of 3 - 3.5 miles, with some hills. This is an off-site event. Meet at Stillwell Woods Main Parking Lot (25 S Woods Rd, Woodbury, NY 11797) Registration: Wantagh Public Library Cardholders: Thursday, November 12th, 2026 Out of District Cardholders: Thursday, November 19th, 2026",
    "source_name": "Wantagh Public Library",
    "id": "ada963db433aa9db"
-  },
-  {
-   "source_id": "lib-hamptonbays",
-   "source_uid": "50071@2026-12-03T23:30:00+00:00",
-   "title": "New Adult: Manga Club",
-   "start": "2026-12-03T23:30:00+00:00",
-   "end": "2026-12-04T00:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Hampton Bays Public Library",
-    "address": "Hampton Bays Public Library, Hampton Bays, NY",
-    "lat": 40.8729677,
-    "lon": -72.520505
-   },
-   "url": "https://hamptonbays.librarycalendar.com/event/new-adult-movie-club-50071",
-   "description": "Welcome to a new twist on a manga club! We're doing things a bit differently this time around by reading the light novel adaptations of some popular manga! You don't have to have read the manga or seen the anime to participate or read the light novels! In December, we will read the first volume of the light novel adaptation of The Summer Hikaru Died. Please contact the teen department for information on how to pick up your copy!",
-   "source_name": "Hampton Bays Public Library",
-   "id": "0fdf3739691d809e"
   },
   {
    "source_id": "lib-sachem",
@@ -424,6 +368,25 @@
    "id": "8a9d56efe50ff093"
   },
   {
+   "source_id": "li-press",
+   "source_uid": "898783-1796405400-1796405400@events.longislandpress.com@2026-12-04T17:30:00-05:00",
+   "title": "Annual Christmas Tree Lighting at Longwood Estate",
+   "start": "2026-12-04T17:30:00-05:00",
+   "end": "2026-12-04T17:30:00-05:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Longwood Estate",
+    "address": "Longwood Estate, 205 Longwood Road, Ridge, NY, 11961, United States",
+    "lat": 40.868059,
+    "lon": -72.905976
+   },
+   "url": "https://events.longislandpress.com/event/annual-christmas-tree-lighting-at-longwood-estate/",
+   "description": "Celebrate the magic of the holiday season at the Town of Brookhaven’s Annual Christmas Tree Lighting! This event will feature festive holiday entertainment, costumed characters, and a special guest appearance by Santa Claus! Event Schedule: 5:00 PM – Gates Open 5:30 PM – Costumed Characters 6:00 PM – Holiday Entertainment Begins Be sure to visit the beautiful Holiday Train Display, featuring a fun “I Spy” game for the whole family! Guests are encouraged to bring a new, unwrapped toy to help make",
+   "source_name": "Long Island Press events",
+   "id": "6b9011c99d1b6094"
+  },
+  {
    "source_id": "lib-hamptonbays",
    "source_uid": "50072@2026-12-04T22:30:00+00:00",
    "title": "D&D: One Shot Wonder",
@@ -443,6 +406,25 @@
    "id": "886f9fab41aad1b9"
   },
   {
+   "source_id": "li-press",
+   "source_uid": "899014-1796414400-1796421600@events.longislandpress.com@2026-12-04T20:00:00-05:00",
+   "title": "FREE Holiday Model Train Show: Polar Express + Thomas at NLOE",
+   "start": "2026-12-04T20:00:00-05:00",
+   "end": "2026-12-04T22:00:00-05:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Nassau Lionel Operating Engineers (NLOE)",
+    "address": "Nassau Lionel Operating Engineers (NLOE), 2953 Hempstead Tpke (entrance in rear, behind Sabor a Colombia), Levittown, NY, 11756",
+    "lat": 40.7254432,
+    "lon": -73.5265629
+   },
+   "url": "https://events.longislandpress.com/event/free-holiday-model-train-show-polar-express-thomas-at-nloe/",
+   "description": "FREE holiday model train show! The Polar Express, Thomas and friends and lit-up holiday trains run through Long Island’s largest operating O-gauge layout, built by hand since 1983 by the Nassau Lionel Operating Engineers (NLOE), a local not-for-profit model railroad club. No tickets needed and all ages are welcome. Plus a raffle for a complete train table with a train set. When: Fri Dec 4 and Dec 11, 8 to 10 PM. Sat and Sun Dec 5-6 and Dec 12-13, 1 to 4 PM. Where: 2953 Hempstead Tpke, Levittown.",
+   "source_name": "Long Island Press events",
+   "id": "fb4a9f2ff8c41bb4"
+  },
+  {
    "source_id": "tca",
    "source_uid": "25820-1796385600-1796479200@www.tcatrains.org@2026-12-04T12:00:00-05:00",
    "title": "TCA Terminus Chapter Meet",
@@ -460,25 +442,6 @@
    "description": "ATLANTA TOY & MODEL TRAIN SHOW Show Times: Noon to 5 p.m. on Friday, December 4; 9 a.m. to 2 p.m. on Saturday, December 5 • Operating Train Layouts • Parts • Appraisals • New and Antique Toy & Model Trains • Over 100 Tables of Trains! TCA Members $10 each—Accompanying Spouses are FREE! General Public $10 per person. Children 17 and Under with accompanying adult: FREE!",
    "source_name": "Train Collectors Association",
    "id": "9d2ddbf788679ee4"
-  },
-  {
-   "source_id": "lib-longbeach",
-   "source_uid": "138526@2026-12-04T00:00:00+00:00",
-   "title": "Vinyl Collectors Club",
-   "start": "2026-12-04T00:00:00+00:00",
-   "end": "2026-12-04T01:30:00+00:00",
-   "all_day": false,
-   "category": "records",
-   "location": {
-    "name": "Long Beach Public Library",
-    "address": "Long Beach Public Library, Long Beach, NY",
-    "lat": 40.5889343,
-    "lon": -73.6675057
-   },
-   "url": "https://longbeachpl.librarycalendar.com/event/vinyl-collectors-club-long-beach-coffee-tee-138526",
-   "description": "This month we will not have our regular meeting, but will be attending the Forgotten Venues program, led by Darren Paltrowitz in the 2nd Floor Program Room at the Main Library. Step back in time and uncover the rich musical history of Freeport, Rockville Centre, Hempstead, Long Beach, and Island Park! Author, librarian, and Paltrocast host Darren Paltrowitz shares fascinating stories of the iconic artists and bands who once graced these local stages. Darren Paltrowitz is a New York-based podcast",
-   "source_name": "Long Beach Public Library",
-   "id": "136548606c7333f8"
   },
   {
    "source_id": "sofo",
@@ -558,7 +521,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "c00d0046-481b-49cb-98dd-00dced13843b@2026-12-05T10:00:00-05:00",
+   "source_uid": "f6c6763c-e610-48da-b11a-87119819f689@2026-12-05T10:00:00-05:00",
    "title": "Festival of Games",
    "start": "2026-12-05T10:00:00-05:00",
    "end": "2026-12-06T10:00:00-05:00",
@@ -573,7 +536,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
    "source_name": "Cradle of Aviation Museum",
-   "id": "5c713f1c1c45b931"
+   "id": "5b733d7b36e560f1"
   },
   {
    "source_id": "lib-goldcoast",
@@ -1603,7 +1566,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "8d8a8c0c-59e3-45aa-addd-ec313a508ccb@2026-12-18T18:00:00-05:00",
+   "source_uid": "e50e268f-bb1b-4885-8c68-75ec5dee9d52@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1618,7 +1581,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "e53cb3845f276e25"
+   "id": "c88c54617e6fb540"
   },
   {
    "source_id": "lib-sachem",
@@ -2210,6 +2173,25 @@
    "id": "a8e5cf1ff38e997f"
   },
   {
+   "source_id": "lib-portjeff",
+   "source_uid": "37677@2027-01-10T18:30:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-10T18:30:00+00:00",
+   "end": "2027-01-10T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/dungeons-dragons-37677",
+   "description": "Journey on a side quest story. See Khan for help to build your character ahead of the program.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "34527c310644199e"
+  },
+  {
    "source_id": "book-fairies",
    "source_uid": "10105-1799573400-1799586000@thebookfairies.org@2027-01-10T09:30:00-05:00",
    "title": "January Book Fair",
@@ -2322,6 +2304,25 @@
    "description": "Come play Magic: The Gathering with friends, whether you've been playing for years or you want to learn! Feel free to bring your own deck or use one of our pre–built ones!",
    "source_name": "Hampton Bays Public Library",
    "id": "077096c64c2ca721"
+  },
+  {
+   "source_id": "lib-portjeff",
+   "source_uid": "38256@2027-01-12T23:00:00+00:00",
+   "title": "Robotic Arm Lab",
+   "start": "2027-01-12T23:00:00+00:00",
+   "end": "2027-01-13T00:30:00+00:00",
+   "all_day": false,
+   "category": "makers",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/robotic-arm-lab-38256",
+   "description": "Build and operate a robotic arm using CyberBrick electronics and 3D printed components. We’ll work in teams to assemble robot arms and complete challenges.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "48b9b22902c5e9a9"
   },
   {
    "source_id": "lib-oceanside",
@@ -2761,6 +2762,25 @@
    "id": "a0f37039bba21bd8"
   },
   {
+   "source_id": "lib-portjeff",
+   "source_uid": "37793@2027-01-26T22:00:00+00:00",
+   "title": "Magic the Gathering: Modern Masters",
+   "start": "2027-01-26T22:00:00+00:00",
+   "end": "2027-01-26T23:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/magic-gathering-modern-masters-37793",
+   "description": "Build a deck and duel.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "d51c76cec23d677e"
+  },
+  {
    "source_id": "lib-oceanside",
    "source_uid": "24284@2027-01-27T01:00:00+00:00",
    "title": "D&D for Adults",
@@ -2968,6 +2988,25 @@
    "description": "Opens 8 a.m. for Keystone MembersOpens 9 a.m. for Public",
    "source_name": "Train Collectors Association",
    "id": "8bb5a01c67eb5126"
+  },
+  {
+   "source_id": "lib-portjeff",
+   "source_uid": "37678@2027-01-31T18:30:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-31T18:30:00+00:00",
+   "end": "2027-01-31T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/dungeons-dragons-37678",
+   "description": "Journey on a side quest story. See Khan for help to build your character ahead of the program.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "9f362303c9f353b1"
   },
   {
    "source_id": "lib-oceanside",
@@ -3217,6 +3256,25 @@
    "id": "da0bbbb7a35f6fe6"
   },
   {
+   "source_id": "lib-portjeff",
+   "source_uid": "37810@2027-02-14T18:30:00+00:00",
+   "title": "Magic the Gathering: Commander",
+   "start": "2027-02-14T18:30:00+00:00",
+   "end": "2027-02-14T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/magic-gathering-commander-37810",
+   "description": "Bring a deck or borrow a ready commander deck to duel.",
+   "source_name": "Port Jefferson Free Library",
+   "id": "6be50dc6341aa10f"
+  },
+  {
    "source_id": "lib-syosset",
    "source_uid": "61797@2027-02-15T23:30:00+00:00",
    "title": "Dungeons & Dragons - Winter Campaign with DM Eric",
@@ -3421,7 +3479,7 @@
     "lon": -72.4857223
    },
    "url": "https://cutchogue.librarycalendar.com/event/walking-tour-dike-system-84050",
-   "description": "WALKING TOUR OF DIKE SYSTEM Monday, February 22 at 2:00pm Registration required. Fee: $10 Long Island’s East End farms operate within a unique micro-climate that balances soil and water. Join us at Salt Air Farm in Cutchogue to walk the longest dike system on our beautiful East End, created in the 1940s. Along the way, learn from farmer Prudence Wickham Heston how this unique system works, why it is important to their farm, and the challenges (and joys) of farming in a seaside environment. Meet ",
+   "description": "WALKING TOUR OF DIKE SYSTEM Monday, February 22 at 2:00pm Registration required. Fee: $10 Long Island’s East End farms operate within a unique micro-climate that balances soil and water. Join us at Salt Air Farm in Cutchogue to walk the longest dike system on our beautiful East End, created in the 1940s. Along the way, learn from farmer Prudence Wickham Heston how this unique system works, why it is important to their farm, and the challenges (and joys) of farming in a seaside environment. Enjoy",
    "source_name": "Cutchogue-New Suffolk Free Library",
    "id": "762d5087967b283a"
   },
@@ -3500,6 +3558,25 @@
    "description": "Dungeons & Dragons with the Quest Masters Guild: Adventurers needed! Fight monsters and collect treasure in fun fantasy worlds, filled with danger and magic. Perfect for new or experienced players. Your quest begins at the Commack Public Library. When you register, you are signed up for the entire series (January - April).",
    "source_name": "Commack Public Library",
    "id": "e8e67792001ff4a0"
+  },
+  {
+   "source_id": "lib-syosset",
+   "source_uid": "58629@2027-03-04T23:00:00+00:00",
+   "title": "Long Island Coin club",
+   "start": "2027-03-04T23:00:00+00:00",
+   "end": "2027-03-05T02:00:00+00:00",
+   "all_day": false,
+   "category": "records",
+   "location": {
+    "name": "Syosset Public Library",
+    "address": "Syosset Public Library, Syosset, NY",
+    "lat": 40.7987691,
+    "lon": -73.5021128
+   },
+   "url": "https://syosset.librarycalendar.com/event/long-island-coin-club-58629",
+   "description": "All community group meetings must be open to the public as per New York State Education Law.",
+   "source_name": "Syosset Public Library",
+   "id": "eac9c0b27b7f5ef4"
   },
   {
    "source_id": "tca",
