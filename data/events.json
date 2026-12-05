@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:18:08+00:00",
+ "generated_at": "2026-12-05T18:53:39+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "limarc": {
    "ok": true,
-   "count": 27
+   "count": 31
   },
   "li-press": {
    "ok": true,
@@ -131,7 +131,7 @@
   },
   "lib-hamptonbays": {
    "ok": true,
-   "count": 10
+   "count": 9
   },
   "lib-mineola": {
    "ok": true,
@@ -267,7 +267,7 @@
   },
   "lib-wantagh": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "lib-westbury": {
    "ok": true,
@@ -283,7 +283,7 @@
   },
   "gov-brookhaven": {
    "ok": true,
-   "count": 0
+   "count": 2
   },
   "gov-smithtown": {
    "ok": true,
@@ -298,8 +298,7 @@
    "count": 10
   },
   "li-museum": {
-   "ok": false,
-   "error": "508 Server Error: Loop Detected for url: https://longislandmuseum.org/?ical=1",
+   "ok": true,
    "count": 6
   },
   "old-westbury-gardens": {
@@ -311,7 +310,8 @@
    "count": 0
   },
   "book-fairies": {
-   "ok": true,
+   "ok": false,
+   "error": "406 Client Error: Not Acceptable for url: https://thebookfairies.org/?ical=1",
    "count": 7
   },
   "search": {
@@ -329,82 +329,6 @@
   }
  },
  "events": [
-  {
-   "source_id": "lib-wantagh",
-   "source_uid": "LibCal-20951-17021375@2026-12-03T10:00:00-05:00",
-   "title": "Nature Walk / Guided Hike: Stillwell Woods",
-   "start": "2026-12-03T10:00:00-05:00",
-   "end": "2026-12-03T11:30:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Wantagh Public Library",
-    "address": "Wantagh Public Library, Wantagh, NY",
-    "lat": 40.6741399,
-    "lon": -73.5112102
-   },
-   "url": "https://wantaghlibrary.libcal.com/event/17021375",
-   "description": "Led by naturalist and author Lee McAllister. Please wear appropriate attire and footwear, this is a moderate intensity, longer hike of 3 - 3.5 miles, with some hills. This is an off-site event. Meet at Stillwell Woods Main Parking Lot (25 S Woods Rd, Woodbury, NY 11797) Registration: Wantagh Public Library Cardholders: Thursday, November 12th, 2026 Out of District Cardholders: Thursday, November 19th, 2026",
-   "source_name": "Wantagh Public Library",
-   "id": "ada963db433aa9db"
-  },
-  {
-   "source_id": "lib-sachem",
-   "source_uid": "155143@2026-12-04T22:30:00+00:00",
-   "title": "Adult Dungeons & Dragons (In-Person)",
-   "start": "2026-12-04T22:30:00+00:00",
-   "end": "2026-12-05T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Sachem Public Library",
-    "address": "Sachem Public Library, Holbrook, NY",
-    "lat": 40.799376,
-    "lon": -73.0697738
-   },
-   "url": "https://sachem.librarycalendar.com/event/adult-dungeons-dragons-person-155143",
-   "description": "Adult adventurers of all skill levels are invited to play Dungeons & Dragons 5th Edition run by the Quest Masters Guild.",
-   "source_name": "Sachem Public Library",
-   "id": "8a9d56efe50ff093"
-  },
-  {
-   "source_id": "li-press",
-   "source_uid": "898783-1796405400-1796405400@events.longislandpress.com@2026-12-04T17:30:00-05:00",
-   "title": "Annual Christmas Tree Lighting at Longwood Estate",
-   "start": "2026-12-04T17:30:00-05:00",
-   "end": "2026-12-04T17:30:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Longwood Estate",
-    "address": "Longwood Estate, 205 Longwood Road, Ridge, NY, 11961, United States",
-    "lat": 40.868059,
-    "lon": -72.905976
-   },
-   "url": "https://events.longislandpress.com/event/annual-christmas-tree-lighting-at-longwood-estate/",
-   "description": "Celebrate the magic of the holiday season at the Town of Brookhaven’s Annual Christmas Tree Lighting! This event will feature festive holiday entertainment, costumed characters, and a special guest appearance by Santa Claus! Event Schedule: 5:00 PM – Gates Open 5:30 PM – Costumed Characters 6:00 PM – Holiday Entertainment Begins Be sure to visit the beautiful Holiday Train Display, featuring a fun “I Spy” game for the whole family! Guests are encouraged to bring a new, unwrapped toy to help make",
-   "source_name": "Long Island Press events",
-   "id": "6b9011c99d1b6094"
-  },
-  {
-   "source_id": "lib-hamptonbays",
-   "source_uid": "50072@2026-12-04T22:30:00+00:00",
-   "title": "D&D: One Shot Wonder",
-   "start": "2026-12-04T22:30:00+00:00",
-   "end": "2026-12-04T23:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Hampton Bays Public Library",
-    "address": "Hampton Bays Public Library, Hampton Bays, NY",
-    "lat": 40.8729677,
-    "lon": -72.520505
-   },
-   "url": "https://hamptonbays.librarycalendar.com/event/dd-one-shot-wonder-50072",
-   "description": "DM James is bringing a new adventure every week! Registration Required. 10 player max.",
-   "source_name": "Hampton Bays Public Library",
-   "id": "886f9fab41aad1b9"
-  },
   {
    "source_id": "li-press",
    "source_uid": "899014-1796414400-1796421600@events.longislandpress.com@2026-12-04T20:00:00-05:00",
@@ -521,7 +445,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "f6c6763c-e610-48da-b11a-87119819f689@2026-12-05T10:00:00-05:00",
+   "source_uid": "fcf1c63e-adc1-40c1-84de-431f7fc81854@2026-12-05T10:00:00-05:00",
    "title": "Festival of Games",
    "start": "2026-12-05T10:00:00-05:00",
    "end": "2026-12-06T10:00:00-05:00",
@@ -536,7 +460,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
    "source_name": "Cradle of Aviation Museum",
-   "id": "5b733d7b36e560f1"
+   "id": "d725730b77ef17ea"
   },
   {
    "source_id": "lib-goldcoast",
@@ -556,6 +480,25 @@
    "description": "For teens and adults; In the Casual Commander format (C1-C2 level decks), players of all skills are welcome, including anyone looking to get into Magic: The Gathering! Drop in, bring your deck(s) or use one provided by the library, learn, play and eat snacks!",
    "source_name": "Gold Coast Public Library",
    "id": "b8834cda252f666c"
+  },
+  {
+   "source_id": "li-press",
+   "source_uid": "897373-1796482800-1796500800@events.longislandpress.com@2026-12-05T15:00:00-05:00",
+   "title": "Mineola Village Holiday Festival",
+   "start": "2026-12-05T15:00:00-05:00",
+   "end": "2026-12-05T20:00:00-05:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Mineola Memorial Park",
+    "address": "Mineola Memorial Park, 195 Marcellus Road, Mineola, NY, 11501, United States",
+    "lat": 40.7440398,
+    "lon": -73.6465973
+   },
+   "url": "https://events.longislandpress.com/event/mineola-village-holiday-festival/",
+   "description": "Experience the magic of the holiday season at the Mineola Village Holiday Festival! Enjoy two festive weekends as Mineola Memorial Park transforms into a winter wonderland filled with dazzling holiday lights, festive decorations, live entertainment, shopping, and seasonal fun for the whole family! Enjoy magical holiday performances featuring the Frozen Sisters and other beloved princesses, take a FREE ride aboard the Polar Express around the park, and explore a festive holiday marketplace inside",
+   "source_name": "Long Island Press events",
+   "id": "6b756b74af87a4cb"
   },
   {
    "source_id": "lib-quogue",
@@ -958,10 +901,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2026-12-09T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2026-12-09T19:00:00-05:00",
-   "end": "2026-12-09T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2026-12-09T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2026-12-09T19:15:00-05:00",
+   "end": "2026-12-09T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -973,7 +916,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "ad30e9dfefabd06d"
+   "id": "c69a41b69cb92cfa"
   },
   {
    "source_id": "lib-cutchogue",
@@ -1240,6 +1183,25 @@
    "description": "Model & Toy Train Meet with all gauges sold and traded. Pricing: Adults $3 • Families $5Children 12 and under are FREE! Tables: $20 for non-members; $15 for TCA Members",
    "source_name": "Train Collectors Association",
    "id": "4a11e2e2618675df"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "2fnjbjbc86osdldce46s7r7ts6@google.com@2026-12-12T08:00:00-05:00",
+   "title": "VE Test Session",
+   "start": "2026-12-12T08:00:00-05:00",
+   "end": "2026-12-12T09:30:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Levittown Hall",
+    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
+    "lat": 40.7525401,
+    "lon": -73.5410751
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "c56d0080ef914bf8"
   },
   {
    "source_id": "tca",
@@ -1566,7 +1528,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "e50e268f-bb1b-4885-8c68-75ec5dee9d52@2026-12-18T18:00:00-05:00",
+   "source_uid": "d27dabd3-fefb-4517-ad90-5a9fda124f5d@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1581,7 +1543,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c88c54617e6fb540"
+   "id": "642ffbc6b1e6cb0a"
   },
   {
    "source_id": "lib-sachem",
@@ -1620,6 +1582,25 @@
    "description": "DM James is bringing a new adventure every week! Registration Required. 10 player max.",
    "source_name": "Hampton Bays Public Library",
    "id": "deb5d60203b255b5"
+  },
+  {
+   "source_id": "gov-brookhaven",
+   "source_uid": "https://www.brookhavenny.gov/Calendar.aspx?EID=5225@2026-12-19T10:00:00-05:00",
+   "title": "Christmas Bird Count",
+   "start": "2026-12-19T10:00:00-05:00",
+   "end": "2026-12-19T23:59:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "100 Trustees Road",
+    "address": "100 Trustees Road, Stony Brook, NY 11790",
+    "lat": 40.9340018,
+    "lon": -73.1449107
+   },
+   "url": "https://www.brookhavenny.gov/Calendar.aspx?EID=5225",
+   "description": "",
+   "source_name": "Town of Brookhaven",
+   "id": "6fb111c0f7318db7"
   },
   {
    "source_id": "lib-centermoriches",
@@ -2155,22 +2136,22 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2027-01-09T08:00:00-05:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-01-09T09:00:00-05:00",
    "title": "VE Test Session",
-   "start": "2027-01-09T08:00:00-05:00",
-   "end": "2027-01-09T09:30:00-05:00",
+   "start": "2027-01-09T09:00:00-05:00",
+   "end": "2027-01-09T10:30:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
    },
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "a8e5cf1ff38e997f"
+   "id": "c4625f6780e89fd5"
   },
   {
    "source_id": "lib-portjeff",
@@ -2345,10 +2326,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-01-13T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-01-13T19:00:00-05:00",
-   "end": "2027-01-13T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-01-13T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2027-01-13T19:15:00-05:00",
+   "end": "2027-01-13T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -2360,7 +2341,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "357afc548efc917e"
+   "id": "b7ffac508395fb2d"
   },
   {
    "source_id": "lib-johnjermain",
@@ -2399,6 +2380,25 @@
    "description": "Explore the basics of 3D printing and learn how to submit requests to our 3D printing service. Each attendee will select an object to be 3D printed after the program. You will be notified after the program when your item is ready to be picked up. This program will take place in The Space, the library's newest area for all things creative!",
    "source_name": "Comsewogue Public Library",
    "id": "463893bebd0311d3"
+  },
+  {
+   "source_id": "lib-sachem",
+   "source_uid": "193580@2027-01-15T22:30:00+00:00",
+   "title": "Adult Dungeons & Dragons (In-Person)",
+   "start": "2027-01-15T22:30:00+00:00",
+   "end": "2027-01-16T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Sachem Public Library",
+    "address": "Sachem Public Library, Holbrook, NY",
+    "lat": 40.799376,
+    "lon": -73.0697738
+   },
+   "url": "https://sachem.librarycalendar.com/event/adult-dungeons-dragons-person-193580",
+   "description": "Adult adventurers of all skill levels are invited to play Dungeons & Dragons 5th Edition run by the Quest Masters Guild.",
+   "source_name": "Sachem Public Library",
+   "id": "b1fcaf48a3f06e0a"
   },
   {
    "source_id": "lib-syosset",
@@ -3105,10 +3105,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-02-10T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-02-10T19:00:00-05:00",
-   "end": "2027-02-10T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-02-10T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2027-02-10T19:15:00-05:00",
+   "end": "2027-02-10T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -3120,7 +3120,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "8e749e38b1b54f22"
+   "id": "ca807bee2a7ae108"
   },
   {
    "source_id": "lib-johnjermain",
@@ -3235,6 +3235,25 @@
    "description": "Join us in the Great Backyard Bird Count, a global citizen science project! For four days in February, everyone is invited to spend time in their favorite places watching and counting as many birds as they can find and reporting them. You don’t even have to go outside - you can count the birds you see on your feeder while looking out the window! Pick up the Great Backyard Bird Count packets at the library starting February 1. Tally sheets from the Bird Counting Packet should be returned to the l",
    "source_name": "Longwood Public Library",
    "id": "e8bdeab7802470c1"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-02-13T09:00:00-05:00",
+   "title": "VE Test Session",
+   "start": "2027-02-13T09:00:00-05:00",
+   "end": "2027-02-13T10:30:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "cf776565c48fe82b"
   },
   {
    "source_id": "lib-longwood",
@@ -3599,10 +3618,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-03-10T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-03-10T19:00:00-05:00",
-   "end": "2027-03-10T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-03-10T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2027-03-10T19:15:00-05:00",
+   "end": "2027-03-10T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -3614,7 +3633,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "4bbf755e7bda5da3"
+   "id": "8688d5c54de007ba"
   },
   {
    "source_id": "lib-farmingdale",
@@ -3656,22 +3675,22 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2027-03-13T08:00:00-05:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-03-13T09:00:00-05:00",
    "title": "VE Test Session",
-   "start": "2027-03-13T08:00:00-05:00",
-   "end": "2027-03-13T09:30:00-05:00",
+   "start": "2027-03-13T09:00:00-05:00",
+   "end": "2027-03-13T10:30:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
    },
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "d0a48e2fc65f4a82"
+   "id": "f3b3d68bcc30e841"
   },
   {
    "source_id": "lib-eastislip",
@@ -3750,6 +3769,25 @@
    "id": "857e15a8782377dd"
   },
   {
+   "source_id": "limarc",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-04-10T09:00:00-04:00",
+   "title": "VE Test Session",
+   "start": "2027-04-10T09:00:00-04:00",
+   "end": "2027-04-10T10:30:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "6c7e1370db459cd3"
+  },
+  {
    "source_id": "book-fairies",
    "source_uid": "10116-1807435800-1807448400@thebookfairies.org@2027-04-11T09:30:00-04:00",
    "title": "April Book Fair",
@@ -3770,10 +3808,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-04-14T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-04-14T19:00:00-04:00",
-   "end": "2027-04-14T21:30:00-04:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-04-14T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2027-04-14T19:15:00-04:00",
+   "end": "2027-04-14T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -3785,7 +3823,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "fed2bd4cc77dcf86"
+   "id": "244af4e83530401a"
   },
   {
    "source_id": "manual",
@@ -3903,29 +3941,29 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2027-05-08T08:00:00-04:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-05-08T09:00:00-04:00",
    "title": "VE Test Session",
-   "start": "2027-05-08T08:00:00-04:00",
-   "end": "2027-05-08T09:30:00-04:00",
+   "start": "2027-05-08T09:00:00-04:00",
+   "end": "2027-05-08T10:30:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
    },
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "0f3eb0b0afce308c"
+   "id": "ae06f383e0a72289"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-05-12T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-05-12T19:00:00-04:00",
-   "end": "2027-05-12T21:30:00-04:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-05-12T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2027-05-12T19:15:00-04:00",
+   "end": "2027-05-12T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -3937,7 +3975,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "e7a932c6c67c74bc"
+   "id": "8feea692e5c86ad4"
   },
   {
    "source_id": "tca",
@@ -3979,10 +4017,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-06-09T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-06-09T19:00:00-04:00",
-   "end": "2027-06-09T21:30:00-04:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-06-09T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2027-06-09T19:15:00-04:00",
+   "end": "2027-06-09T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -3994,7 +4032,26 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "f61b8899c1cbc08e"
+   "id": "7786e7240d71c886"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-06-12T09:00:00-04:00",
+   "title": "VE Test Session",
+   "start": "2027-06-12T09:00:00-04:00",
+   "end": "2027-06-12T10:30:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "a1b7601b46fe1a0d"
   },
   {
    "source_id": "li-museum",
@@ -4017,29 +4074,29 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2027-07-10T08:00:00-04:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-07-10T09:00:00-04:00",
    "title": "VE Test Session",
-   "start": "2027-07-10T08:00:00-04:00",
-   "end": "2027-07-10T09:30:00-04:00",
+   "start": "2027-07-10T09:00:00-04:00",
+   "end": "2027-07-10T10:30:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
    },
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "4ee3201f8b963a52"
+   "id": "2bab375a0e4d23eb"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-07-14T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-07-14T19:00:00-04:00",
-   "end": "2027-07-14T21:30:00-04:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-07-14T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2027-07-14T19:15:00-04:00",
+   "end": "2027-07-14T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4051,7 +4108,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "e276b35848698f37"
+   "id": "ed11db12dff5fa35"
   },
   {
    "source_id": "manual",
@@ -4074,10 +4131,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-08-11T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-08-11T19:00:00-04:00",
-   "end": "2027-08-11T21:30:00-04:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-08-11T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2027-08-11T19:15:00-04:00",
+   "end": "2027-08-11T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4089,33 +4146,33 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "c541da840b217ba8"
+   "id": "efe614ddc629b924"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-09-08T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-09-08T19:00:00-04:00",
-   "end": "2027-09-08T21:30:00-04:00",
-   "all_day": false,
-   "category": "ham-radio",
-   "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
-   },
-   "url": "https://limarc.org/",
-   "description": "",
-   "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "5e824c62c50acd51"
-  },
-  {
-   "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2027-09-11T08:00:00-04:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-08-14T09:00:00-04:00",
    "title": "VE Test Session",
-   "start": "2027-09-11T08:00:00-04:00",
-   "end": "2027-09-11T09:30:00-04:00",
+   "start": "2027-08-14T09:00:00-04:00",
+   "end": "2027-08-14T10:30:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "d755a6175d0dc031"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-09-08T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2027-09-08T19:15:00-04:00",
+   "end": "2027-09-08T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4127,7 +4184,26 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "5ec22262e3573ca6"
+   "id": "7c11185c44b66e83"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-09-11T09:00:00-04:00",
+   "title": "VE Test Session",
+   "start": "2027-09-11T09:00:00-04:00",
+   "end": "2027-09-11T10:30:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "c063aeb27de5491c"
   },
   {
    "source_id": "tca",
@@ -4150,10 +4226,29 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-10-13T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-10-13T19:00:00-04:00",
-   "end": "2027-10-13T21:30:00-04:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-10-09T09:00:00-04:00",
+   "title": "VE Test Session",
+   "start": "2027-10-09T09:00:00-04:00",
+   "end": "2027-10-09T10:30:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "d4e36f9d8438b358"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-10-13T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2027-10-13T19:15:00-04:00",
+   "end": "2027-10-13T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4165,7 +4260,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "d1b16da6525f011f"
+   "id": "d03a964e4fa22775"
   },
   {
    "source_id": "eastern-tca",
@@ -4207,10 +4302,10 @@
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-11-10T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-11-10T19:00:00-05:00",
-   "end": "2027-11-10T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-11-10T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2027-11-10T19:15:00-05:00",
+   "end": "2027-11-10T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4222,14 +4317,33 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "f1205380d56aadb9"
+   "id": "0c0fea141d0cae37"
   },
   {
    "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2027-11-13T08:00:00-05:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-11-13T09:00:00-05:00",
    "title": "VE Test Session",
-   "start": "2027-11-13T08:00:00-05:00",
-   "end": "2027-11-13T09:30:00-05:00",
+   "start": "2027-11-13T09:00:00-05:00",
+   "end": "2027-11-13T10:30:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "b6ac5df2a1e5bfb5"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-12-08T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2027-12-08T19:15:00-05:00",
+   "end": "2027-12-08T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4241,52 +4355,33 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "b36d1da3f5b83318"
+   "id": "f3739ee950b2e368"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-12-08T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2027-12-08T19:00:00-05:00",
-   "end": "2027-12-08T21:30:00-05:00",
-   "all_day": false,
-   "category": "ham-radio",
-   "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
-   },
-   "url": "https://limarc.org/",
-   "description": "",
-   "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "1b8bc1aa13fc13bd"
-  },
-  {
-   "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2028-01-08T08:00:00-05:00",
+   "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-12-11T09:00:00-05:00",
    "title": "VE Test Session",
-   "start": "2028-01-08T08:00:00-05:00",
-   "end": "2028-01-08T09:30:00-05:00",
+   "start": "2027-12-11T09:00:00-05:00",
+   "end": "2027-12-11T10:30:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
+    "name": "Haypath Road Park",
+    "address": "Haypath Road Park, 240 Haypath Rd, Old Bethpage, NY 11804, USA",
+    "lat": 40.7633649,
+    "lon": -73.4579096
    },
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "34d3349c92317a61"
+   "id": "8b61609b1e20855f"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-01-12T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2028-01-12T19:00:00-05:00",
-   "end": "2028-01-12T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-01-12T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2028-01-12T19:15:00-05:00",
+   "end": "2028-01-12T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4298,14 +4393,14 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "20b24f372de6ed8f"
+   "id": "de1afd2b50812ab2"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-02-09T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2028-02-09T19:00:00-05:00",
-   "end": "2028-02-09T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-02-09T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2028-02-09T19:15:00-05:00",
+   "end": "2028-02-09T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4317,14 +4412,14 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "ed9ce588e7e09c61"
+   "id": "fbaf13bd8efc3014"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-03-08T19:00:00-05:00",
-   "title": "LIMARC General Meeting",
-   "start": "2028-03-08T19:00:00-05:00",
-   "end": "2028-03-08T21:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-03-08T19:15:00-05:00",
+   "title": "General Meeting",
+   "start": "2028-03-08T19:15:00-05:00",
+   "end": "2028-03-08T21:15:00-05:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4336,14 +4431,14 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "344bdf9ba95c9947"
+   "id": "ab7be43fc700a2f4"
   },
   {
    "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2028-03-11T08:00:00-05:00",
-   "title": "VE Test Session",
-   "start": "2028-03-11T08:00:00-05:00",
-   "end": "2028-03-11T09:30:00-05:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-04-12T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2028-04-12T19:15:00-04:00",
+   "end": "2028-04-12T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4355,14 +4450,14 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "b424fa32b4f7da9f"
+   "id": "c22b83de644facc9"
   },
   {
    "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-04-12T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2028-04-12T19:00:00-04:00",
-   "end": "2028-04-12T21:30:00-04:00",
+   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-05-10T19:15:00-04:00",
+   "title": "General Meeting",
+   "start": "2028-05-10T19:15:00-04:00",
+   "end": "2028-05-10T21:15:00-04:00",
    "all_day": false,
    "category": "ham-radio",
    "location": {
@@ -4374,45 +4469,7 @@
    "url": "https://limarc.org/",
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "96bbf2f2b81ecc87"
-  },
-  {
-   "source_id": "limarc",
-   "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2028-05-10T19:00:00-04:00",
-   "title": "LIMARC General Meeting",
-   "start": "2028-05-10T19:00:00-04:00",
-   "end": "2028-05-10T21:30:00-04:00",
-   "all_day": false,
-   "category": "ham-radio",
-   "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
-   },
-   "url": "https://limarc.org/",
-   "description": "",
-   "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "b1d9d355e62ff64c"
-  },
-  {
-   "source_id": "limarc",
-   "source_uid": "5f78nobg8oo5csc5d07b76li4q@google.com@2028-05-13T08:00:00-04:00",
-   "title": "VE Test Session",
-   "start": "2028-05-13T08:00:00-04:00",
-   "end": "2028-05-13T09:30:00-04:00",
-   "all_day": false,
-   "category": "ham-radio",
-   "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
-   },
-   "url": "https://limarc.org/",
-   "description": "",
-   "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "3a04428dcf643ff6"
+   "id": "385e6d37dfff5fd2"
   }
  ]
 }
