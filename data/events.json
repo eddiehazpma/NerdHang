@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T18:53:39+00:00",
+ "generated_at": "2026-12-06T18:50:11+00:00",
  "sources": {
   "rmli": {
    "ok": true,
-   "count": 5
+   "count": 3
   },
   "tca": {
    "ok": true,
-   "count": 21
+   "count": 19
   },
   "eastern-tca": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "li-press": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "cradle-of-aviation": {
    "ok": true,
@@ -127,7 +127,7 @@
   },
   "lib-goldcoast": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "lib-hamptonbays": {
    "ok": true,
@@ -147,7 +147,7 @@
   },
   "lib-quogue": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "lib-southcountry": {
    "ok": true,
@@ -175,7 +175,7 @@
   },
   "lib-sayville": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "lib-wyandanch": {
    "ok": true,
@@ -295,7 +295,7 @@
   },
   "sofo": {
    "ok": true,
-   "count": 10
+   "count": 7
   },
   "li-museum": {
    "ok": true,
@@ -310,9 +310,8 @@
    "count": 0
   },
   "book-fairies": {
-   "ok": false,
-   "error": "406 Client Error: Not Acceptable for url: https://thebookfairies.org/?ical=1",
-   "count": 7
+   "ok": true,
+   "count": 6
   },
   "search": {
    "ok": true,
@@ -330,122 +329,8 @@
  },
  "events": [
   {
-   "source_id": "li-press",
-   "source_uid": "899014-1796414400-1796421600@events.longislandpress.com@2026-12-04T20:00:00-05:00",
-   "title": "FREE Holiday Model Train Show: Polar Express + Thomas at NLOE",
-   "start": "2026-12-04T20:00:00-05:00",
-   "end": "2026-12-04T22:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Nassau Lionel Operating Engineers (NLOE)",
-    "address": "Nassau Lionel Operating Engineers (NLOE), 2953 Hempstead Tpke (entrance in rear, behind Sabor a Colombia), Levittown, NY, 11756",
-    "lat": 40.7254432,
-    "lon": -73.5265629
-   },
-   "url": "https://events.longislandpress.com/event/free-holiday-model-train-show-polar-express-thomas-at-nloe/",
-   "description": "FREE holiday model train show! The Polar Express, Thomas and friends and lit-up holiday trains run through Long Island’s largest operating O-gauge layout, built by hand since 1983 by the Nassau Lionel Operating Engineers (NLOE), a local not-for-profit model railroad club. No tickets needed and all ages are welcome. Plus a raffle for a complete train table with a train set. When: Fri Dec 4 and Dec 11, 8 to 10 PM. Sat and Sun Dec 5-6 and Dec 12-13, 1 to 4 PM. Where: 2953 Hempstead Tpke, Levittown.",
-   "source_name": "Long Island Press events",
-   "id": "fb4a9f2ff8c41bb4"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "25820-1796385600-1796479200@www.tcatrains.org@2026-12-04T12:00:00-05:00",
-   "title": "TCA Terminus Chapter Meet",
-   "start": "2026-12-04T12:00:00-05:00",
-   "end": "2026-12-05T14:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "VFW Post 5408",
-    "address": "VFW Post 5408, 4764 Cobb Parkway NW, Acworth, Georgia, 30101",
-    "lat": 34.0659329,
-    "lon": -84.6768796
-   },
-   "url": "https://www.tcatrains.org/event/tca-terminus-chapter-meet-6/",
-   "description": "ATLANTA TOY & MODEL TRAIN SHOW Show Times: Noon to 5 p.m. on Friday, December 4; 9 a.m. to 2 p.m. on Saturday, December 5 • Operating Train Layouts • Parts • Appraisals • New and Antique Toy & Model Trains • Over 100 Tables of Trains! TCA Members $10 each—Accompanying Spouses are FREE! General Public $10 per person. Children 17 and Under with accompanying adult: FREE!",
-   "source_name": "Train Collectors Association",
-   "id": "9d2ddbf788679ee4"
-  },
-  {
-   "source_id": "sofo",
-   "source_uid": "40470-1796468400-1796473800@sofo.org@2026-12-05T11:00:00-05:00",
-   "title": "Annual Decorate a Holiday Tree for the Birds",
-   "start": "2026-12-05T11:00:00-05:00",
-   "end": "2026-12-05T12:30:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "SOFO",
-    "address": "",
-    "lat": 34.1023985,
-    "lon": -84.1399906
-   },
-   "url": "https://sofo.org/calendar/annual-decorate-a-holiday-tree-for-the-birds/",
-   "description": "Feeding wild birds in winter is especially important in our area, where development has removed a good deal of natural winter food resources for local birds. Join the SOFO staff in what has become a holiday tradition and make bird-friendly decorations for a holiday tree using seeds, dried fruits, and some surprising additions. You’ll also be able to make some of these treats to take home and use as decorations on your own “holiday tree” for the birds. Bring a shoebox or shopping bag to take home",
-   "source_name": "South Fork Natural History Museum (SoFo)",
-   "id": "c7ee16e3d81f2056"
-  },
-  {
-   "source_id": "rmli",
-   "source_uid": "10474-1796490000-1796500800@www.rmli.org@2026-12-05T17:00:00-05:00",
-   "title": "Annual Member Appreciation Dinner - Birchwood of Polish Town",
-   "start": "2026-12-05T17:00:00-05:00",
-   "end": "2026-12-05T20:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Railroad Museum of Long Island",
-    "address": "416 Griffing Ave, Riverhead, NY 11901",
-    "lat": 40.9205153,
-    "lon": -72.6662
-   },
-   "url": "https://www.rmli.org/event/annual_member_appreciation_dinner/",
-   "description": "",
-   "source_name": "Railroad Museum of Long Island",
-   "id": "6fc49ea72730ffee"
-  },
-  {
-   "source_id": "lib-quogue",
-   "source_uid": "39798@2026-12-05T23:00:00+00:00",
-   "title": "Dungeons and Dragons",
-   "start": "2026-12-05T23:00:00+00:00",
-   "end": "2026-12-06T01:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Quogue Library",
-    "address": "Quogue Library, Quogue, NY",
-    "lat": 40.8189844,
-    "lon": -72.5993501
-   },
-   "url": "https://quogue.librarycalendar.com/event/dungeons-and-dragons-39798",
-   "description": "Quogue Library's very own Dungeon Master, Stephen Jordan invites D&D newbies and experts to join the club! Use a pre-made character or make your own. Zoom link will be emailed to all registrants 24 hours prior to program.",
-   "source_name": "Quogue Library",
-   "id": "d3a3ce46c18606c3"
-  },
-  {
-   "source_id": "sofo",
-   "source_uid": "40498-1796482800-1796486400@sofo.org@2026-12-05T15:00:00-05:00",
-   "title": "East End Environment Series: Sea Turtle Conservation with Maxine Montello",
-   "start": "2026-12-05T15:00:00-05:00",
-   "end": "2026-12-05T16:00:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "SOFO",
-    "address": "",
-    "lat": 34.1023985,
-    "lon": -84.1399906
-   },
-   "url": "https://sofo.org/calendar/east-end-environment-series-sea-turtle-conservation-with-maxine-montello/",
-   "description": "Maxine Montello, Executive Director of the New York Marine Rescue Center (NYMRC), will discuss the challenges facing sea turtles in New York waters, including cold-stunning, vessel strikes, and entanglement. The presentation will highlight NYMRC’s work rehabilitating stranded and injured sea turtles, as well as ongoing research efforts to better understand their health, ecology, and conservation needs. Maxine will also share findings from NYMRC’s research efforts, using satellite telemetry to tr",
-   "source_name": "South Fork Natural History Museum (SoFo)",
-   "id": "d958bea6541e5e49"
-  },
-  {
    "source_id": "cradle-of-aviation",
-   "source_uid": "fcf1c63e-adc1-40c1-84de-431f7fc81854@2026-12-05T10:00:00-05:00",
+   "source_uid": "5858dece-e739-4d1a-ac2a-9050de01dca9@2026-12-05T10:00:00-05:00",
    "title": "Festival of Games",
    "start": "2026-12-05T10:00:00-05:00",
    "end": "2026-12-06T10:00:00-05:00",
@@ -460,26 +345,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
    "source_name": "Cradle of Aviation Museum",
-   "id": "d725730b77ef17ea"
-  },
-  {
-   "source_id": "lib-goldcoast",
-   "source_uid": "19252@2026-12-05T19:00:00+00:00",
-   "title": "Magic: The Gathering: The Gathering",
-   "start": "2026-12-05T19:00:00+00:00",
-   "end": "2026-12-05T22:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Gold Coast Public Library",
-    "address": "Gold Coast Public Library, Glen Head, NY",
-    "lat": 40.8358047,
-    "lon": -73.6224555
-   },
-   "url": "https://goldcoast.librarycalendar.com/event/magic-gathering-gathering-19252",
-   "description": "For teens and adults; In the Casual Commander format (C1-C2 level decks), players of all skills are welcome, including anyone looking to get into Magic: The Gathering! Drop in, bring your deck(s) or use one provided by the library, learn, play and eat snacks!",
-   "source_name": "Gold Coast Public Library",
-   "id": "b8834cda252f666c"
+   "id": "7a0f9ad5f9b33025"
   },
   {
    "source_id": "li-press",
@@ -501,82 +367,6 @@
    "id": "6b756b74af87a4cb"
   },
   {
-   "source_id": "lib-quogue",
-   "source_uid": "50131@2026-12-05T18:00:00+00:00",
-   "title": "Next-Level 3D Printing",
-   "start": "2026-12-05T18:00:00+00:00",
-   "end": "2026-12-05T19:00:00+00:00",
-   "all_day": false,
-   "category": "makers",
-   "location": {
-    "name": "Quogue Library",
-    "address": "Quogue Library, Quogue, NY",
-    "lat": 40.8189844,
-    "lon": -72.5993501
-   },
-   "url": "https://quogue.librarycalendar.com/event/next-level-3d-printing-50131",
-   "description": "Take your skills to the next level with our intermediate 3D printing workshop! This course moves beyond the basics to focus on practical and elevated design for makers ready to explore how much 3D printers have to offer. All ages are welcome.",
-   "source_name": "Quogue Library",
-   "id": "e427af8807ea2cdc"
-  },
-  {
-   "source_id": "rmli",
-   "source_uid": "10473-1796470200-1796482800@www.rmli.org@2026-12-05T11:30:00-05:00",
-   "title": "Open House with Santa at Riverhead",
-   "start": "2026-12-05T11:30:00-05:00",
-   "end": "2026-12-05T15:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Railroad Museum of Long Island",
-    "address": "416 Griffing Ave, Riverhead, NY 11901",
-    "lat": 40.9205153,
-    "lon": -72.6662
-   },
-   "url": "https://www.rmli.org/event/open_house_with_santa_at_riverhead_1/",
-   "description": "",
-   "source_name": "Railroad Museum of Long Island",
-   "id": "c5bdc0922ef216db"
-  },
-  {
-   "source_id": "sofo",
-   "source_uid": "40507-1796464800-1796472000@sofo.org@2026-12-05T10:00:00-05:00",
-   "title": "Seal Cruise, co-sponsored with CRESLI",
-   "start": "2026-12-05T10:00:00-05:00",
-   "end": "2026-12-05T12:00:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Southampton",
-    "address": "",
-    "lat": 36.6959378,
-    "lon": -77.1586002
-   },
-   "url": "https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-24/",
-   "description": "For the fourth year in a row, the Coastal Research and Education Society of Long Island (CRESLI) and the South Fork Natural History Museum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a 2-hour expedition led by a CRESLI scientist to observe, photograph, and collect data on the variety and distribution of seals in Shinnecock Bay. You will discover the different seal species found in our waters, along with the traits and behaviors that help these animals flourish. Learn abo",
-   "source_name": "South Fork Natural History Museum (SoFo)",
-   "id": "0693d6174bbca13e"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "26438-1796461200-1796482800@www.tcatrains.org@2026-12-05T09:00:00-05:00",
-   "title": "TCA Gateway Chapter Beer and Brat Train Show",
-   "start": "2026-12-05T09:00:00-05:00",
-   "end": "2026-12-05T15:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Orlando’s",
-    "address": "Orlando’s, 4300 Hoffmeister Ave, Saint Louis, Missouri, 63125, United States",
-    "lat": 38.5430352,
-    "lon": -90.2974058
-   },
-   "url": "https://www.tcatrains.org/event/tca-gateway-chapter-beer-and-brat-train-show/",
-   "description": "Swap meet for all scales and railroad-related items. **The first 50 Children get a FREE HO Train Car when accompanied by an adult! Refreshments & Operating Displays ADMISSION: $5 per person, Children under 12 FREETABLES: $25 each Now at Orlando’s on Hoffmeister Avenue in Saint Louis, MO.",
-   "source_name": "Train Collectors Association",
-   "id": "81055952a3093ede"
-  },
-  {
    "source_id": "tca",
    "source_uid": "27419-1796464800-1796572800@www.tcatrains.org@2026-12-05T10:00:00-05:00",
    "title": "TCA Palmetto Chapter Myrtle Beach SC Meet",
@@ -594,44 +384,6 @@
    "description": "Joint Meet w/the Grand Strand Model Railroaders at a new location: the North Shore Oceanfront Resort (info below) MEET HOURS:Saturday, December 5: 10 a.m. to 5 p.m.Sunday, December 6: 10 a.m. to 4 p.m. COST: $7 per person.Children Under 12 are FREE! TABLES: Regular Price: $35/tableTCA Member Discount: $30/table(Indicate that you are a TCA member and provide your TCA # on the application form) Come check out Palmetto’s hospitality table promoting TCA membership. We will have “white elephant” dona",
    "source_name": "Train Collectors Association",
    "id": "4a61dfae8d421834"
-  },
-  {
-   "source_id": "lib-sayville",
-   "source_uid": "71424@2026-12-05T18:00:00+00:00",
-   "title": "Welcome Winter",
-   "start": "2026-12-05T18:00:00+00:00",
-   "end": "2026-12-05T21:00:00+00:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Sayville Library",
-    "address": "Sayville Library, Sayville, NY",
-    "lat": 40.7358333,
-    "lon": -73.08
-   },
-   "url": "https://www.sayvillelibrary.org/event/copy-welcome-winter-71424",
-   "description": "All Ages - Family Program Join us for our annual celebration with Crafts, Family Gingerbread House Decorating, Games, Karaoke, Letters to Santa, Tasty Treats, Trackless Train Rides, & More!",
-   "source_name": "Sayville Library",
-   "id": "522f57686a62ad1b"
-  },
-  {
-   "source_id": "book-fairies",
-   "source_uid": "9909-1796549400-1796562000@thebookfairies.org@2026-12-06T09:30:00-05:00",
-   "title": "December Book Fair",
-   "start": "2026-12-06T09:30:00-05:00",
-   "end": "2026-12-06T13:00:00-05:00",
-   "all_day": false,
-   "category": "records",
-   "location": {
-    "name": "Book Fairies Book Bank",
-    "address": "220 Miller Place, Hicksville, NY 11801",
-    "lat": 40.7868013,
-    "lon": -73.516173
-   },
-   "url": "https://thebookfairies.org/calendar-event/december-book-fair/",
-   "description": "[vc_row][vc_column][vc_column_text]Register For December Book Fair Book Fairies hosts monthly Book Fairs for schools and organizations supporting under-resourced areas across Long Island and New York City. Attendees can hand pick an unlimited number of gently used, high-interest, age-appropriate books to support literacy programming.*Schools must have Title I status or have at least 50% of their student body eligible to receive free/reduced lunch. The books will be separated into the following c",
-   "source_name": "The Book Fairies",
-   "id": "a921ebc4b5ab1e8c"
   },
   {
    "source_id": "rmli",
@@ -1528,7 +1280,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "d27dabd3-fefb-4517-ad90-5a9fda124f5d@2026-12-18T18:00:00-05:00",
+   "source_uid": "761ed14d-55f1-4dc7-b676-b3edaada5ee7@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1543,7 +1295,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "642ffbc6b1e6cb0a"
+   "id": "de9c774c5fdcce83"
   },
   {
    "source_id": "lib-sachem",
@@ -1867,6 +1619,25 @@
    "description": "3D printing fun for everyone! Bring the whole family to this all-ages, beginner-friendly workshop. Learn how 3D printing works and design a unique project. Because 3D prints take time to create, your finished items will be ready for pickup within two weeks.",
    "source_name": "Quogue Library",
    "id": "b879742119968b32"
+  },
+  {
+   "source_id": "lib-quogue",
+   "source_uid": "39801@2026-12-26T23:00:00+00:00",
+   "title": "Dungeons and Dragons",
+   "start": "2026-12-26T23:00:00+00:00",
+   "end": "2026-12-27T01:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Quogue Library",
+    "address": "Quogue Library, Quogue, NY",
+    "lat": 40.8189844,
+    "lon": -72.5993501
+   },
+   "url": "https://quogue.librarycalendar.com/event/dungeons-and-dragons-39801",
+   "description": "Quogue Library's very own Dungeon Master, Stephen Jordan invites D&D newbies and experts to join the club! Use a pre-made character or make your own. Zoom link will be emailed to all registrants 24 hours prior to program.",
+   "source_name": "Quogue Library",
+   "id": "45e76d7ae27e839f"
   },
   {
    "source_id": "lib-portjeff",
