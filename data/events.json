@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06T18:50:11+00:00",
+ "generated_at": "2026-12-07T23:56:16+00:00",
  "sources": {
   "rmli": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "tca": {
    "ok": true,
-   "count": 19
+   "count": 18
   },
   "eastern-tca": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "li-press": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "cradle-of-aviation": {
    "ok": true,
@@ -171,7 +171,7 @@
   },
   "lib-longwood": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "lib-sayville": {
    "ok": true,
@@ -294,12 +294,13 @@
    "count": 0
   },
   "sofo": {
-   "ok": true,
+   "ok": false,
+   "error": "504 Server Error: Gateway Timeout for url: https://sofo.org/?ical=1",
    "count": 7
   },
   "li-museum": {
    "ok": true,
-   "count": 6
+   "count": 5
   },
   "old-westbury-gardens": {
    "ok": true,
@@ -329,82 +330,6 @@
  },
  "events": [
   {
-   "source_id": "cradle-of-aviation",
-   "source_uid": "5858dece-e739-4d1a-ac2a-9050de01dca9@2026-12-05T10:00:00-05:00",
-   "title": "Festival of Games",
-   "start": "2026-12-05T10:00:00-05:00",
-   "end": "2026-12-06T10:00:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "Cradle of Aviation Museum",
-    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
-    "lat": 40.7271175,
-    "lon": -73.6044605
-   },
-   "url": "https://www.cradleofaviation.org/",
-   "description": "<b>Festival of Games: A Holiday Shopping & Gaming Event</b> Cradle-Con and Long Island Retro Gaming Expo are proud to present Festival of Games – a holiday-themed extravaganza of shopping and gaming experiences. Join us on Saturday, December 5th, and Sunday, December 6th, from 10:00 am to 5:00 pm, and shop a variety of local small businesses for retro video games, toys, comics, and collectibles, and enjoy a slew of unique retro gaming experiences. Admission includes free unlimited gameplay on ov",
-   "source_name": "Cradle of Aviation Museum",
-   "id": "7a0f9ad5f9b33025"
-  },
-  {
-   "source_id": "li-press",
-   "source_uid": "897373-1796482800-1796500800@events.longislandpress.com@2026-12-05T15:00:00-05:00",
-   "title": "Mineola Village Holiday Festival",
-   "start": "2026-12-05T15:00:00-05:00",
-   "end": "2026-12-05T20:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Mineola Memorial Park",
-    "address": "Mineola Memorial Park, 195 Marcellus Road, Mineola, NY, 11501, United States",
-    "lat": 40.7440398,
-    "lon": -73.6465973
-   },
-   "url": "https://events.longislandpress.com/event/mineola-village-holiday-festival/",
-   "description": "Experience the magic of the holiday season at the Mineola Village Holiday Festival! Enjoy two festive weekends as Mineola Memorial Park transforms into a winter wonderland filled with dazzling holiday lights, festive decorations, live entertainment, shopping, and seasonal fun for the whole family! Enjoy magical holiday performances featuring the Frozen Sisters and other beloved princesses, take a FREE ride aboard the Polar Express around the park, and explore a festive holiday marketplace inside",
-   "source_name": "Long Island Press events",
-   "id": "6b756b74af87a4cb"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "27419-1796464800-1796572800@www.tcatrains.org@2026-12-05T10:00:00-05:00",
-   "title": "TCA Palmetto Chapter Myrtle Beach SC Meet",
-   "start": "2026-12-05T10:00:00-05:00",
-   "end": "2026-12-06T16:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "North Shore Oceanfront Resort",
-    "address": "North Shore Oceanfront Resort, 201 75th Avenue North, Myrtle Beach, SC, 29572, United States",
-    "lat": 33.742287,
-    "lon": -78.81543
-   },
-   "url": "https://www.tcatrains.org/event/tca-palmetto-chapter-myrtle-beach-sc-meet/",
-   "description": "Joint Meet w/the Grand Strand Model Railroaders at a new location: the North Shore Oceanfront Resort (info below) MEET HOURS:Saturday, December 5: 10 a.m. to 5 p.m.Sunday, December 6: 10 a.m. to 4 p.m. COST: $7 per person.Children Under 12 are FREE! TABLES: Regular Price: $35/tableTCA Member Discount: $30/table(Indicate that you are a TCA member and provide your TCA # on the application form) Come check out Palmetto’s hospitality table promoting TCA membership. We will have “white elephant” dona",
-   "source_name": "Train Collectors Association",
-   "id": "4a61dfae8d421834"
-  },
-  {
-   "source_id": "rmli",
-   "source_uid": "10475-1796556600-1796569200@www.rmli.org@2026-12-06T11:30:00-05:00",
-   "title": "Open House with Santa at Riverhead",
-   "start": "2026-12-06T11:30:00-05:00",
-   "end": "2026-12-06T15:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Railroad Museum of Long Island",
-    "address": "416 Griffing Ave, Riverhead, NY 11901",
-    "lat": 40.9205153,
-    "lon": -72.6662
-   },
-   "url": "https://www.rmli.org/event/open_house_with_santa_at_riverhead_2/",
-   "description": "",
-   "source_name": "Railroad Museum of Long Island",
-   "id": "6c6d3da3b72030f7"
-  },
-  {
    "source_id": "sofo",
    "source_uid": "40478-1796560200-1796560200@sofo.org@2026-12-06T12:30:00-05:00",
    "title": "Seal Walk at Cupsogue County Park, Westhampton",
@@ -422,25 +347,6 @@
    "description": "Several species of seals come to visit Long Island during the colder winter months in search of food. The three most common species that visit Long Island at this time of year are harbor seals, gray seals, and harp seals. Join us for a guided walk during low tide and learn more about these mammalian winter visitors and how to safely view them. Walk Leader: Rebecca Rogers, SOFO Environmental Educator This program is for adults & children ages 5 and up. For non-members, there is a $5 fee per perso",
    "source_name": "South Fork Natural History Museum (SoFo)",
    "id": "21c4f7b082a2b6ce"
-  },
-  {
-   "source_id": "li-museum",
-   "source_uid": "10000290-1796558400-1796576400@longislandmuseum.org@2026-12-06T12:00:00-05:00",
-   "title": "Winter Open House - FREE ADMISSION!",
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": "2026-12-06T17:00:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "The Long Island Museum",
-    "address": "1200 Route 25A, Stony Brook, NY 11790",
-    "lat": 40.9302945,
-    "lon": -73.1151874
-   },
-   "url": "https://longislandmuseum.org/event/winter-open-house-2026/",
-   "description": "Take a break from holiday prep and visit our two fall exhibitions: Enduring Heart: Native American Long Island and American Palette: LIMarts Members’ Exhibition; step back in time in our Carriage Museum, and enjoy mini pop-up Gilded Age carriage tours, and learn about New York in the age of opulence. Admission is free for all! No registration is required.",
-   "source_name": "The Long Island Museum",
-   "id": "17f4a50e6aabfa34"
   },
   {
    "source_id": "lib-levittown",
@@ -685,7 +591,7 @@
     "lon": -72.4857223
    },
    "url": "https://cutchogue.librarycalendar.com/event/new-york-botanical-garden-holiday-train-show-79726",
-   "description": "NEW YORK BOTANICAL GARDEN HOLIDAY TRAIN SHOW Wednesday, December 9, 2026 9:00am Depart King Kullen Cutchogue/4:00pm Depart NYBG Registration required. Fee: $60 (non-refundable) Join us on a trip to the New York Botanical Garden's Holiday Train Show. Be transported to a winter wonderland as model trains zip through an enchanting display of more than 175 landmarks including the Statue of Liberty, Brooklyn Bridge, and Rockefeller Center, each delightfully re-created from natural materials-birch bar",
+   "description": "NEW YORK BOTANICAL GARDEN HOLIDAY TRAIN SHOW Wednesday, December 9, 2026 9:00am Depart King Kullen Cutchogue/4:00pm Depart NYBG Here is the itinerary for the New York Botanical Gardens Bus trip on Wednesday, December 9, 2026. 9:00 AM - BUS LEAVES KING KULLEN CUTCHOGUE 12:00 PM – Arrive. Use the bathroom, check out the Visitor Center of the Garden. 12:15 PM – Guided Tour of the Holiday Train Show. 1:15 PM – Guided Tour ends. 1:30 PM – Lunch (on your own), either at the Pine Tree Café for somethin",
    "source_name": "Cutchogue-New Suffolk Free Library",
    "id": "449a32dff24d6f8e"
   },
@@ -1280,7 +1186,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "761ed14d-55f1-4dc7-b676-b3edaada5ee7@2026-12-18T18:00:00-05:00",
+   "source_uid": "3315d589-c393-469d-acb6-1f2741ee58bc@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1295,7 +1201,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "de9c774c5fdcce83"
+   "id": "aa86c1e7d32ec7af"
   },
   {
    "source_id": "lib-sachem",
@@ -1638,6 +1544,25 @@
    "description": "Quogue Library's very own Dungeon Master, Stephen Jordan invites D&D newbies and experts to join the club! Use a pre-made character or make your own. Zoom link will be emailed to all registrants 24 hours prior to program.",
    "source_name": "Quogue Library",
    "id": "45e76d7ae27e839f"
+  },
+  {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "8fcea8ab-f8c6-44be-936d-03c812ec416a@2026-12-26T00:00:00-05:00",
+   "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
+   "start": "2026-12-26T00:00:00-05:00",
+   "end": "2026-12-26T00:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "67389868cde475c1"
   },
   {
    "source_id": "lib-portjeff",
@@ -3329,6 +3254,25 @@
    "description": "Join Ms. Lois and other teens to hang out to watch Anime and talk about your favorite Manga/Anime series.",
    "source_name": "Uniondale Public Library",
    "id": "52a9289c51b8414e"
+  },
+  {
+   "source_id": "lib-longwood",
+   "source_uid": "204219@2027-02-27T14:30:00+00:00",
+   "title": "Seal Walk at Cupsogue Beach",
+   "start": "2027-02-27T14:30:00+00:00",
+   "end": "2027-02-27T16:00:00+00:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Longwood Public Library",
+    "address": "Longwood Public Library, Middle Island, NY",
+    "lat": 40.8820789,
+    "lon": -72.9440591
+   },
+   "url": "https://www.longwoodlibrary.org/event/seal-walk-cupsogue-beach-204219",
+   "description": "Learn about over-wintering seals and other wildlife on this guided nature walk at Cupsogue Beach County Park with AMSEAS and naturalist Karrthik Pitchayan from CEED. Bring your binoculars for a chance to see the seals. Weather permitting. Details to know before you go: - Meet us at Cupsogue Beach County Park located at 975 Dune Road in Westhampton Beach. We will meet at the Northwest corner of the parking lot. (You will need to provide your own transportation to the park.) - The walk is approxim",
+   "source_name": "Longwood Public Library",
+   "id": "b4b28e4d1ebcce3c"
   },
   {
    "source_id": "lib-commack",
