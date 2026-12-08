@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:56:16+00:00",
+ "generated_at": "2026-12-08T22:02:29+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -39,11 +39,11 @@
   },
   "lib-longbeach": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "lib-sachem": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "lib-islip": {
    "ok": true,
@@ -63,11 +63,11 @@
   },
   "lib-levittown": {
    "ok": true,
-   "count": 10
+   "count": 13
   },
   "lib-syosset": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "lib-manhasset": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   "lib-centermoriches": {
    "ok": true,
-   "count": 1
+   "count": 4
   },
   "lib-coldspringharbor": {
    "ok": true,
@@ -131,7 +131,7 @@
   },
   "lib-hamptonbays": {
    "ok": true,
-   "count": 9
+   "count": 8
   },
   "lib-mineola": {
    "ok": true,
@@ -294,8 +294,7 @@
    "count": 0
   },
   "sofo": {
-   "ok": false,
-   "error": "504 Server Error: Gateway Timeout for url: https://sofo.org/?ical=1",
+   "ok": true,
    "count": 7
   },
   "li-museum": {
@@ -329,139 +328,6 @@
   }
  },
  "events": [
-  {
-   "source_id": "sofo",
-   "source_uid": "40478-1796560200-1796560200@sofo.org@2026-12-06T12:30:00-05:00",
-   "title": "Seal Walk at Cupsogue County Park, Westhampton",
-   "start": "2026-12-06T12:30:00-05:00",
-   "end": "2026-12-06T12:30:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Westhampton",
-    "address": "",
-    "lat": 40.825042,
-    "lon": -72.6709984
-   },
-   "url": "https://sofo.org/calendar/seal-walk-at-cupsogue-county-park-westhampton/",
-   "description": "Several species of seals come to visit Long Island during the colder winter months in search of food. The three most common species that visit Long Island at this time of year are harbor seals, gray seals, and harp seals. Join us for a guided walk during low tide and learn more about these mammalian winter visitors and how to safely view them. Walk Leader: Rebecca Rogers, SOFO Environmental Educator This program is for adults & children ages 5 and up. For non-members, there is a $5 fee per perso",
-   "source_name": "South Fork Natural History Museum (SoFo)",
-   "id": "21c4f7b082a2b6ce"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "36431@2026-12-07T22:30:00+00:00",
-   "title": "Adult Program: Dungeons & Dragons",
-   "start": "2026-12-07T22:30:00+00:00",
-   "end": "2026-12-08T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/adult-program-dungeons-dragons-36431",
-   "description": "This program is a continuation from Sept - October.",
-   "source_name": "Levittown Public Library",
-   "id": "f3d510d36d4fb9cb"
-  },
-  {
-   "source_id": "lib-brentwood",
-   "source_uid": "146679@2026-12-07T23:00:00+00:00",
-   "title": "Anime Night for Adults",
-   "start": "2026-12-07T23:00:00+00:00",
-   "end": "2026-12-08T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Brentwood Public Library",
-    "address": "Brentwood Public Library, Brentwood, NY",
-    "lat": 40.782634,
-    "lon": -73.2566332
-   },
-   "url": "https://brentwood.librarycalendar.com/event/anime-night-adults-146679",
-   "description": "Watch and discuss your favorite anime, discover new shows, or just come for the camaraderie.",
-   "source_name": "Brentwood Public Library",
-   "id": "7077f24b0bb4e502"
-  },
-  {
-   "source_id": "lib-syosset",
-   "source_uid": "61795@2026-12-07T23:30:00+00:00",
-   "title": "Dungeons & Dragons - Winter Campaign with DM Eric",
-   "start": "2026-12-07T23:30:00+00:00",
-   "end": "2026-12-08T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Syosset Public Library",
-    "address": "Syosset Public Library, Syosset, NY",
-    "lat": 40.7987691,
-    "lon": -73.5021128
-   },
-   "url": "https://syosset.librarycalendar.com/event/dungeons-dragons-winter-campaign-dm-eric-61795",
-   "description": "Sign up once and continue on your quest for 3 months. DM Eric will guide your way through this fun and exciting adventure. Adventures last for 3 months, when you register, please make sure you can come to all dates. Registration for SSD residents begins November 24, all others one week later if available. Disclaimer - All children under 12 must have a parent/guardian in the building at all times. - If you arrive more than 10 minutes past the stated start time of the program, your spot may be giv",
-   "source_name": "Syosset Public Library",
-   "id": "739dca5aab6b3165"
-  },
-  {
-   "source_id": "lib-sachem",
-   "source_uid": "206104@2026-12-07T23:30:00+00:00",
-   "title": "Introduction to Magic: The Gathering (In Person)",
-   "start": "2026-12-07T23:30:00+00:00",
-   "end": "2026-12-08T01:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Sachem Public Library",
-    "address": "Sachem Public Library, Holbrook, NY",
-    "lat": 40.799376,
-    "lon": -73.0697738
-   },
-   "url": "https://sachem.librarycalendar.com/event/introduction-magic-gathering-person-206104",
-   "description": "Studio classes are limited to Adult Sachem Cardholders Only, unless otherwise noted. Registered adults may be accompanied by a teen age 16 or above. Learn how to play the popular trading card game Magic: The Gathering (MTG) as well as make some custom accessories. Registration Required. $5 Materials Fee.",
-   "source_name": "Sachem Public Library",
-   "id": "b5a85d99bd87cc12"
-  },
-  {
-   "source_id": "lib-longbeach",
-   "source_uid": "139709@2026-12-07T23:30:00+00:00",
-   "title": "Magic: The Gathering",
-   "start": "2026-12-07T23:30:00+00:00",
-   "end": "2026-12-08T01:15:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Long Beach Public Library",
-    "address": "Long Beach Public Library, Long Beach, NY",
-    "lat": 40.5889343,
-    "lon": -73.6675057
-   },
-   "url": "https://longbeachpl.librarycalendar.com/event/magic-gathering-139709",
-   "description": "Magic: The Gathering Do you love playing the trading card game Magic: The Gathering? Or perhaps you'd like to learn how to play, or have an interest in role playing games or the fantasy genre. If that's the case, then this program is for you! Don't worry if you don't have cards, the library has cards for you to use. This program is for ages 12 & up.",
-   "source_name": "Long Beach Public Library",
-   "id": "996a3241f8506285"
-  },
-  {
-   "source_id": "lib-oceanside",
-   "source_uid": "42882@2026-12-08T01:30:00+00:00",
-   "title": "3-D Printer Class Evening",
-   "start": "2026-12-08T01:30:00+00:00",
-   "end": "2026-12-08T02:30:00+00:00",
-   "all_day": false,
-   "category": "makers",
-   "location": {
-    "name": "Oceanside Library",
-    "address": "Oceanside Library, Oceanside, NY",
-    "lat": 40.6415414,
-    "lon": -73.6384997
-   },
-   "url": "https://oceansidepl.librarycalendar.com/event/3-d-printer-class-evening-42882",
-   "description": "Class laptops are available for the first 9 people. The class is intended for adults, however, children are more than welcome to attend with a parent or guardian present.",
-   "source_name": "Oceanside Library",
-   "id": "eada1f7502ef5ed2"
-  },
   {
    "source_id": "lib-franklinsquare",
    "source_uid": "LibCal-20873-17906873@2026-12-08T18:00:00-05:00",
@@ -499,44 +365,6 @@
    "description": "Bring a deck or borrow a ready commander deck to duel.",
    "source_name": "Port Jefferson Free Library",
    "id": "31783d1455c7935b"
-  },
-  {
-   "source_id": "lib-hamptonbays",
-   "source_uid": "50076@2026-12-08T20:30:00+00:00",
-   "title": "Magic: The Gathering 101",
-   "start": "2026-12-08T20:30:00+00:00",
-   "end": "2026-12-08T21:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Hampton Bays Public Library",
-    "address": "Hampton Bays Public Library, Hampton Bays, NY",
-    "lat": 40.8729677,
-    "lon": -72.520505
-   },
-   "url": "https://hamptonbays.librarycalendar.com/event/magic-gathering-101-50076",
-   "description": "Come play Magic: The Gathering with friends, whether you've been playing for years or you want to learn! Feel free to bring your own deck or use one of our pre–built ones!",
-   "source_name": "Hampton Bays Public Library",
-   "id": "df7dfe0355ed6008"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "28193@2026-12-08T15:30:00+00:00",
-   "title": "Tabletop Game Days",
-   "start": "2026-12-08T15:30:00+00:00",
-   "end": "2026-12-08T20:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-28193",
-   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
-   "source_name": "Levittown Public Library",
-   "id": "58429c268417068f"
   },
   {
    "source_id": "lib-oceanside",
@@ -1186,7 +1014,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "3315d589-c393-469d-acb6-1f2741ee58bc@2026-12-18T18:00:00-05:00",
+   "source_uid": "899d8866-4d45-4996-946b-a3310cd82582@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1201,7 +1029,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "aa86c1e7d32ec7af"
+   "id": "f549c4f6bf60404a"
   },
   {
    "source_id": "lib-sachem",
@@ -1240,6 +1068,25 @@
    "description": "DM James is bringing a new adventure every week! Registration Required. 10 player max.",
    "source_name": "Hampton Bays Public Library",
    "id": "deb5d60203b255b5"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40537-1797616800-1797624000@sofo.org@2026-12-18T18:00:00-05:00",
+   "title": "What's Up in the Night Sky?",
+   "start": "2026-12-18T18:00:00-05:00",
+   "end": "2026-12-18T20:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "SoFo",
+    "address": "377 Bridgehampton/Sag Harbor Turnpike, Bridgehampton, NY 11932",
+    "lat": 40.9480676,
+    "lon": -72.3010563
+   },
+   "url": "https://sofo.org/calendar/whats-up-in-the-night-sky/",
+   "description": "Join us for an evening of exploration as we celebrate the winter solstice with a free, in-person lecture, “Winter Stargazing: A Journey Through the Night Sky.” You’ll learn about the celestial events heading our way in the coming months. We’ll also guide you through the iconic constellations that adorn the winter sky, including the majestic Orion and the bright twins of Gemini; you’ll learn about their mythology, significance, and how to identify them from your own backyard. Weather permitting, ",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "41f9dab70138cfeb"
   },
   {
    "source_id": "gov-brookhaven",
@@ -1547,7 +1394,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "8fcea8ab-f8c6-44be-936d-03c812ec416a@2026-12-26T00:00:00-05:00",
+   "source_uid": "567ced83-3487-4a1e-85cd-6333c5435253@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -1562,7 +1409,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "67389868cde475c1"
+   "id": "ee5f77f69e20670e"
   },
   {
    "source_id": "lib-portjeff",
@@ -1582,6 +1429,25 @@
    "description": "Journey on a side quest story. See Khan for help to build your character ahead of the program.",
    "source_name": "Port Jefferson Free Library",
    "id": "2783707464208343"
+  },
+  {
+   "source_id": "lib-brentwood",
+   "source_uid": "146682@2026-12-28T23:00:00+00:00",
+   "title": "Anime Night for Adults",
+   "start": "2026-12-28T23:00:00+00:00",
+   "end": "2026-12-29T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Brentwood Public Library",
+    "address": "Brentwood Public Library, Brentwood, NY",
+    "lat": 40.782634,
+    "lon": -73.2566332
+   },
+   "url": "https://brentwood.librarycalendar.com/event/anime-night-adults-146682",
+   "description": "Watch and discuss your favorite anime, discover new shows, or just come for the camaraderie.",
+   "source_name": "Brentwood Public Library",
+   "id": "94a0457cbe5aed9d"
   },
   {
    "source_id": "lib-longbeach",
@@ -1658,6 +1524,25 @@
    "description": "",
    "source_name": "East Islip Public Library",
    "id": "411ae1827258f0a6"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "28196@2026-12-29T15:30:00+00:00",
+   "title": "Tabletop Game Days",
+   "start": "2026-12-29T15:30:00+00:00",
+   "end": "2026-12-29T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-28196",
+   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
+   "source_name": "Levittown Public Library",
+   "id": "1af8c9bedd27f1bf"
   },
   {
    "source_id": "lib-sachem",
@@ -2116,23 +2001,42 @@
    "id": "10529f5aec8785b0"
   },
   {
-   "source_id": "lib-islandpark",
-   "source_uid": "LibCal-21090-18029193@2027-01-16T10:30:00-05:00",
-   "title": "Dungeons & Dragons",
-   "start": "2027-01-16T10:30:00-05:00",
-   "end": "2027-01-16T12:00:00-05:00",
+   "source_id": "lib-levittown",
+   "source_uid": "37761@2027-01-15T23:00:00+00:00",
+   "title": "TableTop Games Nights",
+   "start": "2027-01-15T23:00:00+00:00",
+   "end": "2027-01-16T01:45:00+00:00",
    "all_day": false,
    "category": "computers",
    "location": {
-    "name": "Island Park Public Library",
-    "address": "Island Park Public Library, Island Park, NY",
-    "lat": 40.6022222,
-    "lon": -73.6561111
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
    },
-   "url": "https://islandparklibrary.libcal.com/event/18029193",
-   "description": "Grades 4 through 8. (Adults 18 may not attend.) Learn about this classic TRPG (tabletop role-playing game), then join a campaign with our own DM (“Dungeon Master”) and other players in the months ahead! Registration required, online or by phone.",
-   "source_name": "Island Park Public Library",
-   "id": "3d03154abd4acca6"
+   "url": "https://levittown.librarycalendar.com/event/tabletop-games-nights-37761",
+   "description": "Register you and your friends. Four-person registration limit. Join along or bring friends to play. You may bring your own cards and games.",
+   "source_name": "Levittown Public Library",
+   "id": "dc8138d1de39370a"
+  },
+  {
+   "source_id": "lib-centermoriches",
+   "source_uid": "19424@2027-01-16T17:00:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-16T17:00:00+00:00",
+   "end": "2027-01-16T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Center Moriches Free Public Library",
+    "address": "Center Moriches Free Public Library, Center Moriches, NY",
+    "lat": 40.8004106,
+    "lon": -72.7882914
+   },
+   "url": "https://centermoriches.librarycalendar.com/event/dungeons-dragons-19424",
+   "description": "Transform yourself into a powerful hero and join us for an epic journey of mystery and magic where you can meet fellow adventurers, battle monsters, and win treasure. Beginner friendly. This program is for adults only. Bring a pen and paper. CMOR Cardholders only, space is limited.",
+   "source_name": "Center Moriches Free Public Library",
+   "id": "584539535a5566ae"
   },
   {
    "source_id": "tca",
@@ -2420,6 +2324,25 @@
    "id": "7950d8939670fb70"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "38507@2027-01-25T22:30:00+00:00",
+   "title": "Adult Dungeons & Dragons",
+   "start": "2027-01-25T22:30:00+00:00",
+   "end": "2027-01-26T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/adult-dungeons-dragons-38507",
+   "description": "Join us for an imaginative adventure! There is no session on February 15. Limit 1 spot per reservation. If you are unable to register online, please call 516-731-5728 ext. 211.",
+   "source_name": "Levittown Public Library",
+   "id": "cf8fc6e4c7fb8b7f"
+  },
+  {
    "source_id": "lib-sachem",
    "source_uid": "208761@2027-01-25T23:00:00+00:00",
    "title": "How to Choose and Use Your Telescope (In Person)",
@@ -2705,6 +2628,25 @@
    "id": "9f362303c9f353b1"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "38508@2027-02-01T22:30:00+00:00",
+   "title": "Adult Dungeons & Dragons",
+   "start": "2027-02-01T22:30:00+00:00",
+   "end": "2027-02-02T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/adult-dungeons-dragons-38508",
+   "description": "Join us for an imaginative adventure! There is no session on February 15. Limit 1 spot per reservation. If you are unable to register online, please call 516-731-5728 ext. 211.",
+   "source_name": "Levittown Public Library",
+   "id": "098ccff4f1c819ef"
+  },
+  {
    "source_id": "lib-oceanside",
    "source_uid": "42884@2027-02-02T01:30:00+00:00",
    "title": "3-D Printer Class Evening",
@@ -2781,23 +2723,42 @@
    "id": "dfbcc222f3108663"
   },
   {
-   "source_id": "lib-portjeff",
-   "source_uid": "37829@2027-02-08T23:00:00+00:00",
-   "title": "Adult Dungeons and Dragons",
-   "start": "2027-02-08T23:00:00+00:00",
-   "end": "2027-02-09T01:00:00+00:00",
+   "source_id": "lib-levittown",
+   "source_uid": "38509@2027-02-08T22:30:00+00:00",
+   "title": "Adult Dungeons & Dragons",
+   "start": "2027-02-08T22:30:00+00:00",
+   "end": "2027-02-09T01:30:00+00:00",
    "all_day": false,
    "category": "computers",
    "location": {
-    "name": "Port Jefferson Free Library",
-    "address": "Port Jefferson Free Library, Port Jefferson, NY",
-    "lat": 40.9469225,
-    "lon": -73.0664401
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
    },
-   "url": "https://portjeff.librarycalendar.com/event/adult-dungeons-and-dragons-37829",
-   "description": "Veterans and novices are welcome. Create a character and bring a fantasy world to life. Each session is unique so attend one or both sessions.",
-   "source_name": "Port Jefferson Free Library",
-   "id": "df787b9d32cf7207"
+   "url": "https://levittown.librarycalendar.com/event/adult-dungeons-dragons-38509",
+   "description": "Join us for an imaginative adventure! There is no session on February 15. Limit 1 spot per reservation. If you are unable to register online, please call 516-731-5728 ext. 211.",
+   "source_name": "Levittown Public Library",
+   "id": "d66e8d75ef9fa292"
+  },
+  {
+   "source_id": "lib-centermoriches",
+   "source_uid": "19499@2027-02-08T23:30:00+00:00",
+   "title": "Whale Watching with Fish Guy Photos",
+   "start": "2027-02-08T23:30:00+00:00",
+   "end": "2027-02-09T00:30:00+00:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Center Moriches Free Public Library",
+    "address": "Center Moriches Free Public Library, Center Moriches, NY",
+    "lat": 40.8004106,
+    "lon": -72.7882914
+   },
+   "url": "https://centermoriches.librarycalendar.com/event/whale-watching-fish-guy-photos-19499",
+   "description": "Join the Fish Guy for a breathtaking visual journey through his incredible collection of photos and videos. Experience the thrill of whale watching from the comfort of your seat and discover the diverse species of whales and dolphins that thrive in the waters surrounding Long Island! All Suffolk County Cardholders are welcome, but please register.",
+   "source_name": "Center Moriches Free Public Library",
+   "id": "586f4e239ae3b212"
   },
   {
    "source_id": "limarc",
@@ -3142,6 +3103,25 @@
    "id": "87a512f584f0b5f5"
   },
   {
+   "source_id": "lib-centermoriches",
+   "source_uid": "19425@2027-02-20T17:00:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-02-20T17:00:00+00:00",
+   "end": "2027-02-20T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Center Moriches Free Public Library",
+    "address": "Center Moriches Free Public Library, Center Moriches, NY",
+    "lat": 40.8004106,
+    "lon": -72.7882914
+   },
+   "url": "https://centermoriches.librarycalendar.com/event/dungeons-dragons-19425",
+   "description": "Transform yourself into a powerful hero and join us for an epic journey of mystery and magic where you can meet fellow adventurers, battle monsters, and win treasure. Beginner friendly. This program is for adults only. Bring a pen and paper. CMOR Cardholders only, space is limited.",
+   "source_name": "Center Moriches Free Public Library",
+   "id": "47c1a8e36da153e3"
+  },
+  {
    "source_id": "lib-cutchogue",
    "source_uid": "83756@2027-02-20T21:30:00+00:00",
    "title": "Full Moon Walk at Downs Farm",
@@ -3273,6 +3253,25 @@
    "description": "Learn about over-wintering seals and other wildlife on this guided nature walk at Cupsogue Beach County Park with AMSEAS and naturalist Karrthik Pitchayan from CEED. Bring your binoculars for a chance to see the seals. Weather permitting. Details to know before you go: - Meet us at Cupsogue Beach County Park located at 975 Dune Road in Westhampton Beach. We will meet at the Northwest corner of the parking lot. (You will need to provide your own transportation to the park.) - The walk is approxim",
    "source_name": "Longwood Public Library",
    "id": "b4b28e4d1ebcce3c"
+  },
+  {
+   "source_id": "lib-oceanside",
+   "source_uid": "42885@2027-03-02T01:30:00+00:00",
+   "title": "3-D Printer Class Evening",
+   "start": "2027-03-02T01:30:00+00:00",
+   "end": "2027-03-02T02:30:00+00:00",
+   "all_day": false,
+   "category": "makers",
+   "location": {
+    "name": "Oceanside Library",
+    "address": "Oceanside Library, Oceanside, NY",
+    "lat": 40.6415414,
+    "lon": -73.6384997
+   },
+   "url": "https://oceansidepl.librarycalendar.com/event/3-d-printer-class-evening-42885",
+   "description": "Class laptops are available for the first 9 people. The class is intended for adults, however, children are more than welcome to attend with a parent or guardian present.",
+   "source_name": "Oceanside Library",
+   "id": "60323242b50baed4"
   },
   {
    "source_id": "lib-commack",
