@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:02:29+00:00",
+ "generated_at": "2026-12-10T01:02:42+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "cradle-of-aviation": {
    "ok": true,
-   "count": 2
+   "count": 4
   },
   "lib-brentwood": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "lib-longbeach": {
    "ok": true,
-   "count": 1
+   "count": 3
   },
   "lib-sachem": {
    "ok": true,
@@ -55,7 +55,7 @@
   },
   "lib-portjeff": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "lib-massapequa": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "lib-levittown": {
    "ok": true,
-   "count": 13
+   "count": 14
   },
   "lib-syosset": {
    "ok": true,
@@ -115,7 +115,7 @@
   },
   "lib-cutchogue": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "lib-easthampton": {
    "ok": true,
@@ -163,7 +163,7 @@
   },
   "lib-harborfields": {
    "ok": true,
-   "count": 0
+   "count": 1
   },
   "lib-jericho": {
    "ok": true,
@@ -187,7 +187,7 @@
   },
   "lib-eastmeadow": {
    "ok": true,
-   "count": 0
+   "count": 1
   },
   "lib-elmont": {
    "ok": true,
@@ -199,7 +199,7 @@
   },
   "lib-franklinsquare": {
    "ok": true,
-   "count": 2
+   "count": 1
   },
   "lib-freeport": {
    "ok": true,
@@ -238,8 +238,9 @@
    "count": 0
   },
   "lib-islandpark": {
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='islandparklibrary.libcal.com', port=443): Read timed out. (read timeout=30)",
+   "count": 2
   },
   "lib-johnjermain": {
    "ok": true,
@@ -267,7 +268,7 @@
   },
   "lib-wantagh": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "lib-westbury": {
    "ok": true,
@@ -329,63 +330,6 @@
  },
  "events": [
   {
-   "source_id": "lib-franklinsquare",
-   "source_uid": "LibCal-20873-17906873@2026-12-08T18:00:00-05:00",
-   "title": "Dungeons & Dragons for Adults \"New Campaign\"",
-   "start": "2026-12-08T18:00:00-05:00",
-   "end": "2026-12-08T19:30:00-05:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Franklin Square Public Library",
-    "address": "Franklin Square Public Library, Franklin Square, NY",
-    "lat": 40.700236,
-    "lon": -73.676448
-   },
-   "url": "https://franklinsquarepl.libcal.com/event/17906873",
-   "description": "Seeking adventurers for an adult Dungeons & Dragons game. All skill levels welcome! Hosted by local Dungeon Master Peter M.",
-   "source_name": "Franklin Square Public Library",
-   "id": "93db6025b04339ad"
-  },
-  {
-   "source_id": "lib-portjeff",
-   "source_uid": "35333@2026-12-08T22:00:00+00:00",
-   "title": "Magic the Gathering: Commander",
-   "start": "2026-12-08T22:00:00+00:00",
-   "end": "2026-12-08T23:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Port Jefferson Free Library",
-    "address": "Port Jefferson Free Library, Port Jefferson, NY",
-    "lat": 40.9469225,
-    "lon": -73.0664401
-   },
-   "url": "https://portjeff.librarycalendar.com/event/magic-gathering-commander-35333",
-   "description": "Bring a deck or borrow a ready commander deck to duel.",
-   "source_name": "Port Jefferson Free Library",
-   "id": "31783d1455c7935b"
-  },
-  {
-   "source_id": "lib-oceanside",
-   "source_uid": "24282@2026-12-09T01:00:00+00:00",
-   "title": "D&D for Adults",
-   "start": "2026-12-09T01:00:00+00:00",
-   "end": "2026-12-09T03:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Oceanside Library",
-    "address": "Oceanside Library, Oceanside, NY",
-    "lat": 40.6415414,
-    "lon": -73.6384997
-   },
-   "url": "https://oceansidepl.librarycalendar.com/event/dd-adults-24282",
-   "description": "The Oceanside Public Library is pleased to bring its patrons the opportunity to participate in the TTRPG, Tabletop Role play game, Dungeons and Dragons. We look forward to creating a welcoming and creative space for traveling, heist, adventures, and wherever your campaign leads you in the Oceanside Public Library's Civic Center's Community Rooms every 2nd and 4th Tuesday of the Month. For ages 18 +.",
-   "source_name": "Oceanside Library",
-   "id": "9557edb40effc6f7"
-  },
-  {
    "source_id": "limarc",
    "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2026-12-09T19:15:00-05:00",
    "title": "General Meeting",
@@ -403,25 +347,6 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "c69a41b69cb92cfa"
-  },
-  {
-   "source_id": "lib-cutchogue",
-   "source_uid": "79726@2026-12-09T14:00:00+00:00",
-   "title": "NEW YORK BOTANICAL GARDEN HOLIDAY TRAIN SHOW",
-   "start": "2026-12-09T14:00:00+00:00",
-   "end": "2026-12-09T21:00:00+00:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Cutchogue-New Suffolk Free Library",
-    "address": "Cutchogue-New Suffolk Free Library, Cutchogue, NY",
-    "lat": 41.0091205,
-    "lon": -72.4857223
-   },
-   "url": "https://cutchogue.librarycalendar.com/event/new-york-botanical-garden-holiday-train-show-79726",
-   "description": "NEW YORK BOTANICAL GARDEN HOLIDAY TRAIN SHOW Wednesday, December 9, 2026 9:00am Depart King Kullen Cutchogue/4:00pm Depart NYBG Here is the itinerary for the New York Botanical Gardens Bus trip on Wednesday, December 9, 2026. 9:00 AM - BUS LEAVES KING KULLEN CUTCHOGUE 12:00 PM – Arrive. Use the bathroom, check out the Visitor Center of the Garden. 12:15 PM – Guided Tour of the Holiday Train Show. 1:15 PM – Guided Tour ends. 1:30 PM – Lunch (on your own), either at the Pine Tree Café for somethin",
-   "source_name": "Cutchogue-New Suffolk Free Library",
-   "id": "449a32dff24d6f8e"
   },
   {
    "source_id": "lib-johnjermain",
@@ -1014,7 +939,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "899d8866-4d45-4996-946b-a3310cd82582@2026-12-18T18:00:00-05:00",
+   "source_uid": "40995a81-07fe-497c-ae40-e582ef46a08a@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -1029,7 +954,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "f549c4f6bf60404a"
+   "id": "f0782fa9f4965250"
   },
   {
    "source_id": "lib-sachem",
@@ -1374,6 +1299,25 @@
    "id": "b879742119968b32"
   },
   {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "f610f736-9f14-4db1-8c1b-35758916a35a@2026-12-26T00:00:00-05:00",
+   "title": "December Break 2026",
+   "start": "2026-12-26T00:00:00-05:00",
+   "end": "2027-01-03T17:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "de30c5debc626048"
+  },
+  {
    "source_id": "lib-quogue",
    "source_uid": "39801@2026-12-26T23:00:00+00:00",
    "title": "Dungeons and Dragons",
@@ -1394,7 +1338,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "567ced83-3487-4a1e-85cd-6333c5435253@2026-12-26T00:00:00-05:00",
+   "source_uid": "d5a05aef-eac1-46a0-86a1-73c72e08700d@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -1409,7 +1353,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "ee5f77f69e20670e"
+   "id": "05b263763462d33f"
   },
   {
    "source_id": "lib-portjeff",
@@ -1562,6 +1506,44 @@
    "description": "Watch anime and make a paper good luck charm!",
    "source_name": "Sachem Public Library",
    "id": "0a91defed24131a7"
+  },
+  {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "6d1bebad-53a5-422a-b9c3-d028a7a61fa7@2027-01-02T00:00:00-05:00",
+   "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
+   "start": "2027-01-02T00:00:00-05:00",
+   "end": "2027-01-02T00:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "77641456febfd570"
+  },
+  {
+   "source_id": "lib-longbeach",
+   "source_uid": "139711@2027-01-04T23:30:00+00:00",
+   "title": "Magic: The Gathering",
+   "start": "2027-01-04T23:30:00+00:00",
+   "end": "2027-01-05T01:15:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Long Beach Public Library",
+    "address": "Long Beach Public Library, Long Beach, NY",
+    "lat": 40.5889343,
+    "lon": -73.6675057
+   },
+   "url": "https://longbeachpl.librarycalendar.com/event/magic-gathering-139711",
+   "description": "Magic: The Gathering Do you love playing the trading card game Magic: The Gathering? Or perhaps you'd like to learn how to play, or have an interest in role playing games or the fantasy genre. If that's the case, then this program is for you! Don't worry if you don't have cards, the library has cards for you to use. This program is for ages 12 & up.",
+   "source_name": "Long Beach Public Library",
+   "id": "9d8a3baa85c76ef2"
   },
   {
    "source_id": "lib-oceanside",
@@ -1811,6 +1793,25 @@
    "id": "1ffbe3caf43768a1"
   },
   {
+   "source_id": "lib-harborfields",
+   "source_uid": "111621@2027-01-11T21:45:00+00:00",
+   "title": "Light Up the Night Sky: The Legend of Orion!",
+   "start": "2027-01-11T21:45:00+00:00",
+   "end": "2027-01-11T22:30:00+00:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Harborfields Public Library",
+    "address": "Harborfields Public Library, Greenlawn, NY",
+    "lat": 40.8711966,
+    "lon": -73.3668394
+   },
+   "url": "https://www.harborfieldslibrary.org/event/uncover-magic-snowflakes-111621",
+   "description": "Discover the legendary story of Orion the Hunter and learn how to spot his famous constellation in our winter night sky! Craft your own constellation projector using toilet paper tubes, pushpins, and flashlights to light up your room with stars.",
+   "source_name": "Harborfields Public Library",
+   "id": "1a3e76edbae17e93"
+  },
+  {
    "source_id": "lib-hamptonbays",
    "source_uid": "51860@2027-01-12T00:00:00+00:00",
    "title": "D&D Dice Paint Night",
@@ -2015,7 +2016,7 @@
     "lon": -73.5297222
    },
    "url": "https://levittown.librarycalendar.com/event/tabletop-games-nights-37761",
-   "description": "Register you and your friends. Four-person registration limit. Join along or bring friends to play. You may bring your own cards and games.",
+   "description": "Register you and your friends. Four-person registration limit. You may bring your own cards and games. If you are unable to register online, please call 516-731-5728 ext. 211.",
    "source_name": "Levittown Public Library",
    "id": "dc8138d1de39370a"
   },
@@ -2075,6 +2076,25 @@
    "description": "Veterans and novices are welcome. Create a character and bring a fantasy world to life. Each session is unique so attend one or both sessions.",
    "source_name": "Port Jefferson Free Library",
    "id": "d483889ff97cb082"
+  },
+  {
+   "source_id": "lib-longbeach",
+   "source_uid": "139712@2027-01-18T23:30:00+00:00",
+   "title": "Magic: The Gathering",
+   "start": "2027-01-18T23:30:00+00:00",
+   "end": "2027-01-19T01:15:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Long Beach Public Library",
+    "address": "Long Beach Public Library, Long Beach, NY",
+    "lat": 40.5889343,
+    "lon": -73.6675057
+   },
+   "url": "https://longbeachpl.librarycalendar.com/event/magic-gathering-139712",
+   "description": "Magic: The Gathering Do you love playing the trading card game Magic: The Gathering? Or perhaps you'd like to learn how to play, or have an interest in role playing games or the fantasy genre. If that's the case, then this program is for you! Don't worry if you don't have cards, the library has cards for you to use. This program is for ages 12 & up.",
+   "source_name": "Long Beach Public Library",
+   "id": "cc73cdb8b4251384"
   },
   {
    "source_id": "lib-oceanside",
@@ -2647,6 +2667,25 @@
    "id": "098ccff4f1c819ef"
   },
   {
+   "source_id": "lib-eastmeadow",
+   "source_uid": "LibCal-20871-18201154@2027-02-01T19:00:00-05:00",
+   "title": "Manga: Paws and Claws",
+   "start": "2027-02-01T19:00:00-05:00",
+   "end": "2027-02-01T20:00:00-05:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "East Meadow Public Library",
+    "address": "East Meadow Public Library, East Meadow, NY",
+    "lat": 40.7201211,
+    "lon": -73.5632821
+   },
+   "url": "https://eastmeadow.libcal.com/event/18201154",
+   "description": "Calling all manga and animal lovers! Bring your favorite manga featuring cats, dogs, and other animal characters to share with fellow readers. Chat about the books and characters, and discover something new to read. Go home with a fun pet-themed craft too! Late Arrival Policy: Programs begin promptly at the scheduled start time. Participants arriving more than five minutes late will forfeit their spot to individuals on the waitlist. If no one from the waitlist is present, late arrivals may be pe",
+   "source_name": "East Meadow Public Library",
+   "id": "9ae8d12e060856b1"
+  },
+  {
    "source_id": "lib-oceanside",
    "source_uid": "42884@2027-02-02T01:30:00+00:00",
    "title": "3-D Printer Class Evening",
@@ -2761,6 +2800,25 @@
    "id": "586f4e239ae3b212"
   },
   {
+   "source_id": "lib-oceanside",
+   "source_uid": "24285@2027-02-10T01:00:00+00:00",
+   "title": "D&D for Adults",
+   "start": "2027-02-10T01:00:00+00:00",
+   "end": "2027-02-10T03:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Oceanside Library",
+    "address": "Oceanside Library, Oceanside, NY",
+    "lat": 40.6415414,
+    "lon": -73.6384997
+   },
+   "url": "https://oceansidepl.librarycalendar.com/event/dd-adults-24285",
+   "description": "The Oceanside Public Library is pleased to bring its patrons the opportunity to participate in the TTRPG, Tabletop Role play game, Dungeons and Dragons. We look forward to creating a welcoming and creative space for traveling, heist, adventures, and wherever your campaign leads you in the Oceanside Public Library's Civic Center's Community Rooms every 2nd and 4th Tuesday of the Month. For ages 18 +.",
+   "source_name": "Oceanside Library",
+   "id": "862df2ff2652199c"
+  },
+  {
    "source_id": "limarc",
    "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-02-10T19:15:00-05:00",
    "title": "General Meeting",
@@ -2854,6 +2912,25 @@
    "description": "One registration per child.",
    "source_name": "East Islip Public Library",
    "id": "12616029cda3253c"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "30951@2027-02-12T23:00:00+00:00",
+   "title": "TableTop Game Nights",
+   "start": "2027-02-12T23:00:00+00:00",
+   "end": "2027-02-13T01:45:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/tabletop-game-nights-30951",
+   "description": "Register you and your friends. Four-person registration limit. You may bring your own cards and games. If you are unable to register online, please call 516-731-5728 ext. 211.",
+   "source_name": "Levittown Public Library",
+   "id": "aad35b327f4cb9dc"
   },
   {
    "source_id": "lib-islandpark",
@@ -3595,25 +3672,6 @@
    "description": "Member Halls (Blue, Red, Silver, & White): Members OnlyFriday: 9 a.m. to 4:30 p.m.Saturday: 9 a.m. to 4 p.m. Dealer & Display Halls (Orange & Purple)Friday: 9 a.m. to 6:00 p.m.Saturday: 9 a.m. to 4 p.m. Purple Hall Pre-Show—Also Open to the Public!Tuesday: 10:00 a.m. to 4:00 p.m.Wednesday: 8:30 a.m. to 4:00 p.m.Thursday: 8:30 a.m. to 4:00 p.m. Dealer & Display Halls (orange & purple) are open to the public on Friday and Saturday for $10 per day (children under 18 admitted FREE with paying adult)",
    "source_name": "Train Collectors Association",
    "id": "482ea03760f5ea94"
-  },
-  {
-   "source_id": "lib-wantagh",
-   "source_uid": "LibCal-20951-17945255@2027-04-22T10:00:00-04:00",
-   "title": "Nature Walk / Guided Hike: Mill Pond",
-   "start": "2027-04-22T10:00:00-04:00",
-   "end": "2027-04-22T12:00:00-04:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Wantagh Public Library",
-    "address": "Wantagh Public Library, Wantagh, NY",
-    "lat": 40.6741399,
-    "lon": -73.5112102
-   },
-   "url": "https://wantaghlibrary.libcal.com/event/17945255",
-   "description": "Join us for a guided nature hike exploring the north side of Mill Pond. Led by retired science teacher and avid naturalist Peter Martin. Please wear appropriate attire and footwear, this is a low intensity hike. Bring binoculars if interested. We will meet at Wantagh Public Library before the nature walk begins. Registration: Wantagh Public Library Cardholders: Out of District Cardholders:",
-   "source_name": "Wantagh Public Library",
-   "id": "446f8f376d9205c2"
   },
   {
    "source_id": "lib-hillside",
