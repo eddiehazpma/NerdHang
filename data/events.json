@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T03:41:26+00:00",
+ "generated_at": "2026-12-12T03:32:20+00:00",
  "sources": {
   "rmli": {
    "ok": true,
@@ -63,7 +63,7 @@
   },
   "lib-levittown": {
    "ok": true,
-   "count": 14
+   "count": 13
   },
   "lib-syosset": {
    "ok": true,
@@ -131,7 +131,7 @@
   },
   "lib-hamptonbays": {
    "ok": true,
-   "count": 8
+   "count": 7
   },
   "lib-mineola": {
    "ok": true,
@@ -243,7 +243,7 @@
   },
   "lib-johnjermain": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "lib-lakeview": {
    "ok": true,
@@ -267,7 +267,7 @@
   },
   "lib-wantagh": {
    "ok": true,
-   "count": 0
+   "count": 1
   },
   "lib-westbury": {
    "ok": true,
@@ -299,7 +299,7 @@
   },
   "li-museum": {
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "old-westbury-gardens": {
    "ok": true,
@@ -328,82 +328,6 @@
   }
  },
  "events": [
-  {
-   "source_id": "lib-johnjermain",
-   "source_uid": "LibCal-20156-18020048@2026-12-10T17:00:00-05:00",
-   "title": "Anime Club",
-   "start": "2026-12-10T17:00:00-05:00",
-   "end": "2026-12-10T18:00:00-05:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "John Jermain Memorial Library",
-    "address": "John Jermain Memorial Library, Sag Harbor, NY",
-    "lat": 40.9974902,
-    "lon": -72.2963635
-   },
-   "url": "https://johnjermain.libcal.com/event/18020048",
-   "description": "Calling all Otakus, come hang out to talk about all things anime and manga. Activities, crafts and refreshments will be provided.",
-   "source_name": "John Jermain Memorial Library",
-   "id": "778ec6ab5e097e24"
-  },
-  {
-   "source_id": "li-museum",
-   "source_uid": "10000234-1796997600-1797001200@longislandmuseum.org@2026-12-11T14:00:00+00:00",
-   "title": "America on Screen: Small Town Life",
-   "start": "2026-12-11T14:00:00+00:00",
-   "end": "2026-12-11T15:00:00+00:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "The Long Island Museum",
-    "address": "1200 Route 25A, Stony Brook, NY 11790",
-    "lat": 40.9302945,
-    "lon": -73.1151874
-   },
-   "url": "https://longislandmuseum.org/event/america-on-screen-small-town-life/",
-   "description": "Join us on select Friday afternoons for a special film series commemorating America’s 250th: Anniversary: America on Screen. Enjoy screenings of Smithsonian Channel programs that explore the people, places, and stories that shaped America. Small Town Life Small towns are the heart and soul of America. At the turn of the century, tightly knit communities embodied the pioneer spirit. Small-town heroes like Will Rogers and Jimmy Stewart capture the nation’s hearts. In reality, many are mired in pov",
-   "source_name": "The Long Island Museum",
-   "id": "3ce94e95b57af273"
-  },
-  {
-   "source_id": "lib-hamptonbays",
-   "source_uid": "50073@2026-12-11T22:30:00+00:00",
-   "title": "D&D: One Shot Wonder",
-   "start": "2026-12-11T22:30:00+00:00",
-   "end": "2026-12-11T23:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Hampton Bays Public Library",
-    "address": "Hampton Bays Public Library, Hampton Bays, NY",
-    "lat": 40.8729677,
-    "lon": -72.520505
-   },
-   "url": "https://hamptonbays.librarycalendar.com/event/dd-one-shot-wonder-50073",
-   "description": "DM James is bringing a new adventure every week! Registration Required. 10 player max.",
-   "source_name": "Hampton Bays Public Library",
-   "id": "f35d43963a9166fe"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "30496@2026-12-11T23:00:00+00:00",
-   "title": "TableTop Game Night",
-   "start": "2026-12-11T23:00:00+00:00",
-   "end": "2026-12-12T01:45:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/tabletop-game-nights-30496",
-   "description": "",
-   "source_name": "Levittown Public Library",
-   "id": "9246a795eccbfd66"
-  },
   {
    "source_id": "li-museum",
    "source_uid": "10000283-1797080400-1797085800@longislandmuseum.org@2026-12-12T13:00:00-05:00",
@@ -900,7 +824,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "23dcb986-810c-4d09-bb13-8118b5fd88ef@2026-12-18T18:00:00-05:00",
+   "source_uid": "79da96a4-60b1-4d9b-a666-044c54a56837@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -915,7 +839,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "6e6250c381311316"
+   "id": "3fec7cdb650e4eda"
   },
   {
    "source_id": "lib-sachem",
@@ -1261,7 +1185,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "84aefb23-b4eb-4fb9-a0b7-9a45247484de@2026-12-26T00:00:00-05:00",
+   "source_uid": "c042683c-7dbd-4799-a3e9-ecd55a54e5ac@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -1276,7 +1200,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "4cdfe531331c503a"
+   "id": "7e87d88e9666d070"
   },
   {
    "source_id": "lib-quogue",
@@ -1299,7 +1223,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "6c5aea6c-1c06-4b03-81db-811c7d3f98b0@2026-12-26T00:00:00-05:00",
+   "source_uid": "49416ab5-cf35-4da3-8566-385744fbd869@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -1314,7 +1238,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "08852c47f4d0a994"
+   "id": "ca6d230585e12def"
   },
   {
    "source_id": "lib-portjeff",
@@ -1470,7 +1394,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "5ab0bc91-6692-4370-8a52-51260b6b5ae7@2027-01-02T00:00:00-05:00",
+   "source_uid": "9778521e-0858-4a49-b2c3-80fb9cdc812b@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -1485,7 +1409,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "b1c2280e5f91d2fa"
+   "id": "8c6c59b2563ce8f0"
   },
   {
    "source_id": "lib-longbeach",
@@ -3652,6 +3576,25 @@
    "description": "Member Halls (Blue, Red, Silver, & White): Members OnlyFriday: 9 a.m. to 4:30 p.m.Saturday: 9 a.m. to 4 p.m. Dealer & Display Halls (Orange & Purple)Friday: 9 a.m. to 6:00 p.m.Saturday: 9 a.m. to 4 p.m. Purple Hall Pre-Show—Also Open to the Public!Tuesday: 10:00 a.m. to 4:00 p.m.Wednesday: 8:30 a.m. to 4:00 p.m.Thursday: 8:30 a.m. to 4:00 p.m. Dealer & Display Halls (orange & purple) are open to the public on Friday and Saturday for $10 per day (children under 18 admitted FREE with paying adult)",
    "source_name": "Train Collectors Association",
    "id": "482ea03760f5ea94"
+  },
+  {
+   "source_id": "lib-wantagh",
+   "source_uid": "LibCal-20951-17945255@2027-04-22T10:00:00-04:00",
+   "title": "Nature Walk / Guided Hike: Mill Pond",
+   "start": "2027-04-22T10:00:00-04:00",
+   "end": "2027-04-22T12:00:00-04:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Wantagh Public Library",
+    "address": "Wantagh Public Library, Wantagh, NY",
+    "lat": 40.6741399,
+    "lon": -73.5112102
+   },
+   "url": "https://wantaghlibrary.libcal.com/event/17945255",
+   "description": "Join us for a guided nature hike exploring the north side of Mill Pond. Led by retired science teacher and avid naturalist Peter Martin. Please wear appropriate attire and footwear, this is a low intensity hike. Bring binoculars if interested. We will meet at Wantagh Public Library before the nature walk begins. Registration: Wantagh Public Library Cardholders: Out of District Cardholders:",
+   "source_name": "Wantagh Public Library",
+   "id": "446f8f376d9205c2"
   },
   {
    "source_id": "lib-hillside",
