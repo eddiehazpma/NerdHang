@@ -1,13 +1,14 @@
 {
- "generated_at": "2026-12-12T03:32:20+00:00",
+ "generated_at": "2026-12-13T02:09:28+00:00",
  "sources": {
   "rmli": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.rmli.org', port=443): Max retries exceeded with url: /events/?ical=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rmli.org', port=443) at 0x7b4111d3c050>, 'C",
    "count": 2
   },
   "tca": {
    "ok": true,
-   "count": 18
+   "count": 14
   },
   "eastern-tca": {
    "ok": true,
@@ -35,7 +36,7 @@
   },
   "lib-emmaclark": {
    "ok": true,
-   "count": 1
+   "count": 4
   },
   "lib-longbeach": {
    "ok": true,
@@ -299,7 +300,7 @@
   },
   "li-museum": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "old-westbury-gardens": {
    "ok": true,
@@ -329,25 +330,6 @@
  },
  "events": [
   {
-   "source_id": "li-museum",
-   "source_uid": "10000283-1797080400-1797085800@longislandmuseum.org@2026-12-12T13:00:00-05:00",
-   "title": "Artist Spotlight: David Bunn Martine",
-   "start": "2026-12-12T13:00:00-05:00",
-   "end": "2026-12-12T14:30:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "The Long Island Museum",
-    "address": "1200 Route 25A, Stony Brook, NY 11790",
-    "lat": 40.9302945,
-    "lon": -73.1151874
-   },
-   "url": "https://longislandmuseum.org/event/david-bunn-martine/",
-   "description": "Join us for a special artist talk with David Bunn Martine, a featured artist in Enduring Heart: Native American Long Island. A member of the Shinnecock/Montauk Nations and a descendant of the Nde Daa’i (Nednai) Chiricahua Apache, Martine will share insights into his artwork, creative process, and the stories and histories that inform his work. He will also present archival photographs from Long Island’s Native American communities, offering a deeper look at the people, traditions, and histories ",
-   "source_name": "The Long Island Museum",
-   "id": "afc7af589c68ba8e"
-  },
-  {
    "source_id": "sofo",
    "source_uid": "40480-1797073200-1797073200@sofo.org@2026-12-12T11:00:00-05:00",
    "title": "Bugwatching Buddies Club Meeting⎯Where do Insects and Spiders go in Winter?",
@@ -365,44 +347,6 @@
    "description": "Explore under rocks and logs, between branches, and in the hollows of tree trunks! Bundle up and join club leader Moe Kennedy for a walking journey through the Sagg Swamp Preserve Trail to find out where our little critters take shelter from the cold winter weather each year. Club Leader: Moe Kennedy, SOFO Environmental Educator and emerging entomologist This FREE program is for children and teens ages 5-16. Advanced reservations are required for all events. Sign Up Here!",
    "source_name": "South Fork Natural History Museum (SoFo)",
    "id": "17a17de1b0e2403f"
-  },
-  {
-   "source_id": "lib-quogue",
-   "source_uid": "39799@2026-12-12T23:00:00+00:00",
-   "title": "Dungeons and Dragons",
-   "start": "2026-12-12T23:00:00+00:00",
-   "end": "2026-12-13T01:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Quogue Library",
-    "address": "Quogue Library, Quogue, NY",
-    "lat": 40.8189844,
-    "lon": -72.5993501
-   },
-   "url": "https://quogue.librarycalendar.com/event/dungeons-and-dragons-39799",
-   "description": "Quogue Library's very own Dungeon Master, Stephen Jordan invites D&D newbies and experts to join the club! Use a pre-made character or make your own. Zoom link will be emailed to all registrants 24 hours prior to program.",
-   "source_name": "Quogue Library",
-   "id": "4551c4840838c416"
-  },
-  {
-   "source_id": "lib-emmaclark",
-   "source_uid": "66511@2026-12-12T16:00:00+00:00",
-   "title": "Musical Journey (Ages 4-7 yrs.) (RESCHEDULED)",
-   "start": "2026-12-12T16:00:00+00:00",
-   "end": "2026-12-12T16:45:00+00:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Emma S. Clark Memorial Library",
-    "address": "Emma S. Clark Memorial Library, Setauket, NY",
-    "lat": 40.9448735,
-    "lon": -73.1119697
-   },
-   "url": "https://emmaclark.librarycalendar.com/event/musical-journey-ages-4-7-yrs-rescheduled-66511",
-   "description": "Children will help bring The Polar Express to life using musical instruments! Join Healing with Music for a lively, hands-on experience that encourages creativity, listening, and teamwork.",
-   "source_name": "Emma S. Clark Memorial Library",
-   "id": "af724d68756993c4"
   },
   {
    "source_id": "rmli",
@@ -424,63 +368,6 @@
    "id": "ba3e774bb8e7d213"
   },
   {
-   "source_id": "tca",
-   "source_uid": "27788-1797062400-1797080400@www.tcatrains.org@2026-12-12T08:00:00-05:00",
-   "title": "TCA Keystone Division Winter Meet",
-   "start": "2026-12-12T08:00:00-05:00",
-   "end": "2026-12-12T13:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Lancaster Farm & Home Center",
-    "address": "Lancaster Farm & Home Center, 1383 Arcadia Rd, Lancaster, Pennsylvania, 17601",
-    "lat": 40.0701146,
-    "lon": -76.3259076
-   },
-   "url": "https://www.tcatrains.org/event/tca-keystone-division-winter-meet-3/",
-   "description": "Opens 8 a.m. for Keystone MembersOpens 9 a.m. for Public",
-   "source_name": "Train Collectors Association",
-   "id": "092654260e7e7868"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "27754-1797066000-1797087600@www.tcatrains.org@2026-12-12T09:00:00-05:00",
-   "title": "TCA Music City Chapter Meet",
-   "start": "2026-12-12T09:00:00-05:00",
-   "end": "2026-12-12T15:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Wilson County Fairgrounds",
-    "address": "Wilson County Fairgrounds, \"Made in Tennessee Bldg\" • 945 E Baddour Pkwy, Lebanon, Tennessee, 37087, United States",
-    "lat": 36.2079779,
-    "lon": -86.2910945
-   },
-   "url": "https://www.tcatrains.org/event/tca-music-city-chapter-meet-2/",
-   "description": "32nd Annual Christmas Toy Train Show Over 100 tables of TRAINS! All Gauges, brands, new & used! Train repair parts!Open to the general public!",
-   "source_name": "Train Collectors Association",
-   "id": "5e202dba8a2e967b"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "26611-1797066000-1797084000@www.tcatrains.org@2026-12-12T09:00:00-05:00",
-   "title": "TCA Rio Grande Chapter December Show & Swap Meet",
-   "start": "2026-12-12T09:00:00-05:00",
-   "end": "2026-12-12T14:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Netherwood Park Church",
-    "address": "Netherwood Park Church, 5101 Indian School Rd NE, Albuquerque, New Mexico, 87110, United States",
-    "lat": 35.1023903,
-    "lon": -106.5877669
-   },
-   "url": "https://www.tcatrains.org/event/tca-rio-grande-chapter-december-show-swap-meet-3/",
-   "description": "Model & Toy Train Meet with all gauges sold and traded. Pricing: Adults $3 • Families $5Children 12 and under are FREE! Tables: $20 for non-members; $15 for TCA Members",
-   "source_name": "Train Collectors Association",
-   "id": "4a11e2e2618675df"
-  },
-  {
    "source_id": "limarc",
    "source_uid": "2fnjbjbc86osdldce46s7r7ts6@google.com@2026-12-12T08:00:00-05:00",
    "title": "VE Test Session",
@@ -498,25 +385,6 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "c56d0080ef914bf8"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "27935-1797069600-1797084000@www.tcatrains.org@2026-12-12T10:00:00-05:00",
-   "title": "Western Michigan Chapter Meet",
-   "start": "2026-12-12T10:00:00-05:00",
-   "end": "2026-12-12T14:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Faith Lutheran Church Hall",
-    "address": "Faith Lutheran Church Hall, 2740 Fuller Ave NE, Grand Rapids, MI, 49505, United States",
-    "lat": 43.012604,
-    "lon": -85.639642
-   },
-   "url": "https://www.tcatrains.org/event/western-michigan-chapter-meet/",
-   "description": "",
-   "source_name": "Train Collectors Association",
-   "id": "d1a8fc27c1261906"
   },
   {
    "source_id": "sofo",
@@ -824,7 +692,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "79da96a4-60b1-4d9b-a666-044c54a56837@2026-12-18T18:00:00-05:00",
+   "source_uid": "5c4ac2a6-ef15-4ece-968d-705c3622a582@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -839,7 +707,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "3fec7cdb650e4eda"
+   "id": "67347bf0862815cd"
   },
   {
    "source_id": "lib-sachem",
@@ -1185,7 +1053,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "c042683c-7dbd-4799-a3e9-ecd55a54e5ac@2026-12-26T00:00:00-05:00",
+   "source_uid": "eaa85f23-4533-4f70-b31c-11d40a5ad895@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -1200,7 +1068,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "7e87d88e9666d070"
+   "id": "14e855819e95f651"
   },
   {
    "source_id": "lib-quogue",
@@ -1223,7 +1091,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "49416ab5-cf35-4da3-8566-385744fbd869@2026-12-26T00:00:00-05:00",
+   "source_uid": "b93cc789-2277-4322-8943-457757e6dffc@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -1238,7 +1106,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "ca6d230585e12def"
+   "id": "c1eed2aa61e168ed"
   },
   {
    "source_id": "lib-portjeff",
@@ -1393,8 +1261,27 @@
    "id": "0a91defed24131a7"
   },
   {
+   "source_id": "lib-quogue",
+   "source_uid": "53195@2027-01-02T23:00:00+00:00",
+   "title": "Dungeons and Dragons",
+   "start": "2027-01-02T23:00:00+00:00",
+   "end": "2027-01-03T01:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Quogue Library",
+    "address": "Quogue Library, Quogue, NY",
+    "lat": 40.8189844,
+    "lon": -72.5993501
+   },
+   "url": "https://quogue.librarycalendar.com/event/dungeons-and-dragons-53195",
+   "description": "",
+   "source_name": "Quogue Library",
+   "id": "1f1f5d1c41a1a352"
+  },
+  {
    "source_id": "cradle-of-aviation",
-   "source_uid": "9778521e-0858-4a49-b2c3-80fb9cdc812b@2027-01-02T00:00:00-05:00",
+   "source_uid": "7ab48c23-83ed-45ff-b106-15f24c7520a3@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -1409,7 +1296,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "8c6c59b2563ce8f0"
+   "id": "eaf96990e1b5a540"
   },
   {
    "source_id": "lib-longbeach",
@@ -1562,6 +1449,25 @@
    "description": "Want to learn to create amazing items with the 3D printer? Join this special program designed to let you learn about 3D printing, and express your creative talents.",
    "source_name": "Quogue Library",
    "id": "09d1b74278ee476b"
+  },
+  {
+   "source_id": "lib-emmaclark",
+   "source_uid": "66568@2027-01-09T15:00:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-09T15:00:00+00:00",
+   "end": "2027-01-09T17:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Emma S. Clark Memorial Library",
+    "address": "Emma S. Clark Memorial Library, Setauket, NY",
+    "lat": 40.9448735,
+    "lon": -73.1119697
+   },
+   "url": "https://emmaclark.librarycalendar.com/event/dungeons-dragons-66568",
+   "description": "Come experience this cooperative fantasy role-playing game with Dungeon Master (and Librarian) River Rodriguez. No prior experience necessary.",
+   "source_name": "Emma S. Clark Memorial Library",
+   "id": "4ccc2d21f9ddc47a"
   },
   {
    "source_id": "tca",
@@ -2172,6 +2078,25 @@
    "id": "f0b4a61ab54e55a2"
   },
   {
+   "source_id": "lib-emmaclark",
+   "source_uid": "66570@2027-01-23T15:00:00+00:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-23T15:00:00+00:00",
+   "end": "2027-01-23T17:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Emma S. Clark Memorial Library",
+    "address": "Emma S. Clark Memorial Library, Setauket, NY",
+    "lat": 40.9448735,
+    "lon": -73.1119697
+   },
+   "url": "https://emmaclark.librarycalendar.com/event/copy-dungeons-dragons-66570",
+   "description": "Come experience this cooperative fantasy role-playing game with Dungeon Master (and Librarian) River Rodriguez. No prior experience necessary.",
+   "source_name": "Emma S. Clark Memorial Library",
+   "id": "9417779523493ea0"
+  },
+  {
    "source_id": "lib-goldcoast",
    "source_uid": "19253@2027-01-23T19:00:00+00:00",
    "title": "Magic: The Gathering: The Gathering",
@@ -2645,6 +2570,25 @@
    "description": "Dungeons & Dragons is a collaborative experience that inspires creativity. This program is for someone who has never seen a twenty sided die or for someone who knows the game like the back of their hand. D & D is about fun, making new friendships, learning new things and fostering a good-inviting-community. All players are welcome to join professional Game Master Jimmy.",
    "source_name": "Sayville Library",
    "id": "603debf853b67a97"
+  },
+  {
+   "source_id": "lib-emmaclark",
+   "source_uid": "67345@2027-02-05T23:30:00+00:00",
+   "title": "The Great Backyard Bird Count (Adults)",
+   "start": "2027-02-05T23:30:00+00:00",
+   "end": "2027-02-06T00:30:00+00:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Emma S. Clark Memorial Library",
+    "address": "Emma S. Clark Memorial Library, Setauket, NY",
+    "lat": 40.9448735,
+    "lon": -73.1119697
+   },
+   "url": "https://emmaclark.librarycalendar.com/event/great-backyard-bird-count-adults-67345",
+   "description": "The GBBC is an annual, global initiative designed to help scientists better understand and protect birds around the world. Between February 12-15, 2027 identify the birds around you, count them, and record your counts. Emma Clark Library will collect your counts and teen/tween library volunteers will submit the data to The Cornell Lab, Audubon, and Birds Canada. How to participate: Step 1: To pick up your Bird Count packet, you must attend this orientation on February 5 led by Librarian Emily Bu",
+   "source_name": "Emma S. Clark Memorial Library",
+   "id": "1fdcbda0c1be912d"
   },
   {
    "source_id": "book-fairies",
