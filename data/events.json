@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-13T02:09:28+00:00",
+ "generated_at": "2026-12-14T02:03:51+00:00",
  "sources": {
   "rmli": {
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.rmli.org', port=443): Max retries exceeded with url: /events/?ical=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rmli.org', port=443) at 0x7b4111d3c050>, 'C",
-   "count": 2
+   "error": "Found no components where exactly one is required: b''",
+   "count": 1
   },
   "tca": {
    "ok": true,
-   "count": 14
+   "count": 11
   },
   "eastern-tca": {
    "ok": true,
@@ -16,7 +16,7 @@
   },
   "limarc": {
    "ok": true,
-   "count": 30
+   "count": 29
   },
   "li-press": {
    "ok": true,
@@ -40,7 +40,7 @@
   },
   "lib-longbeach": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "lib-sachem": {
    "ok": true,
@@ -296,11 +296,11 @@
   },
   "sofo": {
    "ok": true,
-   "count": 7
+   "count": 6
   },
   "li-museum": {
    "ok": true,
-   "count": 3
+   "count": 2
   },
   "old-westbury-gardens": {
    "ok": true,
@@ -331,63 +331,6 @@
  "events": [
   {
    "source_id": "sofo",
-   "source_uid": "40480-1797073200-1797073200@sofo.org@2026-12-12T11:00:00-05:00",
-   "title": "Bugwatching Buddies Club Meeting⎯Where do Insects and Spiders go in Winter?",
-   "start": "2026-12-12T11:00:00-05:00",
-   "end": "2026-12-12T11:00:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Bridgehampton",
-    "address": "",
-    "lat": 40.9312839,
-    "lon": -72.3103724
-   },
-   "url": "https://sofo.org/calendar/bugwatching-buddies-club-meeting%e2%8e%afwhere-do-insects-and-spiders-go-in-winter/",
-   "description": "Explore under rocks and logs, between branches, and in the hollows of tree trunks! Bundle up and join club leader Moe Kennedy for a walking journey through the Sagg Swamp Preserve Trail to find out where our little critters take shelter from the cold winter weather each year. Club Leader: Moe Kennedy, SOFO Environmental Educator and emerging entomologist This FREE program is for children and teens ages 5-16. Advanced reservations are required for all events. Sign Up Here!",
-   "source_name": "South Fork Natural History Museum (SoFo)",
-   "id": "17a17de1b0e2403f"
-  },
-  {
-   "source_id": "rmli",
-   "source_uid": "10511-1797071400-1797084000@www.rmli.org@2026-12-12T10:30:00-05:00",
-   "title": "Open House with Santa at Greenport",
-   "start": "2026-12-12T10:30:00-05:00",
-   "end": "2026-12-12T14:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "RMLI Greenport",
-    "address": "440 Fourth St, Greenport, NY 11944",
-    "lat": 41.099471,
-    "lon": -72.364341
-   },
-   "url": "https://www.rmli.org/event/open-house-with-santa-at-greenport-5/",
-   "description": "",
-   "source_name": "Railroad Museum of Long Island",
-   "id": "ba3e774bb8e7d213"
-  },
-  {
-   "source_id": "limarc",
-   "source_uid": "2fnjbjbc86osdldce46s7r7ts6@google.com@2026-12-12T08:00:00-05:00",
-   "title": "VE Test Session",
-   "start": "2026-12-12T08:00:00-05:00",
-   "end": "2026-12-12T09:30:00-05:00",
-   "all_day": false,
-   "category": "ham-radio",
-   "location": {
-    "name": "Levittown Hall",
-    "address": "Levittown Hall, 201 Levittown Pkwy, Hicksville, NY 11801, USA",
-    "lat": 40.7525401,
-    "lon": -73.5410751
-   },
-   "url": "https://limarc.org/",
-   "description": "",
-   "source_name": "Long Island Mobile Amateur Radio Club",
-   "id": "c56d0080ef914bf8"
-  },
-  {
-   "source_id": "sofo",
    "source_uid": "40482-1797161400-1797165000@sofo.org@2026-12-13T11:30:00-05:00",
    "title": "Behind the Scenes Tour of the New York Marine Rescue Center",
    "start": "2026-12-13T11:30:00-05:00",
@@ -404,25 +347,6 @@
    "description": "Learn about the New York Marine Rescue Center’s (NYMRC) marine mammal and sea turtle rescue efforts during a behind the scenes tour of their facility. We will have the chance to see how marine biologists care for these marine animals and hear about the importance of the work that the organization does. Program Leader: NYMRC Staff Coordinator: Sydney Mantione, SOFO Environmental Educator This program is for adults & children 8 and up For non-members, there is a $10 fee. For members, there is an $",
    "source_name": "South Fork Natural History Museum (SoFo)",
    "id": "5737e270db5a8f41"
-  },
-  {
-   "source_id": "li-museum",
-   "source_uid": "10000296-1797170400-1797177600@longislandmuseum.org@2026-12-13T14:00:00-05:00",
-   "title": "Dickens in the Carriage Museum",
-   "start": "2026-12-13T14:00:00-05:00",
-   "end": "2026-12-13T16:00:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "The Long Island Museum",
-    "address": "1200 Route 25A, Stony Brook, NY 11790",
-    "lat": 40.9302945,
-    "lon": -73.1151874
-   },
-   "url": "https://longislandmuseum.org/event/dickens-in-the-carriage-museum/2026-12-13/",
-   "description": "In celebration of the 30th Annual Charles Dickens Festival in Port Jefferson Village, stop by the Carriage Museum to meet roaming costumed street characters from the Dickensian era as they magically transform the galleries into London of a bygone century. Included with museum admission. In collaboration with the Port Jefferson Arts Council. Included with museum admission. No registration is required.",
-   "source_name": "The Long Island Museum",
-   "id": "9a7414bd3ffb690a"
   },
   {
    "source_id": "rmli",
@@ -461,63 +385,6 @@
    "description": "For the fourth year in a row, the Coastal Research and Education Society of Long Island (CRESLI) and the South Fork Natural History Museum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a 2-hour expedition led by a CRESLI scientist to observe, photograph, and collect data on the variety and distribution of seals in Shinnecock Bay. You will discover the different seal species found in our waters, along with the traits and behaviors that help these animals flourish. Learn abo",
    "source_name": "South Fork Natural History Museum (SoFo)",
    "id": "74ff02c549403f85"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "27811-1797152400-1797174000@www.tcatrains.org@2026-12-13T09:00:00-05:00",
-   "title": "TCA Fort Pitt Division Train Show & Sale",
-   "start": "2026-12-13T09:00:00-05:00",
-   "end": "2026-12-13T15:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Pittsburgh Shrine Center",
-    "address": "Pittsburgh Shrine Center, 1877 Shriners Way, Cheswick, PA, 15024, United States",
-    "lat": 40.5488367,
-    "lon": -79.8182636
-   },
-   "url": "https://www.tcatrains.org/event/tca-fort-pitt-division-train-show-sale-2/",
-   "description": "2026 Holiday Model Train Show & Sale! SUNDAY MEET! 7:30 a.m. — Table set-up9:00 a.m. — Opens to Members & Public alike! Adults: $5; Under 18: Free! • More than 230 Tables full of trains• Huge Operating Layout • Kids Club Layout & Activities• Free Parking• Food & Beverage on site",
-   "source_name": "Train Collectors Association",
-   "id": "0f88f1460014702d"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "25844-1797163200-1797174000@www.tcatrains.org@2026-12-13T12:00:00-05:00",
-   "title": "TCA Lakes & Pines Division Holiday Party",
-   "start": "2026-12-13T12:00:00-05:00",
-   "end": "2026-12-13T15:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "John P. Murzyn Hall",
-    "address": "John P. Murzyn Hall, 530 Mill Street NE, Columbia Heights, MN, 55421, United States",
-    "lat": 45.0460458,
-    "lon": -93.2517802
-   },
-   "url": "https://www.tcatrains.org/event/tca-lakes-pines-division-holiday-party-3/",
-   "description": "Open to only Lakes & Pines Division Members. Toy Trains of different gauges for sale, including O (Lionel), S, (American Flyer), and G (LGB), HO, N and more! Train Doctors will be on hand for simple repairs.See Toy Trains operating in action and see Toy Train Displays! Refreshments available.Learn about the Lakes and Pines Division of the TCA, and if you love Toy Trains as much as we do, we’d love to have YOU as a member!",
-   "source_name": "Train Collectors Association",
-   "id": "8b8328266b732432"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "26527-1797152400-1797163200@www.tcatrains.org@2026-12-13T09:00:00-05:00",
-   "title": "TCA Seattle Chapter Train Meet",
-   "start": "2026-12-13T09:00:00-05:00",
-   "end": "2026-12-13T12:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Shoreline Senior Center",
-    "address": "Shoreline Senior Center, 18560 1st Avenue NE, Shoreline, Washington, 98155, United States",
-    "lat": 47.7640738,
-    "lon": -122.3285899
-   },
-   "url": "https://www.tcatrains.org/event/tca-seattle-chapter-train-meet-31/",
-   "description": "Doors open at 9:00 AM at the Shoreline Senior Center",
-   "source_name": "Train Collectors Association",
-   "id": "58a078e013833446"
   },
   {
    "source_id": "sofo",
@@ -692,7 +559,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "5c4ac2a6-ef15-4ece-968d-705c3622a582@2026-12-18T18:00:00-05:00",
+   "source_uid": "8e4abc6f-7f5a-4aa2-bc8f-3a88a1d06a54@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -707,7 +574,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "67347bf0862815cd"
+   "id": "452651135c8dec72"
   },
   {
    "source_id": "lib-sachem",
@@ -1053,7 +920,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "eaa85f23-4533-4f70-b31c-11d40a5ad895@2026-12-26T00:00:00-05:00",
+   "source_uid": "809fd19e-1904-4b00-a763-2d8807bc6264@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -1068,7 +935,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "14e855819e95f651"
+   "id": "f62fce9e7810f2e7"
   },
   {
    "source_id": "lib-quogue",
@@ -1091,7 +958,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "b93cc789-2277-4322-8943-457757e6dffc@2026-12-26T00:00:00-05:00",
+   "source_uid": "27d77e50-a9c9-40de-83c1-4890982703c4@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -1106,7 +973,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c1eed2aa61e168ed"
+   "id": "4a5f0d7f3e45af22"
   },
   {
    "source_id": "lib-portjeff",
@@ -1281,7 +1148,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "7ab48c23-83ed-45ff-b106-15f24c7520a3@2027-01-02T00:00:00-05:00",
+   "source_uid": "d562846e-229e-4854-954a-785a712d8709@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -1296,7 +1163,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "eaf96990e1b5a540"
+   "id": "9101c4e7c8e84023"
   },
   {
    "source_id": "lib-longbeach",
@@ -1810,6 +1677,25 @@
    "description": "Register you and your friends. Four-person registration limit. You may bring your own cards and games. If you are unable to register online, please call 516-731-5728 ext. 211.",
    "source_name": "Levittown Public Library",
    "id": "dc8138d1de39370a"
+  },
+  {
+   "source_id": "lib-longbeach",
+   "source_uid": "144881@2027-01-15T00:00:00+00:00",
+   "title": "Vinyl Collectors Club @ Long Beach Coffee & Tee",
+   "start": "2027-01-15T00:00:00+00:00",
+   "end": "2027-01-15T01:30:00+00:00",
+   "all_day": false,
+   "category": "records",
+   "location": {
+    "name": "Long Beach Public Library",
+    "address": "Long Beach Public Library, Long Beach, NY",
+    "lat": 40.5889343,
+    "lon": -73.6675057
+   },
+   "url": "https://longbeachpl.librarycalendar.com/event/vinyl-collectors-club-long-beach-coffee-tee-144881",
+   "description": "Share your love of vinyl with fellow collectors! Bring a record you've been dying to share with the group. Our theme this month is \"Warm and Cozy By the Fire\" Join us at Long Beach Coffee and Tee to enjoy tasty treats, drinks and great music. Join our Facebook Group for more!",
+   "source_name": "Long Beach Public Library",
+   "id": "b56e52a1859f86a9"
   },
   {
    "source_id": "lib-centermoriches",
