@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:51:03+00:00",
+ "generated_at": "2026-12-16T20:02:35+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -24,7 +24,7 @@
   },
   "cradle-of-aviation": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "lib-brentwood": {
    "ok": true,
@@ -369,7 +369,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "8d6d5bef-ca98-45c1-9677-6037fa540221@2026-12-18T18:00:00-05:00",
+   "source_uid": "c80c0265-fd2c-426d-bd29-fa8aaf082e29@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -384,7 +384,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c28afed80b19a647"
+   "id": "33bf943ec16e5606"
   },
   {
    "source_id": "lib-sachem",
@@ -730,7 +730,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "f00d0ec0-33f5-497f-8d6b-257e02ea92fb@2026-12-26T00:00:00-05:00",
+   "source_uid": "6b38d779-b5b6-485c-a3f6-a07f81c51c0d@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -745,7 +745,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "86feeb1a0bf79608"
+   "id": "c3fde7277e0a11d6"
   },
   {
    "source_id": "lib-quogue",
@@ -768,7 +768,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "18721d27-a91e-45ac-8622-509e5e7e1394@2026-12-26T00:00:00-05:00",
+   "source_uid": "1e5bb743-4600-4019-99eb-592b8a833857@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -783,7 +783,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "d6d5100fbf9c2d3d"
+   "id": "f9a85059ac95a760"
   },
   {
    "source_id": "lib-portjeff",
@@ -958,7 +958,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "2d689c7d-ce27-437c-a8e6-b409fd3b5053@2027-01-02T00:00:00-05:00",
+   "source_uid": "faa59dd6-b154-4225-a58e-806b7e218936@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -973,7 +973,26 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "b19a774c17233965"
+   "id": "d30f03b8b6365e9c"
+  },
+  {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "53e1e439-1910-4da8-95be-63a4317d7148@2027-01-02T00:00:00-05:00",
+   "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience (Copy)",
+   "start": "2027-01-02T00:00:00-05:00",
+   "end": "2027-01-02T00:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "c6c3ea724516b31b"
   },
   {
    "source_id": "lib-brentwood",
