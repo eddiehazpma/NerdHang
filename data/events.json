@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:50:23+00:00",
+ "generated_at": "2026-12-16T04:51:03+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "tca": {
    "ok": true,
-   "count": 11
+   "count": 12
   },
   "eastern-tca": {
    "ok": true,
@@ -88,7 +88,7 @@
   },
   "lib-commack": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "lib-eastislip": {
    "ok": true,
@@ -330,44 +330,6 @@
  },
  "events": [
   {
-   "source_id": "lib-commack",
-   "source_uid": "10872@2026-12-15T23:00:00+00:00",
-   "title": "Adult Dungeons & Dragons",
-   "start": "2026-12-15T23:00:00+00:00",
-   "end": "2026-12-16T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Commack Public Library",
-    "address": "Commack Public Library, Commack, NY",
-    "lat": 40.8290049,
-    "lon": -73.2937839
-   },
-   "url": "https://commack.librarycalendar.com/event/adult-dungeons-dragons-10872",
-   "description": "Dungeons & Dragons with the Quest Masters Guild: Adventurers needed! Fight monsters and collect treasure in fun fantasy worlds, filled with danger and magic. Perfect for new or experienced players. Your quest begins at the Commack Public Library. When you register, you are signed up for the entire series.",
-   "source_name": "Commack Public Library",
-   "id": "5f398c3d86192ca8"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "28194@2026-12-15T15:30:00+00:00",
-   "title": "Tabletop Game Days",
-   "start": "2026-12-15T15:30:00+00:00",
-   "end": "2026-12-15T20:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-28194",
-   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
-   "source_name": "Levittown Public Library",
-   "id": "7777ddc14f76bd7a"
-  },
-  {
    "source_id": "lib-massapequa",
    "source_uid": "60279@2026-12-16T23:30:00+00:00",
    "title": "Adult Dungeons and Dragons",
@@ -407,7 +369,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "8260207f-b2a0-4f8d-a3c9-48c1530d8b91@2026-12-18T18:00:00-05:00",
+   "source_uid": "8d6d5bef-ca98-45c1-9677-6037fa540221@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -422,7 +384,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "cb1e4bc46e2fac87"
+   "id": "c28afed80b19a647"
   },
   {
    "source_id": "lib-sachem",
@@ -768,7 +730,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "040abf9a-156c-408c-9dfd-a169fcb7d5e1@2026-12-26T00:00:00-05:00",
+   "source_uid": "f00d0ec0-33f5-497f-8d6b-257e02ea92fb@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -783,7 +745,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "8fdd7cd85c84710e"
+   "id": "86feeb1a0bf79608"
   },
   {
    "source_id": "lib-quogue",
@@ -806,7 +768,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "5446318e-f6e9-400e-bf95-50beed0377c1@2026-12-26T00:00:00-05:00",
+   "source_uid": "18721d27-a91e-45ac-8622-509e5e7e1394@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -821,7 +783,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "5312e9c8ad970e1d"
+   "id": "d6d5100fbf9c2d3d"
   },
   {
    "source_id": "lib-portjeff",
@@ -996,7 +958,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "1f960c41-8043-4c98-a603-bb2a213c402d@2027-01-02T00:00:00-05:00",
+   "source_uid": "2d689c7d-ce27-437c-a8e6-b409fd3b5053@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -1011,7 +973,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "3f7d7fa3074644b6"
+   "id": "b19a774c17233965"
   },
   {
    "source_id": "lib-brentwood",
@@ -1432,6 +1394,25 @@
    "id": "371ffdeaaab50ba0"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "38651@2027-01-12T15:30:00+00:00",
+   "title": "Tabletop Game Days",
+   "start": "2027-01-12T15:30:00+00:00",
+   "end": "2027-01-12T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-38651",
+   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
+   "source_name": "Levittown Public Library",
+   "id": "ba8cf304181e7b86"
+  },
+  {
    "source_id": "lib-oceanside",
    "source_uid": "24283@2027-01-13T01:00:00+00:00",
    "title": "D&D for Adults",
@@ -1658,25 +1639,6 @@
    "description": "Magic: The Gathering Do you love playing the trading card game Magic: The Gathering? Or perhaps you'd like to learn how to play, or have an interest in role playing games or the fantasy genre. If that's the case, then this program is for you! Don't worry if you don't have cards, the library has cards for you to use. This program is for ages 12 & up.",
    "source_name": "Long Beach Public Library",
    "id": "cc73cdb8b4251384"
-  },
-  {
-   "source_id": "lib-oceanside",
-   "source_uid": "50807@2027-01-19T00:00:00+00:00",
-   "title": "3-D Printer Hands-On Help & Live Demos",
-   "start": "2027-01-19T00:00:00+00:00",
-   "end": "2027-01-19T02:00:00+00:00",
-   "all_day": false,
-   "category": "makers",
-   "location": {
-    "name": "Oceanside Library",
-    "address": "Oceanside Library, Oceanside, NY",
-    "lat": 40.6415414,
-    "lon": -73.6384997
-   },
-   "url": "https://oceansidepl.librarycalendar.com/event/3-d-printer-hands-help-live-demos-50807",
-   "description": "Bring your questions and see or participate in a hands-on demo. This is a drop-in style workshop, no registration is required. For the regular 3D printer class, held on the 1st Monday of the month, please click here.",
-   "source_name": "Oceanside Library",
-   "id": "a7140a176fd884f1"
   },
   {
    "source_id": "lib-massapequa",
@@ -2990,6 +2952,25 @@
    "id": "b4b28e4d1ebcce3c"
   },
   {
+   "source_id": "tca",
+   "source_uid": "27988-1803718800-1803736800@www.tcatrains.org@2027-02-27T09:00:00-05:00",
+   "title": "TCA Southern Division Train Show",
+   "start": "2027-02-27T09:00:00-05:00",
+   "end": "2027-02-27T14:00:00-05:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Lopez Hall",
+    "address": "Lopez Hall, 7177 58th St N, Pinellas Park, Florida, 33781, United States",
+    "lat": 27.8376391,
+    "lon": -82.7128527
+   },
+   "url": "https://www.tcatrains.org/event/tca-southern-division-train-show/",
+   "description": "Tampa-Bay-Area Show Open to TCA Members at 9:00 a.m.Open to the Public 9:30 a.m.–2 p.m. The second TCA Train Meet & Show to be held in Florida in 2027 will take place on Saturday, February 27, at Lopez Hall in Pinellas Park in the Tampa Bay area (near Clearwater and St. Petersburg). This will be the 26th consecutive year TCA’s Southern Division has hosted a winter train show in the Tampa Bay area, and our 3rd show at Lopez Hall. Many other events, including other train shows, are frequently held",
+   "source_name": "Train Collectors Association",
+   "id": "033187c3561ee1a5"
+  },
+  {
    "source_id": "lib-oceanside",
    "source_uid": "42885@2027-03-02T01:30:00+00:00",
    "title": "3-D Printer Class Evening",
@@ -3140,6 +3121,25 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "f3b3d68bcc30e841"
+  },
+  {
+   "source_id": "lib-oceanside",
+   "source_uid": "50809@2027-03-15T23:00:00+00:00",
+   "title": "3-D Printer Hands-On Help & Live Demos",
+   "start": "2027-03-15T23:00:00+00:00",
+   "end": "2027-03-16T01:00:00+00:00",
+   "all_day": false,
+   "category": "makers",
+   "location": {
+    "name": "Oceanside Library",
+    "address": "Oceanside Library, Oceanside, NY",
+    "lat": 40.6415414,
+    "lon": -73.6384997
+   },
+   "url": "https://oceansidepl.librarycalendar.com/event/3-d-printer-hands-help-live-demos-50809",
+   "description": "Bring your questions and see or participate in a hands-on demo. This is a drop-in style workshop, no registration is required. For the regular 3D printer class, held on the 1st Monday of the month, please click here.",
+   "source_name": "Oceanside Library",
+   "id": "04428affc4ca84fd"
   },
   {
    "source_id": "lib-farmingdale",
