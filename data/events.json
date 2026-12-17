@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:02:35+00:00",
+ "generated_at": "2026-12-17T16:46:14+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -24,7 +24,7 @@
   },
   "cradle-of-aviation": {
    "ok": true,
-   "count": 5
+   "count": 8
   },
   "lib-brentwood": {
    "ok": true,
@@ -56,11 +56,11 @@
   },
   "lib-portjeff": {
    "ok": true,
-   "count": 11
+   "count": 12
   },
   "lib-massapequa": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "lib-levittown": {
    "ok": true,
@@ -330,25 +330,6 @@
  },
  "events": [
   {
-   "source_id": "lib-massapequa",
-   "source_uid": "60279@2026-12-16T23:30:00+00:00",
-   "title": "Adult Dungeons and Dragons",
-   "start": "2026-12-16T23:30:00+00:00",
-   "end": "2026-12-17T01:45:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Massapequa Public Library",
-    "address": "Massapequa Public Library, Massapequa, NY",
-    "lat": 40.6639871,
-    "lon": -73.4562533
-   },
-   "url": "https://massapequa.librarycalendar.com/event/adult-dungeons-and-dragons-60279",
-   "description": "",
-   "source_name": "Massapequa Public Library",
-   "id": "c382f08805ba29d9"
-  },
-  {
    "source_id": "lib-hamptonbays",
    "source_uid": "50079@2026-12-17T22:30:00+00:00",
    "title": "D&D Dice Paint + Ice Cream Night",
@@ -369,7 +350,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "c80c0265-fd2c-426d-bd29-fa8aaf082e29@2026-12-18T18:00:00-05:00",
+   "source_uid": "6311b9c2-2cd5-4cd1-ab6e-b6786afd263c@2026-12-18T18:00:00-05:00",
    "title": "A Very Grinchy Pajama Party",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -384,7 +365,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Join us on Friday, December 18th, for a Very Grinchy Pajama Party!</b> Wear your favorite pajamas and enjoy a festive evening of holiday cheer, activities, and a screening of The Grinch (2018). <b>5:30 pm</b> Doors Open <b>6:00 pm - 7:00 pm</b> Activities & Meet the Grinch • Grinch Photo Op: Meet the Grinch and snap a photo before he sneaks away! • Grinch Scavenger Hunt: Explore the Museum galleries, find hidden items, and earn a prize! • Snowflake Craft: Create your own festive snowflake to ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "33bf943ec16e5606"
+   "id": "4ce79e96147971c7"
   },
   {
    "source_id": "lib-sachem",
@@ -730,7 +711,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "6b38d779-b5b6-485c-a3f6-a07f81c51c0d@2026-12-26T00:00:00-05:00",
+   "source_uid": "ee6dd076-27bf-48d3-9ce0-b9f39129a637@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -745,7 +726,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c3fde7277e0a11d6"
+   "id": "db7b8679601ac069"
   },
   {
    "source_id": "lib-quogue",
@@ -768,7 +749,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "1e5bb743-4600-4019-99eb-592b8a833857@2026-12-26T00:00:00-05:00",
+   "source_uid": "72d939fb-d351-467f-88f6-b774fd87ac3a@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -783,7 +764,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "f9a85059ac95a760"
+   "id": "8b1981cf58e2106a"
   },
   {
    "source_id": "lib-portjeff",
@@ -958,7 +939,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "faa59dd6-b154-4225-a58e-806b7e218936@2027-01-02T00:00:00-05:00",
+   "source_uid": "39b0144c-9a1c-4d7f-a9df-ee241f8b2593@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -973,26 +954,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "d30f03b8b6365e9c"
-  },
-  {
-   "source_id": "cradle-of-aviation",
-   "source_uid": "53e1e439-1910-4da8-95be-63a4317d7148@2027-01-02T00:00:00-05:00",
-   "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience (Copy)",
-   "start": "2027-01-02T00:00:00-05:00",
-   "end": "2027-01-02T00:00:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "Cradle of Aviation Museum",
-    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
-    "lat": 40.7271175,
-    "lon": -73.6044605
-   },
-   "url": "https://www.cradleofaviation.org/",
-   "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
-   "source_name": "Cradle of Aviation Museum",
-   "id": "c6c3ea724516b31b"
+   "id": "dee56d5d2f875eda"
   },
   {
    "source_id": "lib-brentwood",
@@ -2192,6 +2154,25 @@
    "id": "b66602549b0899b1"
   },
   {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "5c46503c-4b9d-479b-961b-c4b336296c8b@2027-01-30T00:00:00-05:00",
+   "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
+   "start": "2027-01-30T00:00:00-05:00",
+   "end": "2027-01-30T00:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in January:9, 16, 23, 30, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. ",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "f328ba3d6fa7c55f"
+  },
+  {
    "source_id": "tca",
    "source_uid": "27791-1801296000-1801314000@www.tcatrains.org@2027-01-30T08:00:00-05:00",
    "title": "TCA Keystone Division Early Spring Meet",
@@ -2838,6 +2819,25 @@
    "id": "e6f63f1c64e46ecb"
   },
   {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "349fb76c-f34f-4db5-bbb5-f0c4d6269fc2@2027-02-20T06:00:00-05:00",
+   "title": "Nassau Reptile Expo",
+   "start": "2027-02-20T06:00:00-05:00",
+   "end": "2027-02-20T06:00:01-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Saturday, February 20th 9:30 am - 4:00 pm Admission includes access to the Cradle of Aviation Museum galleries and Nassau Reptile Expo. The Expo features over 175 tables of reptile, amphibian, and invertebrate breeders and supply vendors. Please note: Tickets are NOT available through the Cradle of Aviation Museum. To purchase tickets, please visit the link below. <b>Please note: Museum Library passes are not valid for this special even",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "b3e45b98133c0782"
+  },
+  {
    "source_id": "lib-eastislip",
    "source_uid": "31684@2027-02-22T23:00:00+00:00",
    "title": "Dungeons & Dragons",
@@ -3028,6 +3028,25 @@
    "id": "e8e67792001ff4a0"
   },
   {
+   "source_id": "lib-portjeff",
+   "source_uid": "38930@2027-03-02T15:00:00+00:00",
+   "title": "Seer's Pond Winter Hike",
+   "start": "2027-03-02T15:00:00+00:00",
+   "end": "2027-03-02T17:45:00+00:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Port Jefferson Free Library",
+    "address": "Port Jefferson Free Library, Port Jefferson, NY",
+    "lat": 40.9469225,
+    "lon": -73.0664401
+   },
+   "url": "https://portjeff.librarycalendar.com/event/seers-pond-winter-hike-38930",
+   "description": "",
+   "source_name": "Port Jefferson Free Library",
+   "id": "d97f3139f081a9ca"
+  },
+  {
    "source_id": "lib-syosset",
    "source_uid": "58629@2027-03-04T23:00:00+00:00",
    "title": "Long Island Coin club",
@@ -3045,6 +3064,25 @@
    "description": "All community group meetings must be open to the public as per New York State Education Law.",
    "source_name": "Syosset Public Library",
    "id": "eac9c0b27b7f5ef4"
+  },
+  {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "7d578418-e7e5-4c18-913a-3b00d0c6f243@2027-03-07T12:00:00-05:00",
+   "title": "Long Island Family Camp Fair & Activity Expo",
+   "start": "2027-03-07T12:00:00-05:00",
+   "end": "2027-03-07T15:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "Long Island Family Camp Fair & Activity Expo returns to the Cradle of Aviation Atrium on Sun, March 7, from 12 pm to 3 pm. Admission is FREE. Please note: museum galleries and planetarium shows require separate admission. Admission is free, but registration is required to secure a spot. <b>Tickets are not available through the Cradle of Aviation Museum.</b>",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "dedd37b8168fa99b"
   },
   {
    "source_id": "tca",
@@ -3216,6 +3254,25 @@
    "description": "Step back in time with special tours of the historic Hawkins-Mount House! Discover the ancestral home of celebrated American genre painter William Sidney Mount, who created some of his most memorable paintings from an attic studio tucked inside this charming 18th-century homestead. Located at a historically significant crossroads along North Country Road in Stony Brook, the Hawkins-Mount House dates to around 1725 and has grown and evolved over the centuries. Rich in history and artistic inspira",
    "source_name": "The Long Island Museum",
    "id": "b1fe100da28c06d4"
+  },
+  {
+   "source_id": "cradle-of-aviation",
+   "source_uid": "63c4c5f6-72fd-480e-9d31-954abc738580@2027-03-20T00:00:00-04:00",
+   "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
+   "start": "2027-03-20T00:00:00-04:00",
+   "end": "2027-03-20T00:00:00-04:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "Cradle of Aviation Museum",
+    "address": "Charles Lindbergh Blvd, Garden City, NY 11530",
+    "lat": 40.7271175,
+    "lon": -73.6044605
+   },
+   "url": "https://www.cradleofaviation.org/",
+   "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, March 6, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please sel",
+   "source_name": "Cradle of Aviation Museum",
+   "id": "ea9f1126c04220bb"
   },
   {
    "source_id": "lib-farmingdale",
