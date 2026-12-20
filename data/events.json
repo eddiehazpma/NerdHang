@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:34:25+00:00",
+ "generated_at": "2026-12-20T15:47:31+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "tca": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "eastern-tca": {
    "ok": true,
@@ -20,7 +20,7 @@
   },
   "li-press": {
    "ok": true,
-   "count": 1
+   "count": 0
   },
   "cradle-of-aviation": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "lib-brentwood": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "lib-farmingdale": {
    "ok": true,
@@ -104,7 +104,7 @@
   },
   "lib-centermoriches": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "lib-coldspringharbor": {
    "ok": true,
@@ -284,7 +284,7 @@
   },
   "gov-brookhaven": {
    "ok": true,
-   "count": 2
+   "count": 0
   },
   "gov-smithtown": {
    "ok": true,
@@ -299,7 +299,8 @@
    "count": 2
   },
   "li-museum": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='longislandmuseum.org', port=443): Read timed out. (read timeout=30)",
    "count": 2
   },
   "old-westbury-gardens": {
@@ -330,61 +331,23 @@
  },
  "events": [
   {
-   "source_id": "gov-brookhaven",
-   "source_uid": "https://www.brookhavenny.gov/Calendar.aspx?EID=5225@2026-12-19T10:00:00-05:00",
-   "title": "Christmas Bird Count",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": "2026-12-19T23:59:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "100 Trustees Road",
-    "address": "100 Trustees Road, Stony Brook, NY 11790",
-    "lat": 40.9340018,
-    "lon": -73.1449107
-   },
-   "url": "https://www.brookhavenny.gov/Calendar.aspx?EID=5225",
-   "description": "",
-   "source_name": "Town of Brookhaven",
-   "id": "6fb111c0f7318db7"
-  },
-  {
-   "source_id": "lib-centermoriches",
-   "source_uid": "16153@2026-12-19T17:00:00+00:00",
+   "source_id": "lib-islandpark",
+   "source_uid": "LibCal-21090-17726185@2026-12-19T10:30:00-05:00",
    "title": "Dungeons & Dragons",
-   "start": "2026-12-19T17:00:00+00:00",
-   "end": "2026-12-19T20:00:00+00:00",
+   "start": "2026-12-19T10:30:00-05:00",
+   "end": "2026-12-19T12:00:00-05:00",
    "all_day": false,
    "category": "computers",
    "location": {
-    "name": "Center Moriches Free Public Library",
-    "address": "Center Moriches Free Public Library, Center Moriches, NY",
-    "lat": 40.8004106,
-    "lon": -72.7882914
+    "name": "Island Park Public Library",
+    "address": "Island Park Public Library, Island Park, NY",
+    "lat": 40.6022222,
+    "lon": -73.6561111
    },
-   "url": "https://centermoriches.librarycalendar.com/event/dungeons-dragons-16153",
-   "description": "Transform yourself into a powerful hero and join us for an epic journey of mystery and magic where you can meet fellow adventurers, battle monsters, and win treasure. Beginner friendly. This program is for adults only. Bring a pen and paper. CMOR Cardholders only, space is limited.",
-   "source_name": "Center Moriches Free Public Library",
-   "id": "f356d61765553f0b"
-  },
-  {
-   "source_id": "li-press",
-   "source_uid": "899531-1797674400-1797679800@events.longislandpress.com@2026-12-19T10:00:00-05:00",
-   "title": "Guided Nature Walk at Shu Swamp",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": "2026-12-19T11:30:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Shu Swamp 25 Frost Mill Road Mill Neck",
-    "address": "Shu Swamp 25 Frost Mill Road Mill Neck, 11765, 30 WASHINGTON AVE, BAYVILLE, NY, 11765, United States",
-    "lat": 40.9078423,
-    "lon": -73.5564937
-   },
-   "url": "https://events.longislandpress.com/event/__trashed-267/",
-   "description": "You are invited to join us for our Shu Swamp Stroll. Using our nature awareness skills, we will learn and have fun, gaining a greater sense of belonging to the natural and human history of Long Island. These are open-ended experiences inspired by the season and what we discover on the trail.",
-   "source_name": "Long Island Press events",
-   "id": "3ff0e320cd21ae51"
+   "url": "https://islandparklibrary.libcal.com/event/17726185",
+   "description": "Grades 4 through 8. (Adults 18 may not attend.) Learn about this classic TRPG (tabletop role-playing game), then join a campaign with our own DM (“Dungeon Master”) and other players in the months ahead! Registration required, online or by phone.",
+   "source_name": "Island Park Public Library",
+   "id": "887aaa532669da25"
   },
   {
    "source_id": "lib-islandpark",
@@ -404,25 +367,6 @@
    "description": "",
    "source_name": "Island Park Public Library",
    "id": "c7bfe9d218848901"
-  },
-  {
-   "source_id": "tca",
-   "source_uid": "27888-1797670800-1797688800@www.tcatrains.org@2026-12-19T09:00:00-05:00",
-   "title": "Western Division October Monthly TCA Train Meet",
-   "start": "2026-12-19T09:00:00-05:00",
-   "end": "2026-12-19T14:00:00-05:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Arcadia Community Center (at Huntington Drive & Holly Ave)",
-    "address": "Arcadia Community Center (at Huntington Drive & Holly Ave), 365 Campus Drive, Arcadia, CA, 91007, United States",
-    "lat": 34.1315146,
-    "lon": -118.0436037
-   },
-   "url": "https://www.tcatrains.org/event/western-division-october-monthly-tca-train-meet-2/",
-   "description": "Meet 10:00 AM to 2:00 PMSetup at 9:00 AM Plenty of free parking, over 40 tables for trading, a monthly display theme, operating train layouts in multiple gauges, a lively auction, membership opportunity drawings, and a free repair clinic. Pricing information: Admission is free for all TCA members who are current in their dues (show your membership card at the door and wear your name badge). Guests and the public may attend 1 meet per year at no charge but must join the club after that. Trading t",
-   "source_name": "Train Collectors Association",
-   "id": "829173fb4a1fd938"
   },
   {
    "source_id": "lib-hamptonbays",
@@ -635,7 +579,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "065cfdc7-fe72-4829-bb73-fe8bc0308dbc@2026-12-26T00:00:00-05:00",
+   "source_uid": "6f15762a-6c0a-46ed-abc0-2e5f0e6372fa@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -650,7 +594,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "04fb1706eb31190a"
+   "id": "38178cc3636e170d"
   },
   {
    "source_id": "lib-quogue",
@@ -673,7 +617,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "8972dc0e-5009-450f-ace0-04e93ae27746@2026-12-26T00:00:00-05:00",
+   "source_uid": "a251b3cf-e596-48ee-ae44-c0f143d1a7d4@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -688,7 +632,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "cc2249a7f0653b34"
+   "id": "8c7d588bc701efe7"
   },
   {
    "source_id": "lib-portjeff",
@@ -863,7 +807,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "627da8e0-297f-4056-ba40-1d548c800440@2027-01-02T00:00:00-05:00",
+   "source_uid": "775325d0-8889-46b2-a0fb-78a077af0818@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -878,7 +822,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "fa1f4d6c329de9e4"
+   "id": "49d1faebf14b0d18"
   },
   {
    "source_id": "lib-brentwood",
@@ -917,6 +861,25 @@
    "description": "Magic: The Gathering Do you love playing the trading card game Magic: The Gathering? Or perhaps you'd like to learn how to play, or have an interest in role playing games or the fantasy genre. If that's the case, then this program is for you! Don't worry if you don't have cards, the library has cards for you to use. This program is for ages 12 & up.",
    "source_name": "Long Beach Public Library",
    "id": "9d8a3baa85c76ef2"
+  },
+  {
+   "source_id": "lib-brentwood",
+   "source_uid": "153533@2027-01-04T05:00:00+00:00",
+   "title": "T&M: Alien Bracelets for National Sci-fi Day",
+   "start": "2027-01-04T05:00:00+00:00",
+   "end": "2027-01-04T05:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Brentwood Public Library",
+    "address": "Brentwood Public Library, Brentwood, NY",
+    "lat": 40.782634,
+    "lon": -73.2566332
+   },
+   "url": "https://brentwood.librarycalendar.com/event/tm-alien-bracelets-national-sci-fi-day-153533",
+   "description": "AGES 13-17 Craft kits will be released in the Teen Room starting at 2:00 pm. You must have a teen library card to receive the kit. Kits are available on a first-come, first-served basis. Need a library card? Have your parent or guardian fill out the form at this link >> https://www.brentwoodnylibrary.org/apply-library-card",
+   "source_name": "Brentwood Public Library",
+   "id": "d658711dfc4b19a1"
   },
   {
    "source_id": "lib-oceanside",
@@ -2098,7 +2061,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "8e87c30f-8d9a-43a3-997f-efacd6a440a2@2027-01-30T00:00:00-05:00",
+   "source_uid": "2af7daa5-0838-46c6-993a-ef39a96dfaee@2027-01-30T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-30T00:00:00-05:00",
    "end": "2027-01-30T00:00:00-05:00",
@@ -2113,7 +2076,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in January:9, 16, 23, 30, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "68b44586e07f89ea"
+   "id": "c55a76a1e353caa5"
   },
   {
    "source_id": "tca",
@@ -2801,7 +2764,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "6acfc791-f4fc-4478-ae0d-5f60b877dbbb@2027-02-20T06:00:00-05:00",
+   "source_uid": "ff67f728-e3ca-4a5a-9f39-ec6baed57634@2027-02-20T06:00:00-05:00",
    "title": "Nassau Reptile Expo",
    "start": "2027-02-20T06:00:00-05:00",
    "end": "2027-02-20T06:00:01-05:00",
@@ -2816,7 +2779,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Saturday, February 20th 9:30 am - 4:00 pm Admission includes access to the Cradle of Aviation Museum galleries and Nassau Reptile Expo. The Expo features over 175 tables of reptile, amphibian, and invertebrate breeders and supply vendors. Please note: Tickets are NOT available through the Cradle of Aviation Museum. To purchase tickets, please visit the link below. <b>Please note: Museum Library passes are not valid for this special even",
    "source_name": "Cradle of Aviation Museum",
-   "id": "ddff685292294b6d"
+   "id": "3c4b91854e1b587b"
   },
   {
    "source_id": "lib-eastislip",
@@ -3067,7 +3030,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "d3ee070a-3b26-4fdb-987f-8c665defb7da@2027-03-07T12:00:00-05:00",
+   "source_uid": "b5b2c6e3-62e9-443b-aa0d-2a05472fdaca@2027-03-07T12:00:00-05:00",
    "title": "Long Island Family Camp Fair & Activity Expo",
    "start": "2027-03-07T12:00:00-05:00",
    "end": "2027-03-07T15:00:00-05:00",
@@ -3082,7 +3045,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Long Island Family Camp Fair & Activity Expo returns to the Cradle of Aviation Atrium on Sun, March 7, from 12 pm to 3 pm. Admission is FREE. Please note: museum galleries and planetarium shows require separate admission. Admission is free, but registration is required to secure a spot. <b>Tickets are not available through the Cradle of Aviation Museum.</b>",
    "source_name": "Cradle of Aviation Museum",
-   "id": "6324299917c928fd"
+   "id": "926c6af62a8eb5f3"
   },
   {
    "source_id": "tca",
@@ -3257,7 +3220,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "57b689a4-a240-4cc8-9250-1eb146d9cb90@2027-03-20T00:00:00-04:00",
+   "source_uid": "ebf733c7-a967-46c9-a6e5-9521ec13196a@2027-03-20T00:00:00-04:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-03-20T00:00:00-04:00",
    "end": "2027-03-20T00:00:00-04:00",
@@ -3272,7 +3235,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, March 6, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please sel",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c24c9e504bc4d875"
+   "id": "24a5c7914661d312"
   },
   {
    "source_id": "lib-farmingdale",
