@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:47:31+00:00",
+ "generated_at": "2026-12-21T19:58:22+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -20,7 +20,7 @@
   },
   "li-press": {
    "ok": true,
-   "count": 0
+   "count": 2
   },
   "cradle-of-aviation": {
    "ok": true,
@@ -43,7 +43,8 @@
    "count": 4
   },
   "lib-sachem": {
-   "ok": true,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='sachem.librarycalendar.com', port=443): Read timed out. (read timeout=30)",
    "count": 8
   },
   "lib-islip": {
@@ -55,8 +56,9 @@
    "count": 1
   },
   "lib-portjeff": {
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='portjeff.librarycalendar.com', port=443): Read timed out. (read timeout=30)",
+   "count": 12
   },
   "lib-massapequa": {
    "ok": true,
@@ -200,7 +202,7 @@
   },
   "lib-franklinsquare": {
    "ok": true,
-   "count": 1
+   "count": 3
   },
   "lib-freeport": {
    "ok": true,
@@ -240,7 +242,7 @@
   },
   "lib-islandpark": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "lib-johnjermain": {
    "ok": true,
@@ -295,7 +297,8 @@
    "count": 0
   },
   "sofo": {
-   "ok": true,
+   "ok": false,
+   "error": "504 Server Error: Gateway Timeout for url: https://sofo.org/?ical=1",
    "count": 2
   },
   "li-museum": {
@@ -330,44 +333,6 @@
   }
  },
  "events": [
-  {
-   "source_id": "lib-islandpark",
-   "source_uid": "LibCal-21090-17726185@2026-12-19T10:30:00-05:00",
-   "title": "Dungeons & Dragons",
-   "start": "2026-12-19T10:30:00-05:00",
-   "end": "2026-12-19T12:00:00-05:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Island Park Public Library",
-    "address": "Island Park Public Library, Island Park, NY",
-    "lat": 40.6022222,
-    "lon": -73.6561111
-   },
-   "url": "https://islandparklibrary.libcal.com/event/17726185",
-   "description": "Grades 4 through 8. (Adults 18 may not attend.) Learn about this classic TRPG (tabletop role-playing game), then join a campaign with our own DM (“Dungeon Master”) and other players in the months ahead! Registration required, online or by phone.",
-   "source_name": "Island Park Public Library",
-   "id": "887aaa532669da25"
-  },
-  {
-   "source_id": "lib-islandpark",
-   "source_uid": "LibCal-21090-17833631@2026-12-19T10:30:00-05:00",
-   "title": "Long Island Chess Tournament",
-   "start": "2026-12-19T10:30:00-05:00",
-   "end": "2026-12-19T14:30:00-05:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Island Park Public Library",
-    "address": "Island Park Public Library, Island Park, NY",
-    "lat": 40.6022222,
-    "lon": -73.6561111
-   },
-   "url": "https://islandparklibrary.libcal.com/event/17833631",
-   "description": "",
-   "source_name": "Island Park Public Library",
-   "id": "c7bfe9d218848901"
-  },
   {
    "source_id": "lib-hamptonbays",
    "source_uid": "50112@2026-12-21T23:30:00+00:00",
@@ -443,6 +408,44 @@
    "description": "Journey through a one-shot story. Veteran or novice, all are welcome to create a character and bring a fantasy world to life. Every session is unique, so feel free to attend one or both!",
    "source_name": "Port Jefferson Free Library",
    "id": "66cc81ffb479c48b"
+  },
+  {
+   "source_id": "li-press",
+   "source_uid": "896741-1797879600-1797883200@events.longislandpress.com@2026-12-21T19:00:00-05:00",
+   "title": "Vinyl Listening Club",
+   "start": "2026-12-21T19:00:00-05:00",
+   "end": "2026-12-21T20:00:00-05:00",
+   "all_day": false,
+   "category": "records",
+   "location": {
+    "name": "Connetquot Public Library",
+    "address": "Connetquot Public Library, 760 Ocean Avenue, Bohemia, NY, 11716, United States",
+    "lat": 40.7586522,
+    "lon": -73.1179028
+   },
+   "url": "https://events.longislandpress.com/event/vinyl-listening-club-16/",
+   "description": "Enjoy some music with vinyl record enthusiasts at this contemporary listening party. Attend as a listener, select songs from a curated setlist, bring a record of your own to play, and read articles from the VLC Newsletter for the latest in music news, reviews, and special stories. No registration required.",
+   "source_name": "Long Island Press events",
+   "id": "ec87ee42fa1f9c51"
+  },
+  {
+   "source_id": "li-press",
+   "source_uid": "898352-1797876000-1797881400@events.longislandpress.com@2026-12-21T18:00:00-05:00",
+   "title": "Winter Solstice Night Hike",
+   "start": "2026-12-21T18:00:00-05:00",
+   "end": "2026-12-21T19:30:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Sands Point Preserve",
+    "address": "Sands Point Preserve, 127 Middle Neck Road, Sands Point, NY, 11050, United States",
+    "lat": 40.8584247,
+    "lon": -73.692161
+   },
+   "url": "https://events.longislandpress.com/event/winter-solstice-night-hike/",
+   "description": "A Sensory Night Hike Through Nature, Myth & Mystery Join Mike Evans of Forgotten Skillz for a magical journey through the longest night of the year, where the mysteries of nature meet the myths, legends, and traditions of the winter solstice. Follow the moonlit trails of the Preserve as the scents of winter drift through the air. Along the way, we’ll share stories inspired by ancient traditions, explore the celestial wonders of the winter sky, and discover how cultures around the world have cele",
+   "source_name": "Long Island Press events",
+   "id": "781a3f5b864b7544"
   },
   {
    "source_id": "lib-oceanside",
@@ -579,7 +582,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "6f15762a-6c0a-46ed-abc0-2e5f0e6372fa@2026-12-26T00:00:00-05:00",
+   "source_uid": "2e97f3da-7bd3-40b9-a358-5514e1ff1f3d@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -594,7 +597,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "38178cc3636e170d"
+   "id": "c8433f71157c6622"
   },
   {
    "source_id": "lib-quogue",
@@ -617,7 +620,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "a251b3cf-e596-48ee-ae44-c0f143d1a7d4@2026-12-26T00:00:00-05:00",
+   "source_uid": "c87afd0d-0ee7-48e7-988d-8eac768cfc8c@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -632,7 +635,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "8c7d588bc701efe7"
+   "id": "3c2f095b43230a4b"
   },
   {
    "source_id": "lib-portjeff",
@@ -807,7 +810,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "775325d0-8889-46b2-a0fb-78a077af0818@2027-01-02T00:00:00-05:00",
+   "source_uid": "df7af912-a008-48b0-b995-010d91a694ac@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -822,7 +825,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "49d1faebf14b0d18"
+   "id": "fce2703f4304cf77"
   },
   {
    "source_id": "lib-brentwood",
@@ -1222,6 +1225,25 @@
    "description": "Join us for a new adventure! Work together to battle monsters and solve fantastical mysteries.",
    "source_name": "Levittown Public Library",
    "id": "b9cc77c89a9ebdc1"
+  },
+  {
+   "source_id": "lib-franklinsquare",
+   "source_uid": "LibCal-20873-17707384@2027-01-12T18:00:00-05:00",
+   "title": "Dungeons & Dragons for Adults \"New Campaign\"",
+   "start": "2027-01-12T18:00:00-05:00",
+   "end": "2027-01-12T20:00:00-05:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Franklin Square Public Library",
+    "address": "Franklin Square Public Library, Franklin Square, NY",
+    "lat": 40.700236,
+    "lon": -73.676448
+   },
+   "url": "https://franklinsquarepl.libcal.com/event/17707384",
+   "description": "Seeking adventurers for an adult Dungeons & Dragons game. All skill levels welcome! Hosted by local Dungeon Master, Peter M.",
+   "source_name": "Franklin Square Public Library",
+   "id": "00f5380ea275d659"
   },
   {
    "source_id": "lib-hamptonbays",
@@ -1851,6 +1873,25 @@
    "id": "a0f37039bba21bd8"
   },
   {
+   "source_id": "lib-franklinsquare",
+   "source_uid": "LibCal-20873-17707385@2027-01-26T18:00:00-05:00",
+   "title": "Dungeons & Dragons for Adults \"New Campaign\"",
+   "start": "2027-01-26T18:00:00-05:00",
+   "end": "2027-01-26T20:00:00-05:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Franklin Square Public Library",
+    "address": "Franklin Square Public Library, Franklin Square, NY",
+    "lat": 40.700236,
+    "lon": -73.676448
+   },
+   "url": "https://franklinsquarepl.libcal.com/event/17707385",
+   "description": "Seeking adventurers for an adult Dungeons & Dragons game. All skill levels welcome! Hosted by local Dungeon Master, Peter M.",
+   "source_name": "Franklin Square Public Library",
+   "id": "bccd22536adab785"
+  },
+  {
    "source_id": "lib-portjeff",
    "source_uid": "37793@2027-01-26T22:00:00+00:00",
    "title": "Magic the Gathering: Modern Masters",
@@ -2061,7 +2102,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "2af7daa5-0838-46c6-993a-ef39a96dfaee@2027-01-30T00:00:00-05:00",
+   "source_uid": "433c4807-654e-4a66-88c3-dbefdfa74cfd@2027-01-30T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-30T00:00:00-05:00",
    "end": "2027-01-30T00:00:00-05:00",
@@ -2076,7 +2117,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in January:9, 16, 23, 30, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c55a76a1e353caa5"
+   "id": "f915263d1dbed6aa"
   },
   {
    "source_id": "tca",
@@ -2381,25 +2422,6 @@
    "description": "Have you ever wished for a book fair for adults? Join us to shop the Blushing Bookmark's pop-up store, bedazzle a book, enjoy themed mocktails, and trade book swag with other romance lovers!",
    "source_name": "Lindenhurst Memorial Library",
    "id": "45c49c283994936b"
-  },
-  {
-   "source_id": "lib-floralpark",
-   "source_uid": "LibCal-20970-18077871@2027-02-12T13:00:00-05:00",
-   "title": "Get Birding!",
-   "start": "2027-02-12T13:00:00-05:00",
-   "end": "2027-02-12T14:00:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Floral Park Public Library",
-    "address": "Floral Park Public Library, Floral Park, NY",
-    "lat": 40.7252297,
-    "lon": -73.7064372
-   },
-   "url": "https://floralparklibrary.libcal.com/event/18077871",
-   "description": "Doug Cioffi and Marina Horan lead a talk about birding while showing award winning bird photographs taken by Doug for the Floral Park Centennial Gardens and Bird Sanctuary. This program is an annual gift to the Library from Doug and Marina. They are big supporters of the Library, the Gardens and the Great American Bird Count. Please support them with your attendance! Register on line at the Reference Desk, or call 516 326-6330 beginning February 1st. If you feel you may have difficulty using the",
-   "source_name": "Floral Park Public Library",
-   "id": "af1fe17e9a118cc3"
   },
   {
    "source_id": "lib-longwood",
@@ -2764,7 +2786,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "ff67f728-e3ca-4a5a-9f39-ec6baed57634@2027-02-20T06:00:00-05:00",
+   "source_uid": "9a5fb172-5e34-49c9-bb79-370f966b2289@2027-02-20T06:00:00-05:00",
    "title": "Nassau Reptile Expo",
    "start": "2027-02-20T06:00:00-05:00",
    "end": "2027-02-20T06:00:01-05:00",
@@ -2779,7 +2801,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Saturday, February 20th 9:30 am - 4:00 pm Admission includes access to the Cradle of Aviation Museum galleries and Nassau Reptile Expo. The Expo features over 175 tables of reptile, amphibian, and invertebrate breeders and supply vendors. Please note: Tickets are NOT available through the Cradle of Aviation Museum. To purchase tickets, please visit the link below. <b>Please note: Museum Library passes are not valid for this special even",
    "source_name": "Cradle of Aviation Museum",
-   "id": "3c4b91854e1b587b"
+   "id": "7f2ae494c8319437"
   },
   {
    "source_id": "lib-eastislip",
@@ -2894,6 +2916,25 @@
    "description": "Join Ms. Lois and other teens to hang out to watch Anime and talk about your favorite Manga/Anime series.",
    "source_name": "Uniondale Public Library",
    "id": "52a9289c51b8414e"
+  },
+  {
+   "source_id": "lib-islandpark",
+   "source_uid": "LibCal-21090-18038073@2027-02-27T10:30:00-05:00",
+   "title": "Dungeons & Dragons",
+   "start": "2027-02-27T10:30:00-05:00",
+   "end": "2027-02-27T12:00:00-05:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Island Park Public Library",
+    "address": "Island Park Public Library, Island Park, NY",
+    "lat": 40.6022222,
+    "lon": -73.6561111
+   },
+   "url": "https://islandparklibrary.libcal.com/event/18038073",
+   "description": "Grades 4 through 8. (Adults 18 may not attend.) Learn about this classic TRPG (tabletop role-playing game), then join a campaign with our own DM (“Dungeon Master”) and other players in the months ahead! Registration required, online or by phone.",
+   "source_name": "Island Park Public Library",
+   "id": "6718f1609425d465"
   },
   {
    "source_id": "lib-longwood",
@@ -3030,7 +3071,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "b5b2c6e3-62e9-443b-aa0d-2a05472fdaca@2027-03-07T12:00:00-05:00",
+   "source_uid": "bc276a7b-60e1-4e1a-84f1-387a79295083@2027-03-07T12:00:00-05:00",
    "title": "Long Island Family Camp Fair & Activity Expo",
    "start": "2027-03-07T12:00:00-05:00",
    "end": "2027-03-07T15:00:00-05:00",
@@ -3045,7 +3086,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Long Island Family Camp Fair & Activity Expo returns to the Cradle of Aviation Atrium on Sun, March 7, from 12 pm to 3 pm. Admission is FREE. Please note: museum galleries and planetarium shows require separate admission. Admission is free, but registration is required to secure a spot. <b>Tickets are not available through the Cradle of Aviation Museum.</b>",
    "source_name": "Cradle of Aviation Museum",
-   "id": "926c6af62a8eb5f3"
+   "id": "3d6ccb1930f58f92"
   },
   {
    "source_id": "tca",
@@ -3103,6 +3144,25 @@
    "description": "Discover how to use the Library of Things telescope to explore the Moon, planets, stars, and more! This hands-on session includes a demonstration, telescope practice, stargazing tips, and outdoor viewing, weather permitting.",
    "source_name": "Farmingdale Public Library",
    "id": "cbffc05e60cce033"
+  },
+  {
+   "source_id": "lib-floralpark",
+   "source_uid": "LibCal-20970-18077871@2027-03-12T13:00:00-05:00",
+   "title": "Get Birding!",
+   "start": "2027-03-12T13:00:00-05:00",
+   "end": "2027-03-12T14:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Floral Park Public Library",
+    "address": "Floral Park Public Library, Floral Park, NY",
+    "lat": 40.7252297,
+    "lon": -73.7064372
+   },
+   "url": "https://floralparklibrary.libcal.com/event/18077871",
+   "description": "Doug Cioffi and Marina Horan lead a talk about birding while showing award winning bird photographs taken by Doug for the Floral Park Centennial Gardens and Bird Sanctuary. This program is an annual gift to the Library from Doug and Marina. They are big supporters of the Library, the Gardens and the Great American Bird Count. Please support them with your attendance! Register on line at the Reference Desk, or call 516 326-6330 beginning February 1st. If you feel you may have difficulty using the",
+   "source_name": "Floral Park Public Library",
+   "id": "cf278f80d6f45370"
   },
   {
    "source_id": "book-fairies",
@@ -3220,7 +3280,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "ebf733c7-a967-46c9-a6e5-9521ec13196a@2027-03-20T00:00:00-04:00",
+   "source_uid": "6bd59210-938f-43c4-bcd0-8aa586c8d628@2027-03-20T00:00:00-04:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-03-20T00:00:00-04:00",
    "end": "2027-03-20T00:00:00-04:00",
@@ -3235,7 +3295,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, March 6, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please sel",
    "source_name": "Cradle of Aviation Museum",
-   "id": "24a5c7914661d312"
+   "id": "0928a8bd465460d2"
   },
   {
    "source_id": "lib-farmingdale",
