@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:58:22+00:00",
+ "generated_at": "2026-12-22T17:41:09+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -20,7 +20,7 @@
   },
   "li-press": {
    "ok": true,
-   "count": 2
+   "count": 0
   },
   "cradle-of-aviation": {
    "ok": true,
@@ -28,7 +28,7 @@
   },
   "lib-brentwood": {
    "ok": true,
-   "count": 6
+   "count": 8
   },
   "lib-farmingdale": {
    "ok": true,
@@ -43,8 +43,7 @@
    "count": 4
   },
   "lib-sachem": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='sachem.librarycalendar.com', port=443): Read timed out. (read timeout=30)",
+   "ok": true,
    "count": 8
   },
   "lib-islip": {
@@ -56,8 +55,7 @@
    "count": 1
   },
   "lib-portjeff": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='portjeff.librarycalendar.com', port=443): Read timed out. (read timeout=30)",
+   "ok": true,
    "count": 12
   },
   "lib-massapequa": {
@@ -66,7 +64,7 @@
   },
   "lib-levittown": {
    "ok": true,
-   "count": 12
+   "count": 11
   },
   "lib-syosset": {
    "ok": true,
@@ -82,7 +80,7 @@
   },
   "lib-lindenhurst": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "lib-amityville": {
    "ok": true,
@@ -134,7 +132,7 @@
   },
   "lib-hamptonbays": {
    "ok": true,
-   "count": 5
+   "count": 4
   },
   "lib-mineola": {
    "ok": true,
@@ -297,8 +295,7 @@
    "count": 0
   },
   "sofo": {
-   "ok": false,
-   "error": "504 Server Error: Gateway Timeout for url: https://sofo.org/?ical=1",
+   "ok": true,
    "count": 2
   },
   "li-museum": {
@@ -333,139 +330,6 @@
   }
  },
  "events": [
-  {
-   "source_id": "lib-hamptonbays",
-   "source_uid": "50112@2026-12-21T23:30:00+00:00",
-   "title": "3rd Annual Polar Express Night",
-   "start": "2026-12-21T23:30:00+00:00",
-   "end": "2026-12-22T01:45:00+00:00",
-   "all_day": false,
-   "category": "trains",
-   "location": {
-    "name": "Hampton Bays Public Library",
-    "address": "Hampton Bays Public Library, Hampton Bays, NY",
-    "lat": 40.8729677,
-    "lon": -72.520505
-   },
-   "url": "https://hamptonbays.librarycalendar.com/event/3rd-annual-polar-express-night-50112",
-   "description": "Join us for our Third Annual Polar Express Night! Come dressed in your favorite pajamas and enjoy a cozy evening with hot chocolate and a special screening of The Polar Express.",
-   "source_name": "Hampton Bays Public Library",
-   "id": "f1f707488b6c80fe"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "36433@2026-12-21T22:30:00+00:00",
-   "title": "Adult Program: Dungeons & Dragons",
-   "start": "2026-12-21T22:30:00+00:00",
-   "end": "2026-12-22T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/adult-program-dungeons-dragons-36433",
-   "description": "This program is a continuation from Sept - October.",
-   "source_name": "Levittown Public Library",
-   "id": "4961d377a69aa8c8"
-  },
-  {
-   "source_id": "lib-brentwood",
-   "source_uid": "146681@2026-12-21T23:00:00+00:00",
-   "title": "Anime Night for Adults",
-   "start": "2026-12-21T23:00:00+00:00",
-   "end": "2026-12-22T01:30:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Brentwood Public Library",
-    "address": "Brentwood Public Library, Brentwood, NY",
-    "lat": 40.782634,
-    "lon": -73.2566332
-   },
-   "url": "https://brentwood.librarycalendar.com/event/anime-night-adults-146681",
-   "description": "Watch and discuss your favorite anime, discover new shows, or just come for the camaraderie.",
-   "source_name": "Brentwood Public Library",
-   "id": "f1a285ce5c2bdb1b"
-  },
-  {
-   "source_id": "lib-portjeff",
-   "source_uid": "33947@2026-12-21T23:00:00+00:00",
-   "title": "Dungeons and Dragons Adult",
-   "start": "2026-12-21T23:00:00+00:00",
-   "end": "2026-12-22T01:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Port Jefferson Free Library",
-    "address": "Port Jefferson Free Library, Port Jefferson, NY",
-    "lat": 40.9469225,
-    "lon": -73.0664401
-   },
-   "url": "https://portjeff.librarycalendar.com/event/dungeons-and-dragons-adult-33947",
-   "description": "Journey through a one-shot story. Veteran or novice, all are welcome to create a character and bring a fantasy world to life. Every session is unique, so feel free to attend one or both!",
-   "source_name": "Port Jefferson Free Library",
-   "id": "66cc81ffb479c48b"
-  },
-  {
-   "source_id": "li-press",
-   "source_uid": "896741-1797879600-1797883200@events.longislandpress.com@2026-12-21T19:00:00-05:00",
-   "title": "Vinyl Listening Club",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": "2026-12-21T20:00:00-05:00",
-   "all_day": false,
-   "category": "records",
-   "location": {
-    "name": "Connetquot Public Library",
-    "address": "Connetquot Public Library, 760 Ocean Avenue, Bohemia, NY, 11716, United States",
-    "lat": 40.7586522,
-    "lon": -73.1179028
-   },
-   "url": "https://events.longislandpress.com/event/vinyl-listening-club-16/",
-   "description": "Enjoy some music with vinyl record enthusiasts at this contemporary listening party. Attend as a listener, select songs from a curated setlist, bring a record of your own to play, and read articles from the VLC Newsletter for the latest in music news, reviews, and special stories. No registration required.",
-   "source_name": "Long Island Press events",
-   "id": "ec87ee42fa1f9c51"
-  },
-  {
-   "source_id": "li-press",
-   "source_uid": "898352-1797876000-1797881400@events.longislandpress.com@2026-12-21T18:00:00-05:00",
-   "title": "Winter Solstice Night Hike",
-   "start": "2026-12-21T18:00:00-05:00",
-   "end": "2026-12-21T19:30:00-05:00",
-   "all_day": false,
-   "category": "outdoors",
-   "location": {
-    "name": "Sands Point Preserve",
-    "address": "Sands Point Preserve, 127 Middle Neck Road, Sands Point, NY, 11050, United States",
-    "lat": 40.8584247,
-    "lon": -73.692161
-   },
-   "url": "https://events.longislandpress.com/event/winter-solstice-night-hike/",
-   "description": "A Sensory Night Hike Through Nature, Myth & Mystery Join Mike Evans of Forgotten Skillz for a magical journey through the longest night of the year, where the mysteries of nature meet the myths, legends, and traditions of the winter solstice. Follow the moonlit trails of the Preserve as the scents of winter drift through the air. Along the way, we’ll share stories inspired by ancient traditions, explore the celestial wonders of the winter sky, and discover how cultures around the world have cele",
-   "source_name": "Long Island Press events",
-   "id": "781a3f5b864b7544"
-  },
-  {
-   "source_id": "lib-oceanside",
-   "source_uid": "50806@2026-12-22T00:00:00+00:00",
-   "title": "3-D Printer Hands-On Help & Live Demos",
-   "start": "2026-12-22T00:00:00+00:00",
-   "end": "2026-12-22T02:00:00+00:00",
-   "all_day": false,
-   "category": "makers",
-   "location": {
-    "name": "Oceanside Library",
-    "address": "Oceanside Library, Oceanside, NY",
-    "lat": 40.6415414,
-    "lon": -73.6384997
-   },
-   "url": "https://oceansidepl.librarycalendar.com/event/3-d-printer-hands-help-live-demos-50806",
-   "description": "Bring your questions and see or participate in a hands-on demo. This is a drop-in style workshop, no registration is required. For the regular 3D printer class, held on the 1st Monday of the month, please click here.",
-   "source_name": "Oceanside Library",
-   "id": "ec3975462de3da80"
-  },
   {
    "source_id": "lib-franklinsquare",
    "source_uid": "LibCal-20873-17906874@2026-12-22T18:00:00-05:00",
@@ -582,7 +446,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "2e97f3da-7bd3-40b9-a358-5514e1ff1f3d@2026-12-26T00:00:00-05:00",
+   "source_uid": "5e4860ce-30e8-4d2d-b45f-6c3e92e6845c@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -597,7 +461,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c8433f71157c6622"
+   "id": "0402c738cc2a5aec"
   },
   {
    "source_id": "lib-quogue",
@@ -620,7 +484,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "c87afd0d-0ee7-48e7-988d-8eac768cfc8c@2026-12-26T00:00:00-05:00",
+   "source_uid": "e13651dc-77da-4b2c-8101-31926f3b2ca1@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -635,7 +499,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "3c2f095b43230a4b"
+   "id": "9c3e2cbf9ace371c"
   },
   {
    "source_id": "lib-portjeff",
@@ -810,7 +674,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "df7af912-a008-48b0-b995-010d91a694ac@2027-01-02T00:00:00-05:00",
+   "source_uid": "d693b8e8-cbc2-495d-9e29-004fd3f437ef@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -825,7 +689,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "fce2703f4304cf77"
+   "id": "249cd5034cdb3d2b"
   },
   {
    "source_id": "lib-brentwood",
@@ -1111,6 +975,25 @@
    "description": "[vc_row][vc_column][vc_column_text]Register For January Book Fair Book Fairies hosts monthly Book Fairs for schools and organizations supporting under-resourced areas across Long Island and New York City. Attendees can hand pick an unlimited number of gently used, high-interest, age-appropriate books to support literacy programming.*Schools must have Title I status or have at least 50% of their student body eligible to receive free/reduced lunch. The books will be separated into the following ca",
    "source_name": "The Book Fairies",
    "id": "e0fe6a025e9300bc"
+  },
+  {
+   "source_id": "lib-brentwood",
+   "source_uid": "146684@2027-01-11T23:00:00+00:00",
+   "title": "Anime Night for Adults",
+   "start": "2027-01-11T23:00:00+00:00",
+   "end": "2027-01-12T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Brentwood Public Library",
+    "address": "Brentwood Public Library, Brentwood, NY",
+    "lat": 40.782634,
+    "lon": -73.2566332
+   },
+   "url": "https://brentwood.librarycalendar.com/event/anime-night-adults-146684",
+   "description": "Watch and discuss your favorite anime, discover new shows, or just come for the camaraderie.",
+   "source_name": "Brentwood Public Library",
+   "id": "8cdb34e8f9414278"
   },
   {
    "source_id": "lib-eastislip",
@@ -2102,7 +1985,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "433c4807-654e-4a66-88c3-dbefdfa74cfd@2027-01-30T00:00:00-05:00",
+   "source_uid": "80d0a426-70d4-46ca-a379-dfd99e425c34@2027-01-30T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-30T00:00:00-05:00",
    "end": "2027-01-30T00:00:00-05:00",
@@ -2117,7 +2000,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in January:9, 16, 23, 30, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "f915263d1dbed6aa"
+   "id": "92518cada0d2b8a4"
   },
   {
    "source_id": "tca",
@@ -2384,6 +2267,25 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "ca807bee2a7ae108"
+  },
+  {
+   "source_id": "lib-lindenhurst",
+   "source_uid": "93924@2027-02-11T21:30:00+00:00",
+   "title": "3D Printing Fun",
+   "start": "2027-02-11T21:30:00+00:00",
+   "end": "2027-02-11T22:15:00+00:00",
+   "all_day": false,
+   "category": "makers",
+   "location": {
+    "name": "Lindenhurst Memorial Library",
+    "address": "Lindenhurst Memorial Library, Lindenhurst, NY",
+    "lat": 40.6825,
+    "lon": -73.3677778
+   },
+   "url": "https://www.lindenhurstlibrary.org/event/3d-printing-fun-93924",
+   "description": "Join us as we learn how to operate a Prusa 3D printer. You will get a hands-on experience, as you can select your own 3D print. Then decorate a Roblox figurine.",
+   "source_name": "Lindenhurst Memorial Library",
+   "id": "5f5eda13d3c41c87"
   },
   {
    "source_id": "lib-johnjermain",
@@ -2786,7 +2688,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "9a5fb172-5e34-49c9-bb79-370f966b2289@2027-02-20T06:00:00-05:00",
+   "source_uid": "db9e5dff-9e15-43e8-9df6-8faf8892639f@2027-02-20T06:00:00-05:00",
    "title": "Nassau Reptile Expo",
    "start": "2027-02-20T06:00:00-05:00",
    "end": "2027-02-20T06:00:01-05:00",
@@ -2801,7 +2703,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Saturday, February 20th 9:30 am - 4:00 pm Admission includes access to the Cradle of Aviation Museum galleries and Nassau Reptile Expo. The Expo features over 175 tables of reptile, amphibian, and invertebrate breeders and supply vendors. Please note: Tickets are NOT available through the Cradle of Aviation Museum. To purchase tickets, please visit the link below. <b>Please note: Museum Library passes are not valid for this special even",
    "source_name": "Cradle of Aviation Museum",
-   "id": "7f2ae494c8319437"
+   "id": "e85bd6c8cdc047c0"
   },
   {
    "source_id": "lib-eastislip",
@@ -3052,10 +2954,10 @@
   },
   {
    "source_id": "lib-brentwood",
-   "source_uid": "153351@2027-03-06T14:00:00+00:00",
+   "source_uid": "153351@2027-03-06T16:00:00+00:00",
    "title": "Railroad Museum of Long Island Toy Train Display and Clinic",
-   "start": "2027-03-06T14:00:00+00:00",
-   "end": "2027-03-07T21:00:00+00:00",
+   "start": "2027-03-06T16:00:00+00:00",
+   "end": "2027-03-06T21:00:00+00:00",
    "all_day": false,
    "category": "trains",
    "location": {
@@ -3067,11 +2969,11 @@
    "url": "https://brentwood.librarycalendar.com/event/railroad-museum-long-island-toy-train-display-and-clinic-153351",
    "description": "Do you love toy trains? Then come to the library March 6–7! Members of the Railroad Museum of Long Island will be in the Fireplace Room with beautiful model train layouts on display and trains running along the tracks! Have a broken toy train? Bring it along, and they will be happy to take a look! Come enjoy the fun! All aboard!",
    "source_name": "Brentwood Public Library",
-   "id": "b19d7d7125549c29"
+   "id": "8762e56aa7cb5457"
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "bc276a7b-60e1-4e1a-84f1-387a79295083@2027-03-07T12:00:00-05:00",
+   "source_uid": "725cd624-0419-47cb-b209-9dcfb7cfa356@2027-03-07T12:00:00-05:00",
    "title": "Long Island Family Camp Fair & Activity Expo",
    "start": "2027-03-07T12:00:00-05:00",
    "end": "2027-03-07T15:00:00-05:00",
@@ -3086,7 +2988,26 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Long Island Family Camp Fair & Activity Expo returns to the Cradle of Aviation Atrium on Sun, March 7, from 12 pm to 3 pm. Admission is FREE. Please note: museum galleries and planetarium shows require separate admission. Admission is free, but registration is required to secure a spot. <b>Tickets are not available through the Cradle of Aviation Museum.</b>",
    "source_name": "Cradle of Aviation Museum",
-   "id": "3d6ccb1930f58f92"
+   "id": "c1d42d60cb6f714c"
+  },
+  {
+   "source_id": "lib-brentwood",
+   "source_uid": "154011@2027-03-07T17:00:00+00:00",
+   "title": "Railroad Museum of Long Island Toy Train Display and Clinic",
+   "start": "2027-03-07T17:00:00+00:00",
+   "end": "2027-03-07T20:00:00+00:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Brentwood Public Library",
+    "address": "Brentwood Public Library, Brentwood, NY",
+    "lat": 40.782634,
+    "lon": -73.2566332
+   },
+   "url": "https://brentwood.librarycalendar.com/event/railroad-museum-long-island-toy-train-display-and-clinic-154011",
+   "description": "Do you love toy trains? Then come to the library March 6–7! Members of the Railroad Museum of Long Island will be in the Fireplace Room with beautiful model train layouts on display and trains running along the tracks! Have a broken toy train? Bring it along, and they will be happy to take a look! Come enjoy the fun! All aboard!",
+   "source_name": "Brentwood Public Library",
+   "id": "b51afc57ad3ce5ff"
   },
   {
    "source_id": "tca",
@@ -3280,7 +3201,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "6bd59210-938f-43c4-bcd0-8aa586c8d628@2027-03-20T00:00:00-04:00",
+   "source_uid": "b2d4d125-0b42-45a1-84a1-e32717c2539c@2027-03-20T00:00:00-04:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-03-20T00:00:00-04:00",
    "end": "2027-03-20T00:00:00-04:00",
@@ -3295,7 +3216,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, March 6, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please sel",
    "source_name": "Cradle of Aviation Museum",
-   "id": "0928a8bd465460d2"
+   "id": "e207e5b10c66619a"
   },
   {
    "source_id": "lib-farmingdale",
@@ -3467,6 +3388,25 @@
    "description": "",
    "source_name": "ABAA New York International Antiquarian Book Fair",
    "id": "8b65e63f0fc2a294"
+  },
+  {
+   "source_id": "lib-oceanside",
+   "source_uid": "50810@2027-04-19T23:00:00+00:00",
+   "title": "3-D Printer Hands-On Help & Live Demos",
+   "start": "2027-04-19T23:00:00+00:00",
+   "end": "2027-04-20T01:00:00+00:00",
+   "all_day": false,
+   "category": "makers",
+   "location": {
+    "name": "Oceanside Library",
+    "address": "Oceanside Library, Oceanside, NY",
+    "lat": 40.6415414,
+    "lon": -73.6384997
+   },
+   "url": "https://oceansidepl.librarycalendar.com/event/3-d-printer-hands-help-live-demos-50810",
+   "description": "Bring your questions and see or participate in a hands-on demo. This is a drop-in style workshop, no registration is required. For the regular 3D printer class, held on the 1st Monday of the month, please click here.",
+   "source_name": "Oceanside Library",
+   "id": "6642516a17383bf4"
   },
   {
    "source_id": "lib-sachem",
@@ -4018,6 +3958,25 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "8b61609b1e20855f"
+  },
+  {
+   "source_id": "lib-brentwood",
+   "source_uid": "154009@2027-12-21T17:00:00+00:00",
+   "title": "Railroad Museum of Long Island Toy Train Display and Clinic",
+   "start": "2027-12-21T17:00:00+00:00",
+   "end": "2027-12-21T20:00:00+00:00",
+   "all_day": false,
+   "category": "trains",
+   "location": {
+    "name": "Brentwood Public Library",
+    "address": "Brentwood Public Library, Brentwood, NY",
+    "lat": 40.782634,
+    "lon": -73.2566332
+   },
+   "url": "https://brentwood.librarycalendar.com/event/railroad-museum-long-island-toy-train-display-and-clinic-154009",
+   "description": "Do you love toy trains? Then come to the library March 6–7! Members of the Railroad Museum of Long Island will be in the Fireplace Room with beautiful model train layouts on display and trains running along the tracks! Have a broken toy train? Bring it along, and they will be happy to take a look! Come enjoy the fun! All aboard!",
+   "source_name": "Brentwood Public Library",
+   "id": "91aaba8f9e0a0206"
   },
   {
    "source_id": "limarc",
