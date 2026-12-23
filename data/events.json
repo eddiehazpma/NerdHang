@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:41:09+00:00",
+ "generated_at": "2026-12-23T17:30:10+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -64,7 +64,7 @@
   },
   "lib-levittown": {
    "ok": true,
-   "count": 11
+   "count": 14
   },
   "lib-syosset": {
    "ok": true,
@@ -132,7 +132,7 @@
   },
   "lib-hamptonbays": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "lib-mineola": {
    "ok": true,
@@ -164,7 +164,7 @@
   },
   "lib-harborfields": {
    "ok": true,
-   "count": 1
+   "count": 2
   },
   "lib-jericho": {
    "ok": true,
@@ -299,8 +299,7 @@
    "count": 2
   },
   "li-museum": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='longislandmuseum.org', port=443): Read timed out. (read timeout=30)",
+   "ok": true,
    "count": 2
   },
   "old-westbury-gardens": {
@@ -348,44 +347,6 @@
    "description": "Seeking adventurers for an adult Dungeons & Dragons game. All skill levels welcome! Hosted by local Dungeon Master Peter M.",
    "source_name": "Franklin Square Public Library",
    "id": "aa5a1de4c193aa5e"
-  },
-  {
-   "source_id": "lib-uniondale",
-   "source_uid": "15687@2026-12-22T21:00:00+00:00",
-   "title": "Manga/Anime Club",
-   "start": "2026-12-22T21:00:00+00:00",
-   "end": "2026-12-22T22:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Uniondale Public Library",
-    "address": "Uniondale Public Library, Uniondale, NY",
-    "lat": 40.7061793,
-    "lon": -73.5928575
-   },
-   "url": "https://uniondale.librarycalendar.com/event/copy-mangaanime-club-15687",
-   "description": "Join Ms. Lois and other teens to hang out to watch Anime and talk about your favorite Manga/Anime series.",
-   "source_name": "Uniondale Public Library",
-   "id": "2efc0cb29fb18b3e"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "28195@2026-12-22T15:30:00+00:00",
-   "title": "Tabletop Game Days",
-   "start": "2026-12-22T15:30:00+00:00",
-   "end": "2026-12-22T20:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-28195",
-   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
-   "source_name": "Levittown Public Library",
-   "id": "fe7039721bd4a997"
   },
   {
    "source_id": "sofo",
@@ -446,7 +407,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "5e4860ce-30e8-4d2d-b45f-6c3e92e6845c@2026-12-26T00:00:00-05:00",
+   "source_uid": "35ad7d12-a7d1-4b4f-a15e-4ac1661582a2@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -461,7 +422,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "0402c738cc2a5aec"
+   "id": "3f6ecf00f74ed915"
   },
   {
    "source_id": "lib-quogue",
@@ -484,7 +445,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "e13651dc-77da-4b2c-8101-31926f3b2ca1@2026-12-26T00:00:00-05:00",
+   "source_uid": "295d6053-16cd-4b1f-b27a-bfe2c964d184@2026-12-26T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2026-12-26T00:00:00-05:00",
@@ -499,7 +460,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, December 26, 2026: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Plea",
    "source_name": "Cradle of Aviation Museum",
-   "id": "9c3e2cbf9ace371c"
+   "id": "ef35cc8f15b5e019"
   },
   {
    "source_id": "lib-portjeff",
@@ -674,7 +635,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "d693b8e8-cbc2-495d-9e29-004fd3f437ef@2027-01-02T00:00:00-05:00",
+   "source_uid": "78ba93d2-d955-442c-8a9f-ec121d1ef4f2@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -689,7 +650,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "249cd5034cdb3d2b"
+   "id": "ea75263fc33065b3"
   },
   {
    "source_id": "lib-brentwood",
@@ -1471,6 +1432,44 @@
    "id": "392b3a2fe0bbd636"
   },
   {
+   "source_id": "lib-hamptonbays",
+   "source_uid": "52603@2027-01-19T22:00:00+00:00",
+   "title": "Suffolk County Working Waterfront Listening Session",
+   "start": "2027-01-19T22:00:00+00:00",
+   "end": "2027-01-20T00:00:00+00:00",
+   "all_day": false,
+   "category": "records",
+   "location": {
+    "name": "Hampton Bays Public Library",
+    "address": "Hampton Bays Public Library, Hampton Bays, NY",
+    "lat": 40.8729677,
+    "lon": -72.520505
+   },
+   "url": "https://hamptonbays.librarycalendar.com/event/suffolk-county-working-waterfront-listening-session-52603",
+   "description": "The purpose of the meeting to have commercial fishermen, baymen, and oyster growers in the area give input on working waterfront issues within Suffolk County. This event is not sponsored by an elected official and is meant for civic purposes.",
+   "source_name": "Hampton Bays Public Library",
+   "id": "2bee4778f0386ab5"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "38652@2027-01-19T15:30:00+00:00",
+   "title": "Tabletop Game Days",
+   "start": "2027-01-19T15:30:00+00:00",
+   "end": "2027-01-19T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-38652",
+   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
+   "source_name": "Levittown Public Library",
+   "id": "3d85ac26d7da9ee8"
+  },
+  {
    "source_id": "lib-portwashington",
    "source_uid": "122156@2027-01-20T00:00:00+00:00",
    "title": "RecordTrax Listening Party: \"Endings and Beginnings\"",
@@ -1737,6 +1736,25 @@
    "id": "ce1f382c98dcda39"
   },
   {
+   "source_id": "lib-harborfields",
+   "source_uid": "113782@2027-01-25T22:00:00+00:00",
+   "title": "Suffolk County Working Waterfront Listening Session",
+   "start": "2027-01-25T22:00:00+00:00",
+   "end": "2027-01-26T00:00:00+00:00",
+   "all_day": false,
+   "category": "records",
+   "location": {
+    "name": "Harborfields Public Library",
+    "address": "Harborfields Public Library, Greenlawn, NY",
+    "lat": 40.8711966,
+    "lon": -73.3668394
+   },
+   "url": "https://www.harborfieldslibrary.org/event/suffolk-county-working-waterfront-listening-session-113782",
+   "description": "The purpose of the meeting is to give commercial fishermen, baymen, and oyster growers within the area to provide input on the state of the working waterfront in Suffolk County. This event is not being sponsored by an elected official and is meant for civic purposes.",
+   "source_name": "Harborfields Public Library",
+   "id": "f38d4b77e648c007"
+  },
+  {
    "source_id": "lib-levittown",
    "source_uid": "29581@2027-01-26T23:30:00+00:00",
    "title": "Dungeons & Dragons",
@@ -1985,7 +2003,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "80d0a426-70d4-46ca-a379-dfd99e425c34@2027-01-30T00:00:00-05:00",
+   "source_uid": "805168c7-217b-421d-932e-f5cb3b8b7bbd@2027-01-30T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-30T00:00:00-05:00",
    "end": "2027-01-30T00:00:00-05:00",
@@ -2000,7 +2018,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in January:9, 16, 23, 30, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "92518cada0d2b8a4"
+   "id": "27ff24d330b64624"
   },
   {
    "source_id": "tca",
@@ -2096,6 +2114,25 @@
    "description": "Class laptops are available for the first 9 people. The class is intended for adults, however, children are more than welcome to attend with a parent or guardian present.",
    "source_name": "Oceanside Library",
    "id": "edcb91b913052c10"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "39211@2027-02-04T22:30:00+00:00",
+   "title": "Dungeons & Dragons Sesson # 2",
+   "start": "2027-02-04T22:30:00+00:00",
+   "end": "2027-02-05T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/dungeons-dragons-sesson-2-39211",
+   "description": "Join for an imaginative adventure! Choose between Monday night or Thursday night sessions.",
+   "source_name": "Levittown Public Library",
+   "id": "52605662c4ea1893"
   },
   {
    "source_id": "lib-syosset",
@@ -2305,6 +2342,25 @@
    "description": "Calling all Otakus, come hang out to talk about all things anime and manga. Activities, crafts and refreshments will be provided.",
    "source_name": "John Jermain Memorial Library",
    "id": "60e557f2c466a1f4"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "39212@2027-02-11T22:30:00+00:00",
+   "title": "Dungeons & Dragons Sesson # 2",
+   "start": "2027-02-11T22:30:00+00:00",
+   "end": "2027-02-12T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/dungeons-dragons-sesson-2-39212",
+   "description": "Join for an imaginative adventure! Choose between Monday night or Thursday night sessions.",
+   "source_name": "Levittown Public Library",
+   "id": "014795b25359fe67"
   },
   {
    "source_id": "lib-lindenhurst",
@@ -2630,6 +2686,25 @@
    "id": "bdf6fe0a062e8e8f"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "39213@2027-02-18T22:30:00+00:00",
+   "title": "Dungeons & Dragons Sesson # 2",
+   "start": "2027-02-18T22:30:00+00:00",
+   "end": "2027-02-19T01:30:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/dungeons-dragons-sesson-2-39213",
+   "description": "Join for an imaginative adventure! Choose between Monday night or Thursday night sessions.",
+   "source_name": "Levittown Public Library",
+   "id": "e10c697f3f0a4953"
+  },
+  {
    "source_id": "lib-sayville",
    "source_uid": "92923@2027-02-19T00:00:00+00:00",
    "title": "Great South Bay Audubon Society",
@@ -2688,7 +2763,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "db9e5dff-9e15-43e8-9df6-8faf8892639f@2027-02-20T06:00:00-05:00",
+   "source_uid": "70672ae7-71ad-4799-905b-7b019f2cfd43@2027-02-20T06:00:00-05:00",
    "title": "Nassau Reptile Expo",
    "start": "2027-02-20T06:00:00-05:00",
    "end": "2027-02-20T06:00:01-05:00",
@@ -2703,7 +2778,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Saturday, February 20th 9:30 am - 4:00 pm Admission includes access to the Cradle of Aviation Museum galleries and Nassau Reptile Expo. The Expo features over 175 tables of reptile, amphibian, and invertebrate breeders and supply vendors. Please note: Tickets are NOT available through the Cradle of Aviation Museum. To purchase tickets, please visit the link below. <b>Please note: Museum Library passes are not valid for this special even",
    "source_name": "Cradle of Aviation Museum",
-   "id": "e85bd6c8cdc047c0"
+   "id": "3289063c8b2fad3a"
   },
   {
    "source_id": "lib-eastislip",
@@ -2929,7 +3004,7 @@
     "lon": -73.0664401
    },
    "url": "https://portjeff.librarycalendar.com/event/seers-pond-winter-hike-38930",
-   "description": "",
+   "description": "Join author Lee McAllister as we hike the serene pine barrens and scenic ponds in the area. The hike will be about 3 miles with traverse rolling woods and is moderately difficult. Meet at the Spinney Road parking lot off Rte 24 in Flanders, 4.25 miles south of the rotary (traffic circle) on the right side. Light hiking boots and dressing in layers is recommended. Meet about 15 minutes before the 10am start.",
    "source_name": "Port Jefferson Free Library",
    "id": "d97f3139f081a9ca"
   },
@@ -2973,7 +3048,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "725cd624-0419-47cb-b209-9dcfb7cfa356@2027-03-07T12:00:00-05:00",
+   "source_uid": "f27f3489-5623-4b6b-98eb-e51339966398@2027-03-07T12:00:00-05:00",
    "title": "Long Island Family Camp Fair & Activity Expo",
    "start": "2027-03-07T12:00:00-05:00",
    "end": "2027-03-07T15:00:00-05:00",
@@ -2988,7 +3063,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Long Island Family Camp Fair & Activity Expo returns to the Cradle of Aviation Atrium on Sun, March 7, from 12 pm to 3 pm. Admission is FREE. Please note: museum galleries and planetarium shows require separate admission. Admission is free, but registration is required to secure a spot. <b>Tickets are not available through the Cradle of Aviation Museum.</b>",
    "source_name": "Cradle of Aviation Museum",
-   "id": "c1d42d60cb6f714c"
+   "id": "281847c43350b60b"
   },
   {
    "source_id": "lib-brentwood",
@@ -3084,6 +3159,25 @@
    "description": "Doug Cioffi and Marina Horan lead a talk about birding while showing award winning bird photographs taken by Doug for the Floral Park Centennial Gardens and Bird Sanctuary. This program is an annual gift to the Library from Doug and Marina. They are big supporters of the Library, the Gardens and the Great American Bird Count. Please support them with your attendance! Register on line at the Reference Desk, or call 516 326-6330 beginning February 1st. If you feel you may have difficulty using the",
    "source_name": "Floral Park Public Library",
    "id": "cf278f80d6f45370"
+  },
+  {
+   "source_id": "lib-uniondale",
+   "source_uid": "18769@2027-03-12T21:00:00+00:00",
+   "title": "Manga/Anime Club",
+   "start": "2027-03-12T21:00:00+00:00",
+   "end": "2027-03-12T22:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Uniondale Public Library",
+    "address": "Uniondale Public Library, Uniondale, NY",
+    "lat": 40.7061793,
+    "lon": -73.5928575
+   },
+   "url": "https://uniondale.librarycalendar.com/event/mangaanime-club-librarian-lois-new-day-18769",
+   "description": "Join Ms. Lois and other teens to hang out to watch Anime and talk about your favorite Manga/Anime series.",
+   "source_name": "Uniondale Public Library",
+   "id": "4d444c50ec6573ed"
   },
   {
    "source_id": "book-fairies",
@@ -3201,7 +3295,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "b2d4d125-0b42-45a1-84a1-e32717c2539c@2027-03-20T00:00:00-04:00",
+   "source_uid": "4e176bfc-53ef-461d-bb23-5e5fb8965205@2027-03-20T00:00:00-04:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-03-20T00:00:00-04:00",
    "end": "2027-03-20T00:00:00-04:00",
@@ -3216,7 +3310,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, March 6, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please sel",
    "source_name": "Cradle of Aviation Museum",
-   "id": "e207e5b10c66619a"
+   "id": "2be1897c8a491930"
   },
   {
    "source_id": "lib-farmingdale",
