@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:12:40+00:00",
+ "generated_at": "2026-12-30T21:35:44+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -16,7 +16,7 @@
   },
   "limarc": {
    "ok": true,
-   "count": 30
+   "count": 42
   },
   "li-press": {
    "ok": true,
@@ -44,7 +44,7 @@
   },
   "lib-sachem": {
    "ok": true,
-   "count": 8
+   "count": 9
   },
   "lib-islip": {
    "ok": true,
@@ -64,7 +64,7 @@
   },
   "lib-levittown": {
    "ok": true,
-   "count": 14
+   "count": 17
   },
   "lib-syosset": {
    "ok": true,
@@ -252,7 +252,7 @@
   },
   "lib-northbellmore": {
    "ok": true,
-   "count": 2
+   "count": 0
   },
   "lib-plainedge": {
    "ok": true,
@@ -331,7 +331,7 @@
  "events": [
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "76631bb0-9a67-4db4-9987-bb5501114ffc@2026-12-26T00:00:00-05:00",
+   "source_uid": "d70294da-bb99-47e9-bd50-202ddfc686c8@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -346,64 +346,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "604911a5add8c731"
-  },
-  {
-   "source_id": "lib-northbellmore",
-   "source_uid": "LibCal-20879-17620276@2026-12-28T12:00:00-05:00",
-   "title": "Under the Dome: A Planetarium Adventure Session 1",
-   "start": "2026-12-28T12:00:00-05:00",
-   "end": "2026-12-28T12:50:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "North Bellmore Public Library",
-    "address": "North Bellmore Public Library, North Bellmore, NY",
-    "lat": 40.6892935,
-    "lon": -73.5369169
-   },
-   "url": "https://northbellmorelibrary.libcal.com/event/17620276",
-   "description": "Ages Grades K-3 ONLY! Event Description Get ready for an out-of-this-world adventure! Join us Under the Dome for an exciting planetarium experience where we’ll explore the wonders of space, discover amazing celestial sights, and journey through the universe. *This event will be held at the Newbridge Road Elementary School Registration *Please be mindful of the grade limits, you will be removed if you are outside the grade limits NBPL registration begins on Monday, December 21st at 10 AM Out of D",
-   "source_name": "North Bellmore Public Library",
-   "id": "10b1c497e870774b"
-  },
-  {
-   "source_id": "lib-northbellmore",
-   "source_uid": "LibCal-20879-17864010@2026-12-28T13:00:00-05:00",
-   "title": "Under the Dome: A Planetarium Adventure Session 2",
-   "start": "2026-12-28T13:00:00-05:00",
-   "end": "2026-12-28T13:50:00-05:00",
-   "all_day": false,
-   "category": "museum",
-   "location": {
-    "name": "North Bellmore Public Library",
-    "address": "North Bellmore Public Library, North Bellmore, NY",
-    "lat": 40.6892935,
-    "lon": -73.5369169
-   },
-   "url": "https://northbellmorelibrary.libcal.com/event/17864010",
-   "description": "Ages Grades 4-8 ONLY! Event Description Get ready for an out-of-this-world adventure! Join us Under the Dome for an exciting planetarium experience where we’ll explore the wonders of space, discover amazing celestial sights, and journey through the universe. This program will be held at Newbridge Road Elementary School Registration *Please be mindful of the grade limits, you will be removed if you are outside the grade limits NBPL registration begins on Monday, December 21st at 10 AM Out of Dist",
-   "source_name": "North Bellmore Public Library",
-   "id": "4cb77eb000708a2c"
-  },
-  {
-   "source_id": "lib-levittown",
-   "source_uid": "28196@2026-12-29T15:30:00+00:00",
-   "title": "Tabletop Game Days",
-   "start": "2026-12-29T15:30:00+00:00",
-   "end": "2026-12-29T20:00:00+00:00",
-   "all_day": false,
-   "category": "computers",
-   "location": {
-    "name": "Levittown Public Library",
-    "address": "Levittown Public Library, Levittown, NY",
-    "lat": 40.7233333,
-    "lon": -73.5297222
-   },
-   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-28196",
-   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
-   "source_name": "Levittown Public Library",
-   "id": "1af8c9bedd27f1bf"
+   "id": "a6741430a8415534"
   },
   {
    "source_id": "lib-sachem",
@@ -445,7 +388,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "c1828db9-c133-4683-8244-565176e4117e@2027-01-02T00:00:00-05:00",
+   "source_uid": "7a802801-d93e-4786-9380-9289588dd00d@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -460,7 +403,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "54e08847dcea3da7"
+   "id": "e818894967f6472f"
   },
   {
    "source_id": "lib-brentwood",
@@ -898,6 +841,25 @@
    "description": "Seeking adventurers for an adult Dungeons & Dragons game. All skill levels welcome! Hosted by local Dungeon Master, Peter M.",
    "source_name": "Franklin Square Public Library",
    "id": "00f5380ea275d659"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-01-12T19:00:00-05:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-01-12T19:00:00-05:00",
+   "end": "2027-01-12T20:00:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "332dcccde4266ed5"
   },
   {
    "source_id": "lib-hamptonbays",
@@ -1641,6 +1603,25 @@
    "id": "d51c76cec23d677e"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "38653@2027-01-26T15:30:00+00:00",
+   "title": "Tabletop Game Days",
+   "start": "2027-01-26T15:30:00+00:00",
+   "end": "2027-01-26T20:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/tabletop-game-days-38653",
+   "description": "Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of friends. Players are welcome to bring their own cards and games.",
+   "source_name": "Levittown Public Library",
+   "id": "ed65b27c5921cdeb"
+  },
+  {
    "source_id": "lib-oceanside",
    "source_uid": "24284@2027-01-27T01:00:00+00:00",
    "title": "D&D for Adults",
@@ -1832,7 +1813,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "4c9c51ee-1606-4f2a-ab30-e8267dd3af77@2027-01-30T00:00:00-05:00",
+   "source_uid": "80a59095-ba70-486e-8921-ef3250dc165b@2027-01-30T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-30T00:00:00-05:00",
    "end": "2027-01-30T00:00:00-05:00",
@@ -1847,7 +1828,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in January:9, 16, 23, 30, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "d5e165dcf91dad35"
+   "id": "d4d53eac6645c6c7"
   },
   {
    "source_id": "tca",
@@ -2152,6 +2133,25 @@
    "description": "Seeking adventurers for an adult Dungeons & Dragons game. All skill levels welcome! Hosted by local Dungeon Master, Peter M.",
    "source_name": "Franklin Square Public Library",
    "id": "1aec7113abeba8c4"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-02-09T19:00:00-05:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-02-09T19:00:00-05:00",
+   "end": "2027-02-09T20:00:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "676024a15f01bcf7"
   },
   {
    "source_id": "lib-oceanside",
@@ -2649,7 +2649,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "9315a2d5-6713-4abe-93b8-ec0e96c0a5d4@2027-02-20T06:00:00-05:00",
+   "source_uid": "54c42732-dc87-418b-b26f-b04345c7b4cb@2027-02-20T06:00:00-05:00",
    "title": "Nassau Reptile Expo",
    "start": "2027-02-20T06:00:00-05:00",
    "end": "2027-02-20T06:00:01-05:00",
@@ -2664,7 +2664,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Saturday, February 20th 9:30 am - 4:00 pm Admission includes access to the Cradle of Aviation Museum galleries and Nassau Reptile Expo. The Expo features over 175 tables of reptile, amphibian, and invertebrate breeders and supply vendors. Please note: Tickets are NOT available through the Cradle of Aviation Museum. To purchase tickets, please visit the link below. <b>Please note: Museum Library passes are not valid for this special even",
    "source_name": "Cradle of Aviation Museum",
-   "id": "10150e711febea3e"
+   "id": "878e0a5d14d42012"
   },
   {
    "source_id": "lib-portjeff",
@@ -2914,6 +2914,25 @@
    "id": "d97f3139f081a9ca"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "37615@2027-03-04T00:30:00+00:00",
+   "title": "LIMARC Meeting",
+   "start": "2027-03-04T00:30:00+00:00",
+   "end": "2027-03-04T03:00:00+00:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/hold-limarc-meeting-37615",
+   "description": "Monthly meeting of the Long Island Mobile Amateur Radio Club - LIMARC",
+   "source_name": "Levittown Public Library",
+   "id": "8871cf7243e62f74"
+  },
+  {
    "source_id": "lib-syosset",
    "source_uid": "58629@2027-03-04T23:00:00+00:00",
    "title": "Long Island Coin club",
@@ -2953,7 +2972,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "7c99ed3b-6d45-464e-afdf-6c7759f532f1@2027-03-07T12:00:00-05:00",
+   "source_uid": "b3436999-23ab-452a-8801-5267cf6aaf6e@2027-03-07T12:00:00-05:00",
    "title": "Long Island Family Camp Fair & Activity Expo",
    "start": "2027-03-07T12:00:00-05:00",
    "end": "2027-03-07T15:00:00-05:00",
@@ -2968,7 +2987,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Long Island Family Camp Fair & Activity Expo returns to the Cradle of Aviation Atrium on Sun, March 7, from 12 pm to 3 pm. Admission is FREE. Please note: museum galleries and planetarium shows require separate admission. Admission is free, but registration is required to secure a spot. <b>Tickets are not available through the Cradle of Aviation Museum.</b>",
    "source_name": "Cradle of Aviation Museum",
-   "id": "b81bb21f0051e12f"
+   "id": "dde4fa75aa90a0b7"
   },
   {
    "source_id": "lib-brentwood",
@@ -3007,6 +3026,25 @@
    "description": "Family Admission: $5 Food and Drink available for Purchase Over 120 Tables of New and Old Trains & Train-Related Items For tables and Pricing, call: David Herman (856-745-8065) or Russ Keil (609-320-3957) Interactive Running Layout, Door Prizes, Fun for Adults & Kids!",
    "source_name": "Train Collectors Association",
    "id": "b9ac3010c3c8f6c0"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-03-09T19:00:00-05:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-03-09T19:00:00-05:00",
+   "end": "2027-03-09T20:00:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "8851803c436a293f"
   },
   {
    "source_id": "limarc",
@@ -3200,7 +3238,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "ac600108-4c9c-450a-96c1-9e7cd8127dfa@2027-03-20T00:00:00-04:00",
+   "source_uid": "dcac1fa0-726b-4e8c-b2da-dad07a1ae374@2027-03-20T00:00:00-04:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-03-20T00:00:00-04:00",
    "end": "2027-03-20T00:00:00-04:00",
@@ -3215,7 +3253,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, March 6, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please sel",
    "source_name": "Cradle of Aviation Museum",
-   "id": "e77b3ea5455968a9"
+   "id": "ff61f2e89154962a"
   },
   {
    "source_id": "lib-farmingdale",
@@ -3235,6 +3273,25 @@
    "description": "Adventure awaits! Enter the world of Dungeons & Dragons, where you’ll create characters, solve puzzles, battle foes, and embark on epic quests. All skill levels welcome, and materials provided!",
    "source_name": "Farmingdale Public Library",
    "id": "a5460510c600bd84"
+  },
+  {
+   "source_id": "lib-sachem",
+   "source_uid": "214152@2027-03-24T23:00:00+00:00",
+   "title": "Anime Night: Paper Standees",
+   "start": "2027-03-24T23:00:00+00:00",
+   "end": "2027-03-25T00:00:00+00:00",
+   "all_day": false,
+   "category": "computers",
+   "location": {
+    "name": "Sachem Public Library",
+    "address": "Sachem Public Library, Holbrook, NY",
+    "lat": 40.799376,
+    "lon": -73.0697738
+   },
+   "url": "https://sachem.librarycalendar.com/event/anime-night-paper-standees-214152",
+   "description": "Watch anime and make a standee of your favorite character out of paper!",
+   "source_name": "Sachem Public Library",
+   "id": "f1e8c4ed4191a7c1"
   },
   {
    "source_id": "lib-portjeff",
@@ -3349,6 +3406,25 @@
    "description": "[vc_row][vc_column][vc_column_text]Register For April Book Fair Book Fairies hosts monthly Book Fairs for schools and organizations supporting under-resourced areas across Long Island and New York City. Attendees can hand pick an unlimited number of gently used, high-interest, age-appropriate books to support literacy programming.*Schools must have Title I status or have at least 50% of their student body eligible to receive free/reduced lunch. The books will be separated into the following cate",
    "source_name": "The Book Fairies",
    "id": "21fb730755d0e1bc"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-04-13T19:00:00-04:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-04-13T19:00:00-04:00",
+   "end": "2027-04-13T20:00:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "80092e20165bcd0b"
   },
   {
    "source_id": "limarc",
@@ -3522,6 +3598,25 @@
    "id": "1e4de340a9ef3958"
   },
   {
+   "source_id": "lib-levittown",
+   "source_uid": "37616@2027-05-05T23:30:00+00:00",
+   "title": "LIMARC Meeting",
+   "start": "2027-05-05T23:30:00+00:00",
+   "end": "2027-05-06T02:00:00+00:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/hold-limarc-meeting-37616",
+   "description": "Monthly meeting of the Long Island Mobile Amateur Radio Club - LIMARC",
+   "source_name": "Levittown Public Library",
+   "id": "7755aa8260630d06"
+  },
+  {
    "source_id": "limarc",
    "source_uid": "4m6e5csimhpm3l7tggq3k9bgvb@google.com@2027-05-08T09:00:00-04:00",
    "title": "VE Test Session",
@@ -3542,6 +3637,25 @@
   },
   {
    "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-05-11T19:00:00-04:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-05-11T19:00:00-04:00",
+   "end": "2027-05-11T20:00:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "f479ee26102fd3cf"
+  },
+  {
+   "source_id": "limarc",
    "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-05-12T19:15:00-04:00",
    "title": "General Meeting",
    "start": "2027-05-12T19:15:00-04:00",
@@ -3558,6 +3672,25 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "8feea692e5c86ad4"
+  },
+  {
+   "source_id": "lib-levittown",
+   "source_uid": "37617@2027-06-02T23:30:00+00:00",
+   "title": "LIMARC Meeting",
+   "start": "2027-06-02T23:30:00+00:00",
+   "end": "2027-06-03T02:00:00+00:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "Levittown Public Library",
+    "address": "Levittown Public Library, Levittown, NY",
+    "lat": 40.7233333,
+    "lon": -73.5297222
+   },
+   "url": "https://levittown.librarycalendar.com/event/hold-limarc-meeting-37617",
+   "description": "Monthly meeting of the Long Island Mobile Amateur Radio Club - LIMARC",
+   "source_name": "Levittown Public Library",
+   "id": "fa46e13eb707dc7c"
   },
   {
    "source_id": "tca",
@@ -3596,6 +3729,25 @@
    "description": "[vc_row][vc_column][vc_column_text]Register For June Book Fair Book Fairies hosts monthly Book Fairs for schools and organizations supporting under-resourced areas across Long Island and New York City. Attendees can hand pick an unlimited number of gently used, high-interest, age-appropriate books to support literacy programming.*Schools must have Title I status or have at least 50% of their student body eligible to receive free/reduced lunch. The books will be separated into the following categ",
    "source_name": "The Book Fairies",
    "id": "56eaf1d429963725"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-06-08T19:00:00-04:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-06-08T19:00:00-04:00",
+   "end": "2027-06-08T20:00:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "1893e2673b52645a"
   },
   {
    "source_id": "limarc",
@@ -3675,6 +3827,25 @@
   },
   {
    "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-07-13T19:00:00-04:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-07-13T19:00:00-04:00",
+   "end": "2027-07-13T20:00:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "18711a3995ac0259"
+  },
+  {
+   "source_id": "limarc",
    "source_uid": "628102br2f1e300rr8nqgmope1@google.com@2027-07-14T19:15:00-04:00",
    "title": "General Meeting",
    "start": "2027-07-14T19:15:00-04:00",
@@ -3710,6 +3881,25 @@
    "description": "",
    "source_name": "Vintage Computer Federation",
    "id": "6d012fa2322a8875"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-08-10T19:00:00-04:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-08-10T19:00:00-04:00",
+   "end": "2027-08-10T20:00:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "0a6413c8a89fb8a9"
   },
   {
    "source_id": "limarc",
@@ -3788,6 +3978,25 @@
    "id": "c063aeb27de5491c"
   },
   {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-09-14T19:00:00-04:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-09-14T19:00:00-04:00",
+   "end": "2027-09-14T20:00:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "1f022d36d96bef1f"
+  },
+  {
    "source_id": "tca",
    "source_uid": "27803-1821340800-1821358800@www.tcatrains.org@2027-09-19T08:00:00-04:00",
    "title": "TCA Atlantic Division Train Meet",
@@ -3824,6 +4033,25 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "d4e36f9d8438b358"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-10-12T19:00:00-04:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-10-12T19:00:00-04:00",
+   "end": "2027-10-12T20:00:00-04:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "59efd4190abfbbd2"
   },
   {
    "source_id": "limarc",
@@ -3881,6 +4109,25 @@
    "description": "Family Admission: $5 Food and Drink available for Purchase Over 120 Tables of New and Old Trains & Train-Related Items For tables and Pricing, call: David Herman (856-745-8065) or Russ Keil (609-320-3957) Interactive Running Layout, Door Prizes, Fun for Adults & Kids!",
    "source_name": "Train Collectors Association",
    "id": "cbc7827df264574e"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-11-09T19:00:00-05:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-11-09T19:00:00-05:00",
+   "end": "2027-11-09T20:00:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "2353a785e67b4917"
   },
   {
    "source_id": "limarc",
@@ -3957,6 +4204,25 @@
    "description": "",
    "source_name": "Long Island Mobile Amateur Radio Club",
    "id": "8b61609b1e20855f"
+  },
+  {
+   "source_id": "limarc",
+   "source_uid": "76hg8buosq3ja1lrg57mhe4ts8@google.com@2027-12-14T19:00:00-05:00",
+   "title": "Field Day meeting on Zoom",
+   "start": "2027-12-14T19:00:00-05:00",
+   "end": "2027-12-14T20:00:00-05:00",
+   "all_day": false,
+   "category": "ham-radio",
+   "location": {
+    "name": "LIMARC",
+    "address": "Hicksville, NY",
+    "lat": 40.7695303,
+    "lon": -73.5293246
+   },
+   "url": "https://limarc.org/",
+   "description": "",
+   "source_name": "Long Island Mobile Amateur Radio Club",
+   "id": "847c69c98d1d16ea"
   },
   {
    "source_id": "lib-brentwood",
