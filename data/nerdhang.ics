@@ -7,8 +7,8 @@ BEGIN:VEVENT
 SUMMARY:December Break 2026
 DTSTART;TZID=America/New_York:20261226T000000
 DTEND;TZID=America/New_York:20270103T170000
-DTSTAMP:20261231T180120Z
-UID:bf7547267cc3204a@nerdhang
+DTSTAMP:20270101T182232Z
+UID:255605d6381c62c1@nerdhang
 CATEGORIES:museum
 DESCRIPTION:<b>Discover the wonders of the universe this December Break at
   the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspire
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons and Dragons
 DTSTART:20270102T230000Z
 DTEND:20270103T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1f1f5d1c41a1a352@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Source: Quogue Library\n\nhttps://quogue.librarycalendar.com/e
@@ -42,8 +42,8 @@ SUMMARY:Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Expe
  rience
 DTSTART;TZID=America/New_York:20270102T000000
 DTEND;TZID=America/New_York:20270102T000000
-DTSTAMP:20261231T180120Z
-UID:72d56057b1cdc3ec@nerdhang
+DTSTAMP:20270101T182232Z
+UID:78ab2a7c3e835cb1@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Join us under the Dome for Pink Floyd: The Dark Side of the Mo
  on Saturday\, January 2\, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pin
@@ -60,10 +60,31 @@ LOCATION:Cradle of Aviation Museum\, Charles Lindbergh Blvd\, Garden City
 URL:https://www.cradleofaviation.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Stargazing at SOFO: Quadrantids Meteor Shower & More
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T180000
+DTSTAMP:20270101T182232Z
+UID:24977756023cba20@nerdhang
+CATEGORIES:museum
+DESCRIPTION:Winter is a great time to observe the night sky\, and SOFO is 
+ a great place to do so! Looking over the old field\, we will have a great 
+ view of constellations\, planets\, and shooting stars! The Quadrantids wil
+ l be at their peak January 3rd & 4th\, so there’s a good chance of seein
+ g some fireballs! Feel free to bring your own food/drinks\, lawn chairs\, 
+ or blankets to complete the experience. Program Leader: Tommy Steinbrecher
+ \, SOFO Environmental Educator For non-members\, there is a $5 fee per per
+ son f\n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.
+ org/calendar/stargazing-at-sofo-quadrantids-meteor-shower-more/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/stargazing-at-sofo-quadrantids-meteor-shower
+ -more/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Anime Night for Adults
 DTSTART:20270104T230000Z
 DTEND:20270105T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:65f52ccc12994d1a@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Watch and discuss your favorite anime\, discover new shows\, o
@@ -77,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:Magic: The Gathering
 DTSTART:20270104T233000Z
 DTEND:20270105T011500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:9d8a3baa85c76ef2@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Magic: The Gathering Do you love playing the trading card game
@@ -95,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:T&M: Alien Bracelets for National Sci-fi Day
 DTSTART:20270104T050000Z
 DTEND:20270104T050000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d658711dfc4b19a1@nerdhang
 CATEGORIES:computers
 DESCRIPTION:AGES 13-17 Craft kits will be released in the Teen Room starti
@@ -114,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:3-D Printer Class Evening
 DTSTART:20270105T013000Z
 DTEND:20270105T023000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:c9a57a766a80a0bd@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Class laptops are available for the first 9 people. The class 
@@ -130,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons (Jan-April)
 DTSTART:20270105T230000Z
 DTEND:20270106T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ff414a8d584bc899@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Dungeons & Dragons with the Quest Masters Guild: Adventurers n
@@ -149,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:D&D Mini Paint Night
 DTSTART:20270107T233000Z
 DTEND:20270108T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:16ae81d18e118116@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Paint your own D&D tabletop mini figure!\n\nSource: Hampton Ba
@@ -164,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Historic Walking Tour with Ava
 DTSTART:20270107T170000Z
 DTEND:20270107T180000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:17541bba6db03977@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:A guided group walking tour of Port Jefferson Village. Meet at
@@ -180,7 +201,7 @@ BEGIN:VEVENT
 SUMMARY:Long Island Coin club
 DTSTART:20270107T230000Z
 DTEND:20270108T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d7b42257b1e7e312@nerdhang
 CATEGORIES:records
 DESCRIPTION:All community group meetings must be open to the public as per
@@ -191,10 +212,29 @@ LOCATION:Syosset Public Library\, Syosset\, NY
 URL:https://syosset.librarycalendar.com/event/long-island-coin-club-58627
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Who's Hungry?
+DTSTART;TZID=America/New_York:20270107T110000
+DTEND;TZID=America/New_York:20270107T110000
+DTSTAMP:20270101T182232Z
+UID:a9cbfbe11fd3b286@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:“Who’s Hungry?” with SOFO is back again this year! Join 
+ us for this FREE hands-on experience and help the staff feed our resident 
+ animals! This will be a weekly activity every Thursday at 11 AM. We’ll f
+ eed different animals each week\, so be sure to join us regularly. This ex
+ perience is appropriate for all ages. It is free for SOFO members and incl
+ uded with museum admission for non-members. Registration is not necessary.
+ \n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/c
+ alendar/whos-hungry/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/whos-hungry/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons (In-Person)
 DTSTART:20270108T223000Z
 DTEND:20270109T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:dbd1374aaa7a3f24@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Adult adventurers of all skill levels are invited to play Dung
@@ -210,7 +250,7 @@ BEGIN:VEVENT
 SUMMARY:3D Printing Innovators
 DTSTART:20270109T190000Z
 DTEND:20270109T194500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:09d1b74278ee476b@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Want to learn to create amazing items with the 3D printer? Joi
@@ -222,10 +262,32 @@ LOCATION:Quogue Library\, Quogue\, NY
 URL:https://quogue.librarycalendar.com/event/3d-printing-innovators-52253
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Bugwatching Buddies: Insect Encounter at the Long Island Aquarium
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T153000
+DTSTAMP:20270101T182232Z
+UID:b95e21399f1b509d@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Join SOFO’s Bugwatching Buddies Club with Moe Kennedy in an 
+ Insect Encounter at the Long Island Aquarium. The aquarium’s trained spe
+ cialists will bring you\, and several of our favorite bugs\, to our educat
+ ion classroom for the opportunity to hold and learn more about bugs like t
+ he Large Devil’s Walking Sticks\, Orchid Mantis\, Leaf Insects\, Giant B
+ eetles\, and more! You won’t see this amazing collection of bugs from al
+ l over the world anywhere else! And don’t be afraid! Our bugs are friend
+ ly\, and no\n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps:/
+ /sofo.org/calendar/bugwatching-buddies-insect-encounter-at-the-long-island
+ -aquarium/
+GEO:40.9168692;-72.6624189
+LOCATION:Riverhead
+URL:https://sofo.org/calendar/bugwatching-buddies-insect-encounter-at-the-
+ long-island-aquarium/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270109T150000Z
 DTEND:20270109T170000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:4ccc2d21f9ddc47a@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Come experience this cooperative fantasy role-playing game wit
@@ -237,10 +299,30 @@ LOCATION:Emma S. Clark Memorial Library\, Setauket\, NY
 URL:https://emmaclark.librarycalendar.com/event/dungeons-dragons-66568
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Seal Cruise\, co-sponsored with CRESLI
+DTSTART;TZID=America/New_York:20270109T120000
+DTEND;TZID=America/New_York:20270109T140000
+DTSTAMP:20270101T182232Z
+UID:e54aca06026991b4@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:For the fourth year in a row\, the Coastal Research and Educat
+ ion Society of Long Island (CRESLI) and the South Fork Natural History Mus
+ eum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a
+  2-hour expedition led by a CRESLI scientist to observe\, photograph\, and
+  collect data on the variety and distribution of seals in Shinnecock Bay. 
+ You will discover the different seal species found in our waters\, along w
+ ith the traits and behaviors that help these animals flourish. Learn abo\n
+ \nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/cal
+ endar/seal-cruise-co-sponsored-with-cresli-26/
+GEO:36.6959378;-77.1586002
+LOCATION:Southampton
+URL:https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-26/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TCA Lone Star Division Train Meet
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T160000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b4ba93df5d15f145@nerdhang
 CATEGORIES:trains
 DESCRIPTION:9–10 AM: Members10 AM–4 PM: Public AdmissionMembers: $5Pub
@@ -255,7 +337,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270109T090000
 DTEND;TZID=America/New_York:20270109T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:c4625f6780e89fd5@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -269,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270110T183000Z
 DTEND:20270110T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:34527c310644199e@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Journey on a side quest story. See Khan for help to build your
@@ -283,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:January Book Fair
 DTSTART;TZID=America/New_York:20270110T093000
 DTEND;TZID=America/New_York:20270110T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:e0fe6a025e9300bc@nerdhang
 CATEGORIES:records
 DESCRIPTION:[vc_row][vc_column][vc_column_text]Register For January Book F
@@ -303,7 +385,7 @@ BEGIN:VEVENT
 SUMMARY:Anime Night for Adults
 DTSTART:20270111T230000Z
 DTEND:20270112T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8cdb34e8f9414278@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Watch and discuss your favorite anime\, discover new shows\, o
@@ -317,7 +399,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270111T230000Z
 DTEND:20270112T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:9d4bb885883c7dc7@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Come play Dungeons & Dragons with some of the best game master
@@ -333,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons - Winter Campaign with DM Eric
 DTSTART:20270111T233000Z
 DTEND:20270112T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1ffbe3caf43768a1@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Sign up once and continue on your quest for 3 months. DM Eric 
@@ -354,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:Light Up the Night Sky: The Legend of Orion!
 DTSTART:20270111T214500Z
 DTEND:20270111T223000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1a3e76edbae17e93@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Discover the legendary story of Orion the Hunter and learn how
@@ -372,7 +454,7 @@ BEGIN:VEVENT
 SUMMARY:Old Fashioned Shipwreck Stew (421)
 DTSTART:20270111T230000Z
 DTEND:20270112T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7795c796cba540a4@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Join Chef Rob for a stew with ground sirloin\, corn\, beans\, 
@@ -389,7 +471,7 @@ BEGIN:VEVENT
 SUMMARY:D&D Dice Paint Night
 DTSTART:20270112T000000Z
 DTEND:20270112T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:954f012398573284@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Learn to paint D&D dice!\n\nSource: Hampton Bays Public Librar
@@ -404,7 +486,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270112T233000Z
 DTEND:20270113T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b9cc77c89a9ebdc1@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join us for a new adventure! Work together to battle monsters 
@@ -418,7 +500,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons for Adults "New Campaign"
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:00f5380ea275d659@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Seeking adventurers for an adult Dungeons & Dragons game. All 
@@ -433,7 +515,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:332dcccde4266ed5@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -446,7 +528,7 @@ BEGIN:VEVENT
 SUMMARY:Magic: The Gathering 101
 DTSTART:20270112T203000Z
 DTEND:20270112T213000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:077096c64c2ca721@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Come play Magic: The Gathering with friends\, whether you've b
@@ -463,7 +545,7 @@ BEGIN:VEVENT
 SUMMARY:Robotic Arm Lab
 DTSTART:20270112T230000Z
 DTEND:20270113T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:48b9b22902c5e9a9@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Build and operate a robotic arm using CyberBrick electronics a
@@ -478,7 +560,7 @@ BEGIN:VEVENT
 SUMMARY:Sal St. George - History of TV Game Shows
 DTSTART;TZID=America/New_York:20270112T140000
 DTEND;TZID=America/New_York:20270112T150000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:371ffdeaaab50ba0@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Since the birth of television\, game shows have been a popular
@@ -497,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:Tabletop Game Days
 DTSTART:20270112T153000Z
 DTEND:20270112T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ba8cf304181e7b86@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of f
@@ -512,7 +594,7 @@ BEGIN:VEVENT
 SUMMARY:D&D for Adults
 DTSTART:20270113T010000Z
 DTEND:20270113T030000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:157482a20aa5472e@nerdhang
 CATEGORIES:computers
 DESCRIPTION:The Oceanside Public Library is pleased to bring its patrons t
@@ -530,7 +612,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270113T191500
 DTEND;TZID=America/New_York:20270113T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b7ffac508395fb2d@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -543,7 +625,7 @@ BEGIN:VEVENT
 SUMMARY:Anime Club
 DTSTART;TZID=America/New_York:20270114T170000
 DTEND;TZID=America/New_York:20270114T180000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7820efdfa7b0a4e0@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Calling all Otakus\, come hang out to talk about all things an
@@ -558,7 +640,7 @@ BEGIN:VEVENT
 SUMMARY:Intro to 3D Printing
 DTSTART:20270114T000000Z
 DTEND:20270114T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:463893bebd0311d3@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Explore the basics of 3D printing and learn how to submit requ
@@ -573,10 +655,28 @@ LOCATION:Comsewogue Public Library\, Port Jefferson Station\, NY
 URL:https://comsewogue.librarycalendar.com/event/intro-3d-printing-43530
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Who's Hungry?
+DTSTART;TZID=America/New_York:20270114T110000
+DTEND;TZID=America/New_York:20270114T110000
+DTSTAMP:20270101T182232Z
+UID:5d2f5b577dadfb1b@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Join us for this FREE hands-on experience and help the staff f
+ eed our resident animals! This will be a weekly activity every Thursday at
+  11 AM. We’ll feed different animals each week\, so be sure to join us r
+ egularly. This experience is appropriate for all ages. It is free for SOFO
+  members and included with museum admission for non-members. Registration 
+ is not necessary.\n\nSource: South Fork Natural History Museum (SoFo)\n\nh
+ ttps://sofo.org/calendar/whos-hungry-2/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/whos-hungry-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons (In-Person)
 DTSTART:20270115T223000Z
 DTEND:20270116T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b1fcaf48a3f06e0a@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Adult adventurers of all skill levels are invited to play Dung
@@ -589,10 +689,30 @@ URL:https://sachem.librarycalendar.com/event/adult-dungeons-dragons-person
  -193580
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Owl Walk with Aidan Perkins
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T180000
+DTSTAMP:20270101T182232Z
+UID:527638664dd8cdb8@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Learn about and possibly experience the owls of Long Island du
+ ring this unique program. We will begin with a short presentation going ov
+ er the species of owls that can be found on Long Island\, their sounds\, a
+ nd what habitats to find them in. Afterward\, we will make a short drive t
+ o Sagg Swamp\, where we will attempt to call in some owls like the Eastern
+  Screech Owl and Great Horned Owl. Feel free to bring flashlights. Program
+  Leader: Aidan Perkins\, SOFO Naturalist This program is for adults and c
+ \n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/c
+ alendar/owl-walk-with-aidan-perkins/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/owl-walk-with-aidan-perkins/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Retro Gaming Night at Syosset Public Library
 DTSTART:20270115T233000Z
 DTEND:20270116T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:10529f5aec8785b0@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join us for an evening of retro arcade and board games hosted 
@@ -608,7 +728,7 @@ BEGIN:VEVENT
 SUMMARY:TableTop Games Nights
 DTSTART:20270115T230000Z
 DTEND:20270116T014500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:dc8138d1de39370a@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Register you and your friends. Four-person registration limit.
@@ -625,7 +745,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyl Collectors Club @ Long Beach Coffee & Tee
 DTSTART:20270115T000000Z
 DTEND:20270115T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b56e52a1859f86a9@nerdhang
 CATEGORIES:records
 DESCRIPTION:Share your love of vinyl with fellow collectors! Bring a recor
@@ -643,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270116T170000Z
 DTEND:20270116T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:584539535a5566ae@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Transform yourself into a powerful hero and join us for an epi
@@ -658,10 +778,50 @@ URL:https://centermoriches.librarycalendar.com/event/dungeons-dragons-1942
  4
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Seal Advocacy Workshop with NYMRC
+DTSTART;TZID=America/New_York:20270117T110000
+DTEND;TZID=America/New_York:20270117T120000
+DTSTAMP:20270101T182232Z
+UID:e1026c9e13efc4e8@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Learn about the seals of New York – including what is normal
+  behavior\, challenges they face\, the Marine Mammal Protection Act\, and 
+ how you can help educate others! Our goal for the seal advocacy training i
+ s to empower members of the public in their knowledge of seals\, proper be
+ havior around seals\, as well as concerning seal behaviors. Our hope is th
+ at with more seal advocates in seal haul-out areas\, there will be less hu
+ man interaction and harassment cases due to the spread of knowledge! Works
+ ho\n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org
+ /calendar/seal-advocacy-workshop-with-nymrc/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/seal-advocacy-workshop-with-nymrc/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Seal Cruise\, co-sponsored with CRESLI
+DTSTART;TZID=America/New_York:20270117T090000
+DTEND;TZID=America/New_York:20270117T110000
+DTSTAMP:20270101T182232Z
+UID:e9446ba043364213@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:For the fourth year in a row\, the Coastal Research and Educat
+ ion Society of Long Island (CRESLI) and the South Fork Natural History Mus
+ eum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a
+  2-hour expedition led by a CRESLI scientist to observe\, photograph\, and
+  collect data on the variety and distribution of seals in Shinnecock Bay. 
+ You will discover the different seal species found in our waters\, along w
+ ith the traits and behaviors that help these animals flourish. Learn abo\n
+ \nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/cal
+ endar/seal-cruise-co-sponsored-with-cresli-27/
+GEO:36.6959378;-77.1586002
+LOCATION:Southampton
+URL:https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-27/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TCA Atlantic Division Train Meet
 DTSTART;TZID=America/New_York:20270117T080000
 DTEND;TZID=America/New_York:20270117T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1c7686b75a91552c@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Family Admission: $5 Food and Drink available for Purchase Ove
@@ -679,7 +839,7 @@ BEGIN:VEVENT
 SUMMARY:Adult Dungeons and Dragons
 DTSTART:20270118T230000Z
 DTEND:20270119T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d483889ff97cb082@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Veterans and novices are welcome. Create a character and bring
@@ -695,7 +855,7 @@ BEGIN:VEVENT
 SUMMARY:Magic: The Gathering
 DTSTART:20270118T233000Z
 DTEND:20270119T011500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cc73cdb8b4251384@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Magic: The Gathering Do you love playing the trading card game
@@ -713,7 +873,7 @@ BEGIN:VEVENT
 SUMMARY:Book Fair (Barbara Gannon)
 DTSTART:20270119T050000Z
 DTEND:20270129T050000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ffc03e6a5b6153d0@nerdhang
 CATEGORIES:records
 DESCRIPTION:Book Fair\n\nSource: Massapequa Public Library\n\nhttps://mass
@@ -727,7 +887,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270119T233000Z
 DTEND:20270120T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:392b3a2fe0bbd636@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join us for a new adventure! Work together to battle monsters 
@@ -741,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:Suffolk County Working Waterfront Listening Session
 DTSTART:20270119T220000Z
 DTEND:20270120T000000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:2bee4778f0386ab5@nerdhang
 CATEGORIES:records
 DESCRIPTION:The purpose of the meeting to have commercial fishermen\, baym
@@ -759,7 +919,7 @@ BEGIN:VEVENT
 SUMMARY:Tabletop Game Days
 DTSTART:20270119T153000Z
 DTEND:20270119T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:3d85ac26d7da9ee8@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of f
@@ -774,7 +934,7 @@ BEGIN:VEVENT
 SUMMARY:RecordTrax Listening Party: "Endings and Beginnings"
 DTSTART:20270120T000000Z
 DTEND:20270120T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:31c707ecad255aef@nerdhang
 CATEGORIES:records
 DESCRIPTION:Join Tony Traguardo and Jack Warren for this month's meeting o
@@ -796,7 +956,7 @@ BEGIN:VEVENT
 SUMMARY:Anime Night: Anime Journaling
 DTSTART:20270121T000000Z
 DTEND:20270121T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b5ffc30ea97d6a8e@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Use old magazines and craft supplies to start a journal about 
@@ -808,10 +968,49 @@ URL:https://sachem.librarycalendar.com/event/anime-night-anime-journaling-
  208855
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Full Wolf Super Moon Hike
+DTSTART;TZID=America/New_York:20270121T170000
+DTEND;TZID=America/New_York:20270121T180000
+DTSTAMP:20270101T182232Z
+UID:e9cbfb178ab9865f@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Legend has it that native tribes related this moon to the nigh
+ ttime howling of wolves. Join us to mark the first of the year’s full mo
+ ons on this leisurely-paced one-hour hike in Vineyard Field\, the field be
+ hind the South Fork Natural History Museum (SOFO). Co-sponsored by Friends
+  of the Long Pond Greenbelt & the South Fork Natural History Museum (SOFO)
+ . Meet at the SOFO Museum parking lot\, 377 Bridgehampton Turnpike\, 200 y
+ ards north of the RR tracks. To register\, email: info@longpondgreenbelt.o
+ \n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/c
+ alendar/full-wolf-super-moon-hike/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/full-wolf-super-moon-hike/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Who's Hungry?
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T110000
+DTSTAMP:20270101T182232Z
+UID:d5f0109703c2b78c@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:“Who’s Hungry?” with SOFO is back again this year! Join 
+ us for this FREE hands-on experience and help the staff feed our resident 
+ animals! This will be a weekly activity every Thursday at 11 AM. We’ll f
+ eed different animals each week\, so be sure to join us regularly. This ex
+ perience is appropriate for all ages. It is free for SOFO members and incl
+ uded with museum admission for non-members. Registration is not necessary.
+ \n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/c
+ alendar/whos-hungry-3/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/whos-hungry-3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270122T223000Z
 DTEND:20270123T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:329f9fcce5e8d557@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Dungeons & Dragons is a collaborative experience that inspires
@@ -829,7 +1028,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons and Dragons: How-To Play
 DTSTART:20270122T000000Z
 DTEND:20270122T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:aa7ab62cafa64e8f@nerdhang
 CATEGORIES:computers
 DESCRIPTION:For grades 6-12\; This is not a Campaign or a One-Shot Learn t
@@ -847,7 +1046,7 @@ BEGIN:VEVENT
 SUMMARY:Great South Bay Audubon Society
 DTSTART:20270122T000000Z
 DTEND:20270122T014500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:5ddc0b997d3eecae@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Membership Meeting\n\nSource: Sayville Library\n\nhttps://www.
@@ -861,7 +1060,7 @@ BEGIN:VEVENT
 SUMMARY:Makerspace Night
 DTSTART:20270122T000000Z
 DTEND:20270122T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cabc6275f8f82cac@nerdhang
 CATEGORIES:makers
 DESCRIPTION:One registration per child.\n\nSource: East Islip Public Libra
@@ -874,7 +1073,7 @@ BEGIN:VEVENT
 SUMMARY:Manga/Anime Club
 DTSTART:20270122T210000Z
 DTEND:20270122T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f0b4a61ab54e55a2@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join Ms. Lois and other teens to hang out to watch Anime and t
@@ -890,7 +1089,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270123T150000Z
 DTEND:20270123T170000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:9417779523493ea0@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Come experience this cooperative fantasy role-playing game wit
@@ -906,7 +1105,7 @@ BEGIN:VEVENT
 SUMMARY:Magic: The Gathering: The Gathering
 DTSTART:20270123T190000Z
 DTEND:20270123T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:9ca2d9331a7632be@nerdhang
 CATEGORIES:computers
 DESCRIPTION:For teens and adults\; In the Casual Commander format (C1-C2 l
@@ -924,7 +1123,7 @@ BEGIN:VEVENT
 SUMMARY:Model Train Show
 DTSTART:20270123T190000Z
 DTEND:20270123T210000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8ddd6fdc97ae2c75@nerdhang
 CATEGORIES:trains
 DESCRIPTION:For children of all ages and their family For children & their
@@ -942,7 +1141,7 @@ BEGIN:VEVENT
 SUMMARY:Montauk Point Bird Walk
 DTSTART:20270123T133000Z
 DTEND:20270123T153000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:6405dd748787d52b@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Join the Montauk Library Bird Club for a morning of birdwatchi
@@ -962,7 +1161,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Southern Division Train Show
 DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T140000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7950d8939670fb70@nerdhang
 CATEGORIES:trains
 DESCRIPTION:• Opens to TCA Members at 9:00 AM• Opens to the Public at 
@@ -980,10 +1179,46 @@ LOCATION:Polish-American Social Club\, 343 NW Prima Vista Blvd\, Port Sain
 URL:https://www.tcatrains.org/event/tca-southern-division-train-show-13/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Winter Waterfowl & Seal Watching Cruise
+DTSTART;TZID=America/New_York:20270123T120000
+DTEND;TZID=America/New_York:20270123T140000
+DTSTAMP:20270101T182232Z
+UID:9ab5dc14bf89d94c@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Venture by boat into the remote areas of Shinnecock Bay aboard
+  Stony Brook University/Southampton’s 45-ft. research vessel\, R/V Pecon
+ ic\, and marvel at the wealth of migratory birds that inhabit the region a
+ t this time of year. We’ll cruise along areas of the salt marsh and flat
+ s that are not visible by land and hopefully witness the activities of a v
+ ariety of winter waterfowl and Harbor Seals. This time of year\, Shinnecoc
+ k Bay hosts thousands of Common Eiders\, all three species of Scoters\, a 
+ var\n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.or
+ g/calendar/winter-waterfowl-seal-watching-cruise/
+GEO:36.6959378;-77.1586002
+LOCATION:Southampton
+URL:https://sofo.org/calendar/winter-waterfowl-seal-watching-cruise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:YES! Presents—Bookbinding a Nature Journal
+DTSTART;TZID=America/New_York:20270123T110000
+DTEND;TZID=America/New_York:20270123T130000
+DTSTAMP:20270101T182232Z
+UID:817e8553286e05b7@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Program Leader: Mare Dianora\, SOFO Young Environmentalists So
+ ciety (YES!) Director This FREE program is for adults and children ages 10
+  and up. Advanced reservations are required for all events. Sign Up Here!
+ \n\nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/c
+ alendar/yes-presents-bookbinding-a-nature-journal/
+GEO:34.1023985;-84.1399906
+LOCATION:SOFO
+URL:https://sofo.org/calendar/yes-presents-bookbinding-a-nature-journal/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons
 DTSTART:20270125T223000Z
 DTEND:20270126T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cf8fc6e4c7fb8b7f@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join us for an imaginative adventure! There is no session on F
@@ -1000,7 +1235,7 @@ BEGIN:VEVENT
 SUMMARY:Anime Night for Adults
 DTSTART:20270125T230000Z
 DTEND:20270126T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:18fbe5e760302544@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Watch and discuss your favorite anime\, discover new shows\, o
@@ -1014,7 +1249,7 @@ BEGIN:VEVENT
 SUMMARY:How to Choose and Use Your Telescope (In Person)
 DTSTART:20270125T230000Z
 DTEND:20270126T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ce1f382c98dcda39@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Daniel Higgins\, owner of AstroWorld Telescopes\, will provide
@@ -1031,7 +1266,7 @@ BEGIN:VEVENT
 SUMMARY:Suffolk County Working Waterfront Listening Session
 DTSTART:20270125T220000Z
 DTEND:20270126T000000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f38d4b77e648c007@nerdhang
 CATEGORIES:records
 DESCRIPTION:The purpose of the meeting is to give commercial fishermen\, b
@@ -1049,7 +1284,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270126T233000Z
 DTEND:20270127T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:a0f37039bba21bd8@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join us for a new adventure! Work together to battle monsters 
@@ -1063,7 +1298,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons for Adults "New Campaign"
 DTSTART;TZID=America/New_York:20270126T180000
 DTEND;TZID=America/New_York:20270126T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:bccd22536adab785@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Seeking adventurers for an adult Dungeons & Dragons game. All 
@@ -1078,7 +1313,7 @@ BEGIN:VEVENT
 SUMMARY:Magic the Gathering: Modern Masters
 DTSTART:20270126T220000Z
 DTEND:20270126T230000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d51c76cec23d677e@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Build a deck and duel.\n\nSource: Port Jefferson Free Library
@@ -1093,7 +1328,7 @@ BEGIN:VEVENT
 SUMMARY:Tabletop Game Days
 DTSTART:20270126T153000Z
 DTEND:20270126T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ed65b27c5921cdeb@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Tuesdays: 10:30 AM to 3:00 PM Join along or bring a group of f
@@ -1108,7 +1343,7 @@ BEGIN:VEVENT
 SUMMARY:D&D for Adults
 DTSTART:20270127T010000Z
 DTEND:20270127T030000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b6a6680f33984a19@nerdhang
 CATEGORIES:computers
 DESCRIPTION:The Oceanside Public Library is pleased to bring its patrons t
@@ -1126,7 +1361,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270127T230000Z
 DTEND:20270128T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:3959a79bacb5e5e6@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Come play Dungeons & Dragons with some of the best game master
@@ -1139,10 +1374,33 @@ LOCATION:East Islip Public Library\, East Islip\, NY
 URL:https://eastislip.librarycalendar.com/event/dungeons-dragons-31683
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:East End Outdoor Nature Education at Elizabeth Morton Federal Wild
+ life Refuge: Ages 10+
+DTSTART;TZID=America/New_York:20270127T130000
+DTEND;TZID=America/New_York:20270127T150000
+DTSTAMP:20270101T182232Z
+UID:7614d7670a02b63a@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:SOFO is offering a monthly program for homeschooling families 
+ with students ages 10+ (middle and high school grades) which will take pla
+ ce on the 4th Wednesday of the month at 1pm. We will enjoy identification 
+ and classification\, nature journaling\, graphing and data collection at v
+ arious locations on Eastern Long Island. Students are encouraged to bring 
+ their own composition notebook for journaling and notes from available fie
+ ld guides. We will continue our adventures on Wednesday January 27\, 20\n
+ \nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/cal
+ endar/east-end-outdoor-nature-education-at-elizabeth-morton-federal-wildli
+ fe-refuge-ages-10/
+GEO:36.6959378;-77.1586002
+LOCATION:Southampton
+URL:https://sofo.org/calendar/east-end-outdoor-nature-education-at-elizabe
+ th-morton-federal-wildlife-refuge-ages-10/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Titanic: Voyage and Legacy
 DTSTART:20270127T230000Z
 DTEND:20270128T000000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:fea4ec0851163def@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Learn the history of the ill-fated ship from its construction 
@@ -1159,7 +1417,7 @@ BEGIN:VEVENT
 SUMMARY:Vinyl Night at Buddha Belly Records
 DTSTART:20270127T220000Z
 DTEND:20270128T000000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:e332a9ace26050cd@nerdhang
 CATEGORIES:records
 DESCRIPTION:Join librarian Peter any time between 5:00 - 7:00pm at Buddha 
@@ -1177,7 +1435,7 @@ BEGIN:VEVENT
 SUMMARY:Book Fair (Barbara Gannon)
 DTSTART:20270129T140000Z
 DTEND:20270129T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:2697081251be0359@nerdhang
 CATEGORIES:records
 DESCRIPTION:Source: Massapequa Public Library\n\nhttps://massapequa.librar
@@ -1191,7 +1449,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270129T223000Z
 DTEND:20270130T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:601f9dc60ad139c0@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Dungeons & Dragons is a collaborative experience that inspires
@@ -1209,7 +1467,7 @@ BEGIN:VEVENT
 SUMMARY:Grab 'N’ Go: History Crafters: Sci-Fi Fun
 DTSTART:20270129T050000Z
 DTEND:20270129T050000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7c4ff9c422671b06@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Take home this kit to celebrate science fiction. Learn about a
@@ -1225,7 +1483,7 @@ BEGIN:VEVENT
 SUMMARY:Sandwiched In with Eco-Photo Explorers - Shackleton's Shipwreck
 DTSTART:20270129T170000Z
 DTEND:20270129T183000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:86ec81423f39ac25@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Antarctica represented the last great adventure in the golden 
@@ -1245,7 +1503,7 @@ BEGIN:VEVENT
 SUMMARY:3D Printing Innovators
 DTSTART:20270130T190000Z
 DTEND:20270130T194500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:80287a5db7d07d79@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Want to learn to create amazing items with the 3D printer? Joi
@@ -1260,7 +1518,7 @@ BEGIN:VEVENT
 SUMMARY:Book Fair (Barbara Gannon)
 DTSTART:20270130T140000Z
 DTEND:20270130T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b66602549b0899b1@nerdhang
 CATEGORIES:records
 DESCRIPTION:Source: Massapequa Public Library\n\nhttps://massapequa.librar
@@ -1275,8 +1533,8 @@ SUMMARY:Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Expe
  rience
 DTSTART;TZID=America/New_York:20270130T000000
 DTEND;TZID=America/New_York:20270130T000000
-DTSTAMP:20261231T180120Z
-UID:5d0e481a7858e91a@nerdhang
+DTSTAMP:20270101T182232Z
+UID:aeb192134f838235@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Join us under the Dome for Pink Floyd: The Dark Side of the Mo
  on Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in 
@@ -1293,10 +1551,30 @@ LOCATION:Cradle of Aviation Museum\, Charles Lindbergh Blvd\, Garden City
 URL:https://www.cradleofaviation.org/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Seal Cruise\, co-sponsored with CRESLI
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T110000
+DTSTAMP:20270101T182232Z
+UID:12a04a0685263054@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:For the fourth year in a row\, the Coastal Research and Educat
+ ion Society of Long Island (CRESLI) and the South Fork Natural History Mus
+ eum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a
+  2-hour expedition led by a CRESLI scientist to observe\, photograph\, and
+  collect data on the variety and distribution of seals in Shinnecock Bay. 
+ You will discover the different seal species found in our waters\, along w
+ ith the traits and behaviors that help these animals flourish. Learn abo\n
+ \nSource: South Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/cal
+ endar/seal-cruise-co-sponsored-with-cresli-28/
+GEO:36.6959378;-77.1586002
+LOCATION:Southampton
+URL:https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-28/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:TCA Keystone Division Early Spring Meet
 DTSTART;TZID=America/New_York:20270130T080000
 DTEND;TZID=America/New_York:20270130T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8bb5a01c67eb5126@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Opens 8 a.m. for Keystone MembersOpens 9 a.m. for Public\n\nSo
@@ -1312,7 +1590,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270131T183000Z
 DTEND:20270131T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:9f362303c9f353b1@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Journey on a side quest story. See Khan for help to build your
@@ -1323,10 +1601,30 @@ LOCATION:Port Jefferson Free Library\, Port Jefferson\, NY
 URL:https://portjeff.librarycalendar.com/event/dungeons-dragons-37678
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Winter Trail Walk\, Montauk
+DTSTART;TZID=America/New_York:20270131T110000
+DTEND;TZID=America/New_York:20270131T110000
+DTSTAMP:20270101T182232Z
+UID:e6e9fd489744c5ab@nerdhang
+CATEGORIES:outdoors
+DESCRIPTION:Join SOFO for a winter walk in Montauk! Learn about some of ou
+ r winter visitors and explore our trails without our summer foliage\, lett
+ ing us see deeper into the woods along the trail! Animal sightings can inc
+ lude seals\, winter birds\, and small mammals. Walk Leader: Rebecca Rogers
+ \, SOFO Environmental Educator This program is for all ages. For non-membe
+ rs\, there is a $5 fee per person for this program. Members are free. Adva
+ nced reservations are required for all events. Sign Up Here!\n\nSource: So
+ uth Fork Natural History Museum (SoFo)\n\nhttps://sofo.org/calendar/winter
+ -trail-walk-montauk/
+GEO:41.0419705;-71.94147
+LOCATION:Montauk
+URL:https://sofo.org/calendar/winter-trail-walk-montauk/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons
 DTSTART:20270201T223000Z
 DTEND:20270202T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:098ccff4f1c819ef@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join us for an imaginative adventure! There is no session on F
@@ -1343,7 +1641,7 @@ BEGIN:VEVENT
 SUMMARY:Magic: The Gathering
 DTSTART:20270201T233000Z
 DTEND:20270202T011500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:4b84d21f316a0109@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Magic: The Gathering Do you love playing the trading card game
@@ -1361,7 +1659,7 @@ BEGIN:VEVENT
 SUMMARY:Manga: Paws and Claws
 DTSTART;TZID=America/New_York:20270201T190000
 DTEND;TZID=America/New_York:20270201T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:9ae8d12e060856b1@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Calling all manga and animal lovers! Bring your favorite manga
@@ -1381,7 +1679,7 @@ BEGIN:VEVENT
 SUMMARY:3-D Printer Class Evening
 DTSTART:20270202T013000Z
 DTEND:20270202T023000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:edcb91b913052c10@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Class laptops are available for the first 9 people. The class 
@@ -1397,7 +1695,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons Sesson # 2
 DTSTART:20270204T223000Z
 DTEND:20270205T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:52605662c4ea1893@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join for an imaginative adventure! Choose between Monday night
@@ -1412,7 +1710,7 @@ BEGIN:VEVENT
 SUMMARY:Long Island Coin club
 DTSTART:20270204T230000Z
 DTEND:20270205T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f2752d36094a40e0@nerdhang
 CATEGORIES:records
 DESCRIPTION:All community group meetings must be open to the public as per
@@ -1426,7 +1724,7 @@ BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons (In-Person)
 DTSTART:20270205T223000Z
 DTEND:20270206T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:249f3cbe1d2bc6c2@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Adult adventurers of all skill levels are invited to play Dung
@@ -1442,7 +1740,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270205T223000Z
 DTEND:20270206T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:603debf853b67a97@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Dungeons & Dragons is a collaborative experience that inspires
@@ -1460,7 +1758,7 @@ BEGIN:VEVENT
 SUMMARY:The Great Backyard Bird Count (Adults)
 DTSTART:20270205T233000Z
 DTEND:20270206T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1fdcbda0c1be912d@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:The GBBC is an annual\, global initiative designed to help sci
@@ -1481,7 +1779,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270206T170000Z
 DTEND:20270206T183000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:bcabeb7e839b513d@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Interested in playing Dungeons & Dragons? Join us for session 
@@ -1496,7 +1794,7 @@ BEGIN:VEVENT
 SUMMARY:February Book Fair
 DTSTART;TZID=America/New_York:20270207T093000
 DTEND;TZID=America/New_York:20270207T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:dfbcc222f3108663@nerdhang
 CATEGORIES:records
 DESCRIPTION:[vc_row][vc_column][vc_column_text]Register For February Book 
@@ -1516,7 +1814,7 @@ BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons
 DTSTART:20270208T223000Z
 DTEND:20270209T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d66e8d75ef9fa292@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join us for an imaginative adventure! There is no session on F
@@ -1533,7 +1831,7 @@ BEGIN:VEVENT
 SUMMARY:Whale Watching with Fish Guy Photos
 DTSTART:20270208T233000Z
 DTEND:20270209T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:586f4e239ae3b212@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Join the Fish Guy for a breathtaking visual journey through hi
@@ -1552,7 +1850,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons for Adults "New Campaign"
 DTSTART;TZID=America/New_York:20270209T180000
 DTEND;TZID=America/New_York:20270209T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1aec7113abeba8c4@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Seeking adventurers for an adult Dungeons & Dragons game. All 
@@ -1567,7 +1865,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270209T190000
 DTEND;TZID=America/New_York:20270209T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:676024a15f01bcf7@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -1580,7 +1878,7 @@ BEGIN:VEVENT
 SUMMARY:D&D for Adults
 DTSTART:20270210T010000Z
 DTEND:20270210T030000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:862df2ff2652199c@nerdhang
 CATEGORIES:computers
 DESCRIPTION:The Oceanside Public Library is pleased to bring its patrons t
@@ -1598,7 +1896,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270210T191500
 DTEND;TZID=America/New_York:20270210T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ca807bee2a7ae108@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -1611,7 +1909,7 @@ BEGIN:VEVENT
 SUMMARY:3D Printing Fun
 DTSTART:20270211T213000Z
 DTEND:20270211T221500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:5f5eda13d3c41c87@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Join us as we learn how to operate a Prusa 3D printer. You wil
@@ -1626,7 +1924,7 @@ BEGIN:VEVENT
 SUMMARY:Anime Club
 DTSTART;TZID=America/New_York:20270211T170000
 DTEND;TZID=America/New_York:20270211T180000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:60e557f2c466a1f4@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Calling all Otakus\, come hang out to talk about all things an
@@ -1641,7 +1939,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons Sesson # 2
 DTSTART:20270211T223000Z
 DTEND:20270212T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:014795b25359fe67@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join for an imaginative adventure! Choose between Monday night
@@ -1656,7 +1954,7 @@ BEGIN:VEVENT
 SUMMARY:Romance Book Fair
 DTSTART:20270211T233000Z
 DTEND:20270212T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:45c49c283994936b@nerdhang
 CATEGORIES:records
 DESCRIPTION:Have you ever wished for a book fair for adults? Join us to sh
@@ -1672,7 +1970,7 @@ BEGIN:VEVENT
 SUMMARY:Great Backyard Bird Count
 DTSTART:20270212T050000Z
 DTEND:20270212T050000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:52b3bf896f943a2a@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Join us in the Great Backyard Bird Count\, a global citizen sc
@@ -1692,7 +1990,7 @@ BEGIN:VEVENT
 SUMMARY:Makerspace Night
 DTSTART:20270212T000000Z
 DTEND:20270212T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:12616029cda3253c@nerdhang
 CATEGORIES:makers
 DESCRIPTION:One registration per child.\n\nSource: East Islip Public Libra
@@ -1705,7 +2003,7 @@ BEGIN:VEVENT
 SUMMARY:TableTop Game Nights
 DTSTART:20270212T230000Z
 DTEND:20270213T014500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:aad35b327f4cb9dc@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Register you and your friends. Four-person registration limit.
@@ -1721,7 +2019,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART;TZID=America/New_York:20270213T103000
 DTEND;TZID=America/New_York:20270213T120000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:755ea9c3fc2d705a@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Grades 4 through 8. (Adults 18 may not attend.) Learn about th
@@ -1737,7 +2035,7 @@ BEGIN:VEVENT
 SUMMARY:Great Backyard Bird Count
 DTSTART:20270213T050000Z
 DTEND:20270213T050000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:e8bdeab7802470c1@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Join us in the Great Backyard Bird Count\, a global citizen sc
@@ -1757,7 +2055,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cf776565c48fe82b@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -1771,7 +2069,7 @@ BEGIN:VEVENT
 SUMMARY:Great Backyard Bird Count
 DTSTART:20270214T050000Z
 DTEND:20270214T050000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:da0bbbb7a35f6fe6@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Join us in the Great Backyard Bird Count\, a global citizen sc
@@ -1791,7 +2089,7 @@ BEGIN:VEVENT
 SUMMARY:Magic the Gathering: Commander
 DTSTART:20270214T183000Z
 DTEND:20270214T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:6be50dc6341aa10f@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Bring a deck or borrow a ready commander deck to duel.\n\nSour
@@ -1806,7 +2104,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons - Winter Campaign with DM Eric
 DTSTART:20270215T233000Z
 DTEND:20270216T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:39573936def969b6@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Sign up once and continue on your quest for 3 months. DM Eric 
@@ -1827,7 +2125,7 @@ BEGIN:VEVENT
 SUMMARY:3-D Printer Hands-On Help & Live Demos
 DTSTART:20270216T000000Z
 DTEND:20270216T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:9363e0175243ea24@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Bring your questions and see or participate in a hands-on demo
@@ -1844,7 +2142,7 @@ BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons (Jan-April)
 DTSTART:20270216T230000Z
 DTEND:20270217T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7b1e145a8e28a143@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Dungeons & Dragons with the Quest Masters Guild: Adventurers n
@@ -1863,7 +2161,7 @@ BEGIN:VEVENT
 SUMMARY:Magic: The Gathering 101
 DTSTART:20270216T203000Z
 DTEND:20270216T213000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:20501f0764d97667@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Come play Magic: The Gathering with friends\, whether you've b
@@ -1880,7 +2178,7 @@ BEGIN:VEVENT
 SUMMARY:RecordTrax Listening Party: "Love Songs"
 DTSTART:20270217T000000Z
 DTEND:20270217T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:21ba5d34ead1846e@nerdhang
 CATEGORIES:records
 DESCRIPTION:Join Tony Traguardo and Jack Warren for this month's meeting o
@@ -1901,7 +2199,7 @@ BEGIN:VEVENT
 SUMMARY:Retro Gaming with Mr. Po and Mr. Oh
 DTSTART:20270217T190000Z
 DTEND:20270217T203000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1a2c254ce4e6f4ac@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Try some retro games from the old times with Mr. Po and Mr. Oh
@@ -1917,7 +2215,7 @@ BEGIN:VEVENT
 SUMMARY:Anime Night: Isekai
 DTSTART:20270218T000000Z
 DTEND:20270218T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:fc77c66a8ecf1ca2@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Hang out and watch an isekai anime!\n\nSource: Sachem Public L
@@ -1931,7 +2229,7 @@ BEGIN:VEVENT
 SUMMARY:DIY Mugs with EMPL Makerspace Mug Press
 DTSTART;TZID=America/New_York:20270218T133000
 DTEND;TZID=America/New_York:20270218T143000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:bdf6fe0a062e8e8f@nerdhang
 CATEGORIES:makers
 DESCRIPTION:The EMPL Makerspace is officially open! Come work with the lib
@@ -1951,7 +2249,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons Sesson # 2
 DTSTART:20270218T223000Z
 DTEND:20270219T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:e10c697f3f0a4953@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join for an imaginative adventure! Choose between Monday night
@@ -1966,7 +2264,7 @@ BEGIN:VEVENT
 SUMMARY:Great South Bay Audubon Society
 DTSTART:20270219T000000Z
 DTEND:20270219T014500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:87a512f584f0b5f5@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Membership Meeting\n\nSource: Sayville Library\n\nhttps://www.
@@ -1980,7 +2278,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270220T170000Z
 DTEND:20270220T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:47c1a8e36da153e3@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Transform yourself into a powerful hero and join us for an epi
@@ -1998,7 +2296,7 @@ BEGIN:VEVENT
 SUMMARY:Full Moon Walk at Downs Farm
 DTSTART:20270220T213000Z
 DTEND:20270220T223000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:e6f63f1c64e46ecb@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:FULL MOON WALK AT DOWN'S FARM Saturday\, February 20\, 4:30pm 
@@ -2019,8 +2317,8 @@ BEGIN:VEVENT
 SUMMARY:Nassau Reptile Expo
 DTSTART;TZID=America/New_York:20270220T060000
 DTEND;TZID=America/New_York:20270220T060001
-DTSTAMP:20261231T180120Z
-UID:942a613e3d5b3a91@nerdhang
+DTSTAMP:20270101T182232Z
+UID:1eea35ac234e9e23@nerdhang
 CATEGORIES:museum
 DESCRIPTION:<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Sa
  turday\, February 20th 9:30 am - 4:00 pm Admission includes access to the 
@@ -2039,7 +2337,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270221T183000Z
 DTEND:20270221T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f97d244030f2f703@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Journey on a side quest story. See Khan for help to build your
@@ -2053,7 +2351,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART:20270222T230000Z
 DTEND:20270223T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b7c7e8ddaafe601e@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Come play Dungeons & Dragons with some of the best game master
@@ -2070,7 +2368,7 @@ BEGIN:VEVENT
 SUMMARY:Great Backyard Bird Count
 DTSTART:20270222T211500Z
 DTEND:20270222T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b0fb7a7b556ca970@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Gr. K-2 Discover the birds in your backyard\, then create a bi
@@ -2086,7 +2384,7 @@ BEGIN:VEVENT
 SUMMARY:WALKING TOUR OF DIKE SYSTEM
 DTSTART:20270222T190000Z
 DTEND:20270222T203000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:762d5087967b283a@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:WALKING TOUR OF DIKE SYSTEM Monday\, February 22 at 2:00pm Reg
@@ -2107,7 +2405,7 @@ BEGIN:VEVENT
 SUMMARY:Great Backyard Bird Count
 DTSTART:20270224T211500Z
 DTEND:20270224T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:276739d03a415012@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Gr. 3-5 Discover the birds in your backyard\, then create a bi
@@ -2123,7 +2421,7 @@ BEGIN:VEVENT
 SUMMARY:Historic Walking Tour with Ava
 DTSTART:20270225T170000Z
 DTEND:20270225T180000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:53a5f7e12204697d@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:A guided group walking tour of Port Jefferson Village. Meet at
@@ -2139,7 +2437,7 @@ BEGIN:VEVENT
 SUMMARY:Manga/Anime Club
 DTSTART:20270226T210000Z
 DTEND:20270226T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:52a9289c51b8414e@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join Ms. Lois and other teens to hang out to watch Anime and t
@@ -2155,7 +2453,7 @@ BEGIN:VEVENT
 SUMMARY:Dungeons & Dragons
 DTSTART;TZID=America/New_York:20270227T103000
 DTEND;TZID=America/New_York:20270227T120000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:6718f1609425d465@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Grades 4 through 8. (Adults 18 may not attend.) Learn about th
@@ -2171,7 +2469,7 @@ BEGIN:VEVENT
 SUMMARY:Seal Walk at Cupsogue Beach
 DTSTART:20270227T143000Z
 DTEND:20270227T160000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b4b28e4d1ebcce3c@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Learn about over-wintering seals and other wildlife on this gu
@@ -2191,7 +2489,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Southern Division Train Show
 DTSTART;TZID=America/New_York:20270227T090000
 DTEND;TZID=America/New_York:20270227T140000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:033187c3561ee1a5@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Tampa-Bay-Area Show Open to TCA Members at 9:00 a.m.Open to th
@@ -2212,7 +2510,7 @@ BEGIN:VEVENT
 SUMMARY:3-D Printer Class Evening
 DTSTART:20270302T013000Z
 DTEND:20270302T023000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:60323242b50baed4@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Class laptops are available for the first 9 people. The class 
@@ -2228,7 +2526,7 @@ BEGIN:VEVENT
 SUMMARY:Adult Dungeons & Dragons (Jan-April)
 DTSTART:20270302T230000Z
 DTEND:20270303T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:e8e67792001ff4a0@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Dungeons & Dragons with the Quest Masters Guild: Adventurers n
@@ -2247,7 +2545,7 @@ BEGIN:VEVENT
 SUMMARY:Seer's Pond Winter Hike
 DTSTART:20270302T150000Z
 DTEND:20270302T174500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d97f3139f081a9ca@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Join author Lee McAllister as we hike the serene pine barrens 
@@ -2267,7 +2565,7 @@ BEGIN:VEVENT
 SUMMARY:LIMARC Meeting
 DTSTART:20270304T003000Z
 DTEND:20270304T030000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8871cf7243e62f74@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Monthly meeting of the Long Island Mobile Amateur Radio Club -
@@ -2281,7 +2579,7 @@ BEGIN:VEVENT
 SUMMARY:Long Island Coin club
 DTSTART:20270304T230000Z
 DTEND:20270305T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:eac9c0b27b7f5ef4@nerdhang
 CATEGORIES:records
 DESCRIPTION:All community group meetings must be open to the public as per
@@ -2295,7 +2593,7 @@ BEGIN:VEVENT
 SUMMARY:Railroad Museum of Long Island Toy Train Display and Clinic
 DTSTART:20270306T160000Z
 DTEND:20270306T210000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8762e56aa7cb5457@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Do you love toy trains? Then come to the library March 6–7! 
@@ -2314,8 +2612,8 @@ BEGIN:VEVENT
 SUMMARY:Long Island Family Camp Fair & Activity Expo
 DTSTART;TZID=America/New_York:20270307T120000
 DTEND;TZID=America/New_York:20270307T150000
-DTSTAMP:20261231T180120Z
-UID:93619ce3bdd3899b@nerdhang
+DTSTAMP:20270101T182232Z
+UID:c2b20e7d413222ad@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Long Island Family Camp Fair & Activity Expo returns to the Cr
  adle of Aviation Atrium on Sun\, March 7\, from 12 pm to 3 pm. Admission i
@@ -2333,7 +2631,7 @@ BEGIN:VEVENT
 SUMMARY:Railroad Museum of Long Island Toy Train Display and Clinic
 DTSTART:20270307T170000Z
 DTEND:20270307T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b51afc57ad3ce5ff@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Do you love toy trains? Then come to the library March 6–7! 
@@ -2352,7 +2650,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Atlantic Division Train Meet
 DTSTART;TZID=America/New_York:20270307T080000
 DTEND;TZID=America/New_York:20270307T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b9ac3010c3c8f6c0@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Family Admission: $5 Food and Drink available for Purchase Ove
@@ -2370,7 +2668,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270309T190000
 DTEND;TZID=America/New_York:20270309T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8851803c436a293f@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2383,7 +2681,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270310T191500
 DTEND;TZID=America/New_York:20270310T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8688d5c54de007ba@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2396,7 +2694,7 @@ BEGIN:VEVENT
 SUMMARY:Library of Things: Telescope Training
 DTSTART:20270311T000000Z
 DTEND:20270311T013000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cbffc05e60cce033@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Discover how to use the Library of Things telescope to explore
@@ -2414,7 +2712,7 @@ BEGIN:VEVENT
 SUMMARY:Get Birding!
 DTSTART;TZID=America/New_York:20270312T130000
 DTEND;TZID=America/New_York:20270312T140000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cf278f80d6f45370@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Doug Cioffi and Marina Horan lead a talk about birding while s
@@ -2434,7 +2732,7 @@ BEGIN:VEVENT
 SUMMARY:Manga/Anime Club
 DTSTART:20270312T210000Z
 DTEND:20270312T220000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:4d444c50ec6573ed@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Join Ms. Lois and other teens to hang out to watch Anime and t
@@ -2450,7 +2748,7 @@ BEGIN:VEVENT
 SUMMARY:March Book Fair
 DTSTART;TZID=America/New_York:20270313T093000
 DTEND;TZID=America/New_York:20270313T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f67f1a22520927cf@nerdhang
 CATEGORIES:records
 DESCRIPTION:[vc_row][vc_column][vc_column_text]Register For March Book Fai
@@ -2470,7 +2768,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270313T090000
 DTEND;TZID=America/New_York:20270313T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f3b3d68bcc30e841@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2484,7 +2782,7 @@ BEGIN:VEVENT
 SUMMARY:3-D Printer Hands-On Help & Live Demos
 DTSTART:20270315T230000Z
 DTEND:20270316T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:04428affc4ca84fd@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Bring your questions and see or participate in a hands-on demo
@@ -2501,7 +2799,7 @@ BEGIN:VEVENT
 SUMMARY:D&D (5e): Expeditions
 DTSTART:20270316T213000Z
 DTEND:20270317T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f8d49207d119efe9@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Adventure awaits! Enter the world of Dungeons & Dragons\, wher
@@ -2517,7 +2815,7 @@ BEGIN:VEVENT
 SUMMARY:Makerspace Night
 DTSTART:20270318T230000Z
 DTEND:20270319T000000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b43cb54701996b11@nerdhang
 CATEGORIES:makers
 DESCRIPTION:One registration per child.\n\nSource: East Islip Public Libra
@@ -2530,7 +2828,7 @@ BEGIN:VEVENT
 SUMMARY:Hawkins-Mount House Tours
 DTSTART;TZID=America/New_York:20270320T123000
 DTEND;TZID=America/New_York:20270320T163000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b1fe100da28c06d4@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Step back in time with special tours of the historic Hawkins-M
@@ -2551,8 +2849,8 @@ SUMMARY:Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Expe
  rience
 DTSTART;TZID=America/New_York:20270320T000000
 DTEND;TZID=America/New_York:20270320T000000
-DTSTAMP:20261231T180120Z
-UID:5f75207c1d167e59@nerdhang
+DTSTAMP:20270101T182232Z
+UID:00e2515f245214a2@nerdhang
 CATEGORIES:museum
 DESCRIPTION:Join us under the Dome for Pink Floyd: The Dark Side of the Mo
  on Saturday\, March 6\, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Flo
@@ -2572,7 +2870,7 @@ BEGIN:VEVENT
 SUMMARY:D&D (5e): Expeditions
 DTSTART:20270323T213000Z
 DTEND:20270324T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:a5460510c600bd84@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Adventure awaits! Enter the world of Dungeons & Dragons\, wher
@@ -2588,7 +2886,7 @@ BEGIN:VEVENT
 SUMMARY:Anime Night: Paper Standees
 DTSTART:20270324T230000Z
 DTEND:20270325T000000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f1e8c4ed4191a7c1@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Watch anime and make a standee of your favorite character out 
@@ -2603,7 +2901,7 @@ BEGIN:VEVENT
 SUMMARY:3D Printing for Adults
 DTSTART:20270325T230000Z
 DTEND:20270326T000000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:bb13168f4569f720@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Source: Port Jefferson Free Library\n\nhttps://portjeff.librar
@@ -2616,7 +2914,7 @@ BEGIN:VEVENT
 SUMMARY:D&D (5e): Expeditions
 DTSTART:20270330T213000Z
 DTEND:20270331T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:4cbd6f5739060746@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Adventure awaits! Enter the world of Dungeons & Dragons\, wher
@@ -2632,7 +2930,7 @@ BEGIN:VEVENT
 SUMMARY:Vintage Computer Festival East 2027
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cddb32263103f80d@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Source: Vintage Computer Federation\n\nhttps://vcfed.org/event
@@ -2646,7 +2944,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Northern New England Chapter Meet
 DTSTART;TZID=America/New_York:20270403T100000
 DTEND;TZID=America/New_York:20270403T150000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:857e15a8782377dd@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Train show WITH ALL SCALES\, Exhibitor tables\, operating layo
@@ -2666,7 +2964,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270410T090000
 DTEND;TZID=America/New_York:20270410T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:6c7e1370db459cd3@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2680,7 +2978,7 @@ BEGIN:VEVENT
 SUMMARY:April Book Fair
 DTSTART;TZID=America/New_York:20270411T093000
 DTEND;TZID=America/New_York:20270411T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:21fb730755d0e1bc@nerdhang
 CATEGORIES:records
 DESCRIPTION:[vc_row][vc_column][vc_column_text]Register For April Book Fai
@@ -2700,7 +2998,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270413T190000
 DTEND;TZID=America/New_York:20270413T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:80092e20165bcd0b@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2713,7 +3011,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270414T191500
 DTEND;TZID=America/New_York:20270414T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:244af4e83530401a@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2726,7 +3024,7 @@ BEGIN:VEVENT
 SUMMARY:Great South Bay Audubon Society
 DTSTART:20270415T230000Z
 DTEND:20270416T004500Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1f8fdb3b10213851@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Membership Meeting\n\nSource: Sayville Library\n\nhttps://www.
@@ -2740,7 +3038,7 @@ BEGIN:VEVENT
 SUMMARY:New York International Antiquarian Book Fair 2027
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270419
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8b65e63f0fc2a294@nerdhang
 CATEGORIES:records
 DESCRIPTION:Source: ABAA New York International Antiquarian Book Fair\n\nh
@@ -2753,7 +3051,7 @@ BEGIN:VEVENT
 SUMMARY:3-D Printer Hands-On Help & Live Demos
 DTSTART:20270419T230000Z
 DTEND:20270420T010000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:6642516a17383bf4@nerdhang
 CATEGORIES:makers
 DESCRIPTION:Bring your questions and see or participate in a hands-on demo
@@ -2770,7 +3068,7 @@ BEGIN:VEVENT
 SUMMARY:3D Printed Model Train
 DTSTART:20270420T230000Z
 DTEND:20270421T003000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:0498a3a995f358aa@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Build your own battery-powered model train featuring custom 3D
@@ -2785,7 +3083,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Eastern Division York Train Meet
 DTSTART;TZID=America/New_York:20270420T100000
 DTEND;TZID=America/New_York:20270424T160000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:482ea03760f5ea94@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Member Halls (Blue\, Red\, Silver\, & White): Members OnlyFrid
@@ -2806,7 +3104,7 @@ BEGIN:VEVENT
 SUMMARY:Nature Walk / Guided Hike: Mill Pond
 DTSTART;TZID=America/New_York:20270422T100000
 DTEND;TZID=America/New_York:20270422T120000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:446f8f376d9205c2@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Join us for a guided nature hike exploring the north side of M
@@ -2824,7 +3122,7 @@ BEGIN:VEVENT
 SUMMARY:Retro Game Day
 DTSTART:20270424T150000Z
 DTEND:20270424T170000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:5b7de84e6a65a333@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Take a trip back in time and relive the fun of classic video g
@@ -2841,7 +3139,7 @@ BEGIN:VEVENT
 SUMMARY:George Lucas & the Creation of Star Wars!
 DTSTART;TZID=America/New_York:20270427T180000
 DTEND;TZID=America/New_York:20270427T193000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8bee6c07c2fd88c7@nerdhang
 CATEGORIES:computers
 DESCRIPTION:2027 is the 50th anniversary of this sci-fi classic! Featuring
@@ -2860,7 +3158,7 @@ BEGIN:VEVENT
 SUMMARY:May Book Fair
 DTSTART;TZID=America/New_York:20270502T093000
 DTEND;TZID=America/New_York:20270502T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1e4de340a9ef3958@nerdhang
 CATEGORIES:records
 DESCRIPTION:[vc_row][vc_column][vc_column_text]Register For May Book Fair 
@@ -2880,7 +3178,7 @@ BEGIN:VEVENT
 SUMMARY:LIMARC Meeting
 DTSTART:20270505T233000Z
 DTEND:20270506T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7755aa8260630d06@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Monthly meeting of the Long Island Mobile Amateur Radio Club -
@@ -2894,7 +3192,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270508T090000
 DTEND;TZID=America/New_York:20270508T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ae06f383e0a72289@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2908,7 +3206,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270511T190000
 DTEND;TZID=America/New_York:20270511T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f479ee26102fd3cf@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2921,7 +3219,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270512T191500
 DTEND;TZID=America/New_York:20270512T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8feea692e5c86ad4@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2934,7 +3232,7 @@ BEGIN:VEVENT
 SUMMARY:LIMARC Meeting
 DTSTART:20270602T233000Z
 DTEND:20270603T020000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:fa46e13eb707dc7c@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Monthly meeting of the Long Island Mobile Amateur Radio Club -
@@ -2948,7 +3246,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Keystone Division Summer Meet
 DTSTART;TZID=America/New_York:20270605T080000
 DTEND;TZID=America/New_York:20270605T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:438bb01e5ccc55d1@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Opens 8 a.m. for Keystone MembersOpens 9 a.m. for Public\n\nSo
@@ -2963,7 +3261,7 @@ BEGIN:VEVENT
 SUMMARY:June Book Fair
 DTSTART;TZID=America/New_York:20270606T093000
 DTEND;TZID=America/New_York:20270606T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:56eaf1d429963725@nerdhang
 CATEGORIES:records
 DESCRIPTION:[vc_row][vc_column][vc_column_text]Register For June Book Fair
@@ -2983,7 +3281,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270608T190000
 DTEND;TZID=America/New_York:20270608T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1893e2673b52645a@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -2996,7 +3294,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270609T191500
 DTEND;TZID=America/New_York:20270609T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7786e7240d71c886@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3009,7 +3307,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270612T090000
 DTEND;TZID=America/New_York:20270612T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:a1b7601b46fe1a0d@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3023,7 +3321,7 @@ BEGIN:VEVENT
 SUMMARY:Hawkins-Mount House Tours
 DTSTART;TZID=America/New_York:20270710T123000
 DTEND;TZID=America/New_York:20270710T163000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:82cacf422a1bee6d@nerdhang
 CATEGORIES:outdoors
 DESCRIPTION:Step back in time with special tours of the historic Hawkins-M
@@ -3043,7 +3341,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270710T090000
 DTEND;TZID=America/New_York:20270710T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:2bab375a0e4d23eb@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3057,7 +3355,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270713T190000
 DTEND;TZID=America/New_York:20270713T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:18711a3995ac0259@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3070,7 +3368,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270714T191500
 DTEND;TZID=America/New_York:20270714T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ed11db12dff5fa35@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3083,7 +3381,7 @@ BEGIN:VEVENT
 SUMMARY:VCF West 2027
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270802
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:6d012fa2322a8875@nerdhang
 CATEGORIES:computers
 DESCRIPTION:Source: Vintage Computer Federation\n\nhttps://vcfed.org/
@@ -3096,7 +3394,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270810T190000
 DTEND;TZID=America/New_York:20270810T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:0a6413c8a89fb8a9@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3109,7 +3407,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270811T191500
 DTEND;TZID=America/New_York:20270811T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:efe614ddc629b924@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3122,7 +3420,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270814T090000
 DTEND;TZID=America/New_York:20270814T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d755a6175d0dc031@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3136,7 +3434,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20270908T191500
 DTEND;TZID=America/New_York:20270908T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:7c11185c44b66e83@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3149,7 +3447,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20270911T090000
 DTEND;TZID=America/New_York:20270911T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:c063aeb27de5491c@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3163,7 +3461,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20270914T190000
 DTEND;TZID=America/New_York:20270914T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:1f022d36d96bef1f@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3176,7 +3474,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Atlantic Division Train Meet
 DTSTART;TZID=America/New_York:20270919T080000
 DTEND;TZID=America/New_York:20270919T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f53a3441ddd10312@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Family Admission: $5 Food and Drink available for Purchase Ove
@@ -3194,7 +3492,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20271009T090000
 DTEND;TZID=America/New_York:20271009T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d4e36f9d8438b358@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3208,7 +3506,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20271012T190000
 DTEND;TZID=America/New_York:20271012T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:59efd4190abfbbd2@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3221,7 +3519,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20271013T191500
 DTEND;TZID=America/New_York:20271013T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:d03a964e4fa22775@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3234,7 +3532,7 @@ BEGIN:VEVENT
 SUMMARY:York Train Meet: October 2027 Meet
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271024
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:814dbe891f2476ba@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Presented by the Eastern Division\, Train Collectors Associati
@@ -3255,7 +3553,7 @@ BEGIN:VEVENT
 SUMMARY:TCA Atlantic Division Train Meet
 DTSTART;TZID=America/New_York:20271107T080000
 DTEND;TZID=America/New_York:20271107T130000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:cbc7827df264574e@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Family Admission: $5 Food and Drink available for Purchase Ove
@@ -3273,7 +3571,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20271109T190000
 DTEND;TZID=America/New_York:20271109T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:2353a785e67b4917@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3286,7 +3584,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20271110T191500
 DTEND;TZID=America/New_York:20271110T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:0c0fea141d0cae37@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3299,7 +3597,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20271113T090000
 DTEND;TZID=America/New_York:20271113T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:b6ac5df2a1e5bfb5@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3313,7 +3611,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20271208T191500
 DTEND;TZID=America/New_York:20271208T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:f3739ee950b2e368@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3326,7 +3624,7 @@ BEGIN:VEVENT
 SUMMARY:VE Test Session
 DTSTART;TZID=America/New_York:20271211T090000
 DTEND;TZID=America/New_York:20271211T103000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:8b61609b1e20855f@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3340,7 +3638,7 @@ BEGIN:VEVENT
 SUMMARY:Field Day meeting on Zoom
 DTSTART;TZID=America/New_York:20271214T190000
 DTEND;TZID=America/New_York:20271214T200000
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:847c69c98d1d16ea@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3353,7 +3651,7 @@ BEGIN:VEVENT
 SUMMARY:Railroad Museum of Long Island Toy Train Display and Clinic
 DTSTART:20271221T170000Z
 DTEND:20271221T200000Z
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:91aaba8f9e0a0206@nerdhang
 CATEGORIES:trains
 DESCRIPTION:Do you love toy trains? Then come to the library March 6–7! 
@@ -3372,7 +3670,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20280112T191500
 DTEND;TZID=America/New_York:20280112T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:de1afd2b50812ab2@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3385,7 +3683,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20280209T191500
 DTEND;TZID=America/New_York:20280209T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:fbaf13bd8efc3014@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3398,7 +3696,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20280308T191500
 DTEND;TZID=America/New_York:20280308T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:ab7be43fc700a2f4@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3411,7 +3709,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20280412T191500
 DTEND;TZID=America/New_York:20280412T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:c22b83de644facc9@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3424,7 +3722,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20280510T191500
 DTEND;TZID=America/New_York:20280510T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:385e6d37dfff5fd2@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar
@@ -3437,7 +3735,7 @@ BEGIN:VEVENT
 SUMMARY:General Meeting
 DTSTART;TZID=America/New_York:20280614T191500
 DTEND;TZID=America/New_York:20280614T211500
-DTSTAMP:20261231T180120Z
+DTSTAMP:20270101T182232Z
 UID:3794821bab7c0458@nerdhang
 CATEGORIES:ham-radio
 DESCRIPTION:Source: Long Island Mobile Amateur Radio Club\n\nhttps://limar

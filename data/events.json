@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:01:20+00:00",
+ "generated_at": "2027-01-01T18:22:32+00:00",
  "sources": {
   "rmli": {
    "ok": false,
@@ -296,7 +296,7 @@
   },
   "sofo": {
    "ok": true,
-   "count": 0
+   "count": 15
   },
   "li-museum": {
    "ok": true,
@@ -331,7 +331,7 @@
  "events": [
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "ce91e973-1368-461e-981a-49050d99ada3@2026-12-26T00:00:00-05:00",
+   "source_uid": "24bd3981-a4b8-41f6-9466-0197571072f7@2026-12-26T00:00:00-05:00",
    "title": "December Break 2026",
    "start": "2026-12-26T00:00:00-05:00",
    "end": "2027-01-03T17:00:00-05:00",
@@ -346,7 +346,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Discover the wonders of the universe this December Break at the Museum! Enjoy hands-on activities and a cosmic scavenger hunt inspired by NASA's Nancy Grace Roman Space Telescope, plus model trains and more for the whole family. Saturday, December 26, 2026 - Sunday, January 3, 2027</b> Museum: 10 am - 5 pm Activity: 12 pm - 4 pm <hr /> <b>Cosmic Scavenger Hunt</b> Explore the Museum’s galleries in search of eight hidden images inspired by NASA’s Nancy Grace Roman Space Telescope. Follow the c",
    "source_name": "Cradle of Aviation Museum",
-   "id": "bf7547267cc3204a"
+   "id": "255605d6381c62c1"
   },
   {
    "source_id": "lib-quogue",
@@ -369,7 +369,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "9b419433-feb8-4af8-8079-800ee9a44fb7@2027-01-02T00:00:00-05:00",
+   "source_uid": "0331da74-9703-4690-a45b-c509c09c324b@2027-01-02T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-02T00:00:00-05:00",
    "end": "2027-01-02T00:00:00-05:00",
@@ -384,7 +384,26 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, January 2, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please",
    "source_name": "Cradle of Aviation Museum",
-   "id": "72d56057b1cdc3ec"
+   "id": "78ab2a7c3e835cb1"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40544-1798999200-1798999200@sofo.org@2027-01-03T18:00:00-05:00",
+   "title": "Stargazing at SOFO: Quadrantids Meteor Shower & More",
+   "start": "2027-01-03T18:00:00-05:00",
+   "end": "2027-01-03T18:00:00-05:00",
+   "all_day": false,
+   "category": "museum",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/stargazing-at-sofo-quadrantids-meteor-shower-more/",
+   "description": "Winter is a great time to observe the night sky, and SOFO is a great place to do so! Looking over the old field, we will have a great view of constellations, planets, and shooting stars! The Quadrantids will be at their peak January 3rd & 4th, so there’s a good chance of seeing some fireballs! Feel free to bring your own food/drinks, lawn chairs, or blankets to complete the experience. Program Leader: Tommy Steinbrecher, SOFO Environmental Educator For non-members, there is a $5 fee per person f",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "24977756023cba20"
   },
   {
    "source_id": "lib-brentwood",
@@ -539,6 +558,25 @@
    "id": "d7b42257b1e7e312"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40545-1799319600-1799319600@sofo.org@2027-01-07T11:00:00-05:00",
+   "title": "Who's Hungry?",
+   "start": "2027-01-07T11:00:00-05:00",
+   "end": "2027-01-07T11:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/whos-hungry/",
+   "description": "“Who’s Hungry?” with SOFO is back again this year! Join us for this FREE hands-on experience and help the staff feed our resident animals! This will be a weekly activity every Thursday at 11 AM. We’ll feed different animals each week, so be sure to join us regularly. This experience is appropriate for all ages. It is free for SOFO members and included with museum admission for non-members. Registration is not necessary.",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "a9cbfbe11fd3b286"
+  },
+  {
    "source_id": "lib-sachem",
    "source_uid": "193579@2027-01-08T22:30:00+00:00",
    "title": "Adult Dungeons & Dragons (In-Person)",
@@ -577,6 +615,25 @@
    "id": "09d1b74278ee476b"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40546-1799506800-1799508600@sofo.org@2027-01-09T15:00:00-05:00",
+   "title": "Bugwatching Buddies: Insect Encounter at the Long Island Aquarium",
+   "start": "2027-01-09T15:00:00-05:00",
+   "end": "2027-01-09T15:30:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Riverhead",
+    "address": "",
+    "lat": 40.9168692,
+    "lon": -72.6624189
+   },
+   "url": "https://sofo.org/calendar/bugwatching-buddies-insect-encounter-at-the-long-island-aquarium/",
+   "description": "Join SOFO’s Bugwatching Buddies Club with Moe Kennedy in an Insect Encounter at the Long Island Aquarium. The aquarium’s trained specialists will bring you, and several of our favorite bugs, to our education classroom for the opportunity to hold and learn more about bugs like the Large Devil’s Walking Sticks, Orchid Mantis, Leaf Insects, Giant Beetles, and more! You won’t see this amazing collection of bugs from all over the world anywhere else! And don’t be afraid! Our bugs are friendly, and no",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "b95e21399f1b509d"
+  },
+  {
    "source_id": "lib-emmaclark",
    "source_uid": "66568@2027-01-09T15:00:00+00:00",
    "title": "Dungeons & Dragons",
@@ -594,6 +651,25 @@
    "description": "Come experience this cooperative fantasy role-playing game with Dungeon Master (and Librarian) River Rodriguez. No prior experience necessary.",
    "source_name": "Emma S. Clark Memorial Library",
    "id": "4ccc2d21f9ddc47a"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40510-1799496000-1799503200@sofo.org@2027-01-09T12:00:00-05:00",
+   "title": "Seal Cruise, co-sponsored with CRESLI",
+   "start": "2027-01-09T12:00:00-05:00",
+   "end": "2027-01-09T14:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Southampton",
+    "address": "",
+    "lat": 36.6959378,
+    "lon": -77.1586002
+   },
+   "url": "https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-26/",
+   "description": "For the fourth year in a row, the Coastal Research and Education Society of Long Island (CRESLI) and the South Fork Natural History Museum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a 2-hour expedition led by a CRESLI scientist to observe, photograph, and collect data on the variety and distribution of seals in Shinnecock Bay. You will discover the different seal species found in our waters, along with the traits and behaviors that help these animals flourish. Learn abo",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "e54aca06026991b4"
   },
   {
    "source_id": "tca",
@@ -995,6 +1071,25 @@
    "id": "463893bebd0311d3"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40550-1799924400-1799924400@sofo.org@2027-01-14T11:00:00-05:00",
+   "title": "Who's Hungry?",
+   "start": "2027-01-14T11:00:00-05:00",
+   "end": "2027-01-14T11:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/whos-hungry-2/",
+   "description": "Join us for this FREE hands-on experience and help the staff feed our resident animals! This will be a weekly activity every Thursday at 11 AM. We’ll feed different animals each week, so be sure to join us regularly. This experience is appropriate for all ages. It is free for SOFO members and included with museum admission for non-members. Registration is not necessary.",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "5d2f5b577dadfb1b"
+  },
+  {
    "source_id": "lib-sachem",
    "source_uid": "193580@2027-01-15T22:30:00+00:00",
    "title": "Adult Dungeons & Dragons (In-Person)",
@@ -1012,6 +1107,25 @@
    "description": "Adult adventurers of all skill levels are invited to play Dungeons & Dragons 5th Edition run by the Quest Masters Guild.",
    "source_name": "Sachem Public Library",
    "id": "b1fcaf48a3f06e0a"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40553-1800036000-1800036000@sofo.org@2027-01-15T18:00:00-05:00",
+   "title": "Owl Walk with Aidan Perkins",
+   "start": "2027-01-15T18:00:00-05:00",
+   "end": "2027-01-15T18:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/owl-walk-with-aidan-perkins/",
+   "description": "Learn about and possibly experience the owls of Long Island during this unique program. We will begin with a short presentation going over the species of owls that can be found on Long Island, their sounds, and what habitats to find them in. Afterward, we will make a short drive to Sagg Swamp, where we will attempt to call in some owls like the Eastern Screech Owl and Great Horned Owl. Feel free to bring flashlights. Program Leader: Aidan Perkins, SOFO Naturalist This program is for adults and c",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "527638664dd8cdb8"
   },
   {
    "source_id": "lib-syosset",
@@ -1088,6 +1202,44 @@
    "description": "Transform yourself into a powerful hero and join us for an epic journey of mystery and magic where you can meet fellow adventurers, battle monsters, and win treasure. Beginner friendly. This program is for adults only. Bring a pen and paper. CMOR Cardholders only, space is limited.",
    "source_name": "Center Moriches Free Public Library",
    "id": "584539535a5566ae"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40555-1800183600-1800187200@sofo.org@2027-01-17T11:00:00-05:00",
+   "title": "Seal Advocacy Workshop with NYMRC",
+   "start": "2027-01-17T11:00:00-05:00",
+   "end": "2027-01-17T12:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/seal-advocacy-workshop-with-nymrc/",
+   "description": "Learn about the seals of New York – including what is normal behavior, challenges they face, the Marine Mammal Protection Act, and how you can help educate others! Our goal for the seal advocacy training is to empower members of the public in their knowledge of seals, proper behavior around seals, as well as concerning seal behaviors. Our hope is that with more seal advocates in seal haul-out areas, there will be less human interaction and harassment cases due to the spread of knowledge! Worksho",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "e1026c9e13efc4e8"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40511-1800176400-1800183600@sofo.org@2027-01-17T09:00:00-05:00",
+   "title": "Seal Cruise, co-sponsored with CRESLI",
+   "start": "2027-01-17T09:00:00-05:00",
+   "end": "2027-01-17T11:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Southampton",
+    "address": "",
+    "lat": 36.6959378,
+    "lon": -77.1586002
+   },
+   "url": "https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-27/",
+   "description": "For the fourth year in a row, the Coastal Research and Education Society of Long Island (CRESLI) and the South Fork Natural History Museum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a 2-hour expedition led by a CRESLI scientist to observe, photograph, and collect data on the variety and distribution of seals in Shinnecock Bay. You will discover the different seal species found in our waters, along with the traits and behaviors that help these animals flourish. Learn abo",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "e9446ba043364213"
   },
   {
    "source_id": "tca",
@@ -1259,6 +1411,44 @@
    "description": "Use old magazines and craft supplies to start a journal about your favorite anime and manga!",
    "source_name": "Sachem Public Library",
    "id": "b5ffc30ea97d6a8e"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40557-1800550800-1800554400@sofo.org@2027-01-21T17:00:00-05:00",
+   "title": "Full Wolf Super Moon Hike",
+   "start": "2027-01-21T17:00:00-05:00",
+   "end": "2027-01-21T18:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/full-wolf-super-moon-hike/",
+   "description": "Legend has it that native tribes related this moon to the nighttime howling of wolves. Join us to mark the first of the year’s full moons on this leisurely-paced one-hour hike in Vineyard Field, the field behind the South Fork Natural History Museum (SOFO). Co-sponsored by Friends of the Long Pond Greenbelt & the South Fork Natural History Museum (SOFO). Meet at the SOFO Museum parking lot, 377 Bridgehampton Turnpike, 200 yards north of the RR tracks. To register, email: info@longpondgreenbelt.o",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "e9cbfb178ab9865f"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40556-1800529200-1800529200@sofo.org@2027-01-21T11:00:00-05:00",
+   "title": "Who's Hungry?",
+   "start": "2027-01-21T11:00:00-05:00",
+   "end": "2027-01-21T11:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/whos-hungry-3/",
+   "description": "“Who’s Hungry?” with SOFO is back again this year! Join us for this FREE hands-on experience and help the staff feed our resident animals! This will be a weekly activity every Thursday at 11 AM. We’ll feed different animals each week, so be sure to join us regularly. This experience is appropriate for all ages. It is free for SOFO members and included with museum admission for non-members. Registration is not necessary.",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "d5f0109703c2b78c"
   },
   {
    "source_id": "lib-sayville",
@@ -1451,6 +1641,44 @@
    "id": "7950d8939670fb70"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40559-1800705600-1800712800@sofo.org@2027-01-23T12:00:00-05:00",
+   "title": "Winter Waterfowl & Seal Watching Cruise",
+   "start": "2027-01-23T12:00:00-05:00",
+   "end": "2027-01-23T14:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Southampton",
+    "address": "",
+    "lat": 36.6959378,
+    "lon": -77.1586002
+   },
+   "url": "https://sofo.org/calendar/winter-waterfowl-seal-watching-cruise/",
+   "description": "Venture by boat into the remote areas of Shinnecock Bay aboard Stony Brook University/Southampton’s 45-ft. research vessel, R/V Peconic, and marvel at the wealth of migratory birds that inhabit the region at this time of year. We’ll cruise along areas of the salt marsh and flats that are not visible by land and hopefully witness the activities of a variety of winter waterfowl and Harbor Seals. This time of year, Shinnecock Bay hosts thousands of Common Eiders, all three species of Scoters, a var",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "9ab5dc14bf89d94c"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40558-1800702000-1800709200@sofo.org@2027-01-23T11:00:00-05:00",
+   "title": "YES! Presents—Bookbinding a Nature Journal",
+   "start": "2027-01-23T11:00:00-05:00",
+   "end": "2027-01-23T13:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "SOFO",
+    "address": "",
+    "lat": 34.1023985,
+    "lon": -84.1399906
+   },
+   "url": "https://sofo.org/calendar/yes-presents-bookbinding-a-nature-journal/",
+   "description": "Program Leader: Mare Dianora, SOFO Young Environmentalists Society (YES!) Director This FREE program is for adults and children ages 10 and up. Advanced reservations are required for all events. Sign Up Here!",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "817e8553286e05b7"
+  },
+  {
    "source_id": "lib-levittown",
    "source_uid": "38507@2027-01-25T22:30:00+00:00",
    "title": "Adult Dungeons & Dragons",
@@ -1641,6 +1869,25 @@
    "id": "3959a79bacb5e5e6"
   },
   {
+   "source_id": "sofo",
+   "source_uid": "40560-1801054800-1801062000@sofo.org@2027-01-27T13:00:00-05:00",
+   "title": "East End Outdoor Nature Education at Elizabeth Morton Federal Wildlife Refuge: Ages 10+",
+   "start": "2027-01-27T13:00:00-05:00",
+   "end": "2027-01-27T15:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Southampton",
+    "address": "",
+    "lat": 36.6959378,
+    "lon": -77.1586002
+   },
+   "url": "https://sofo.org/calendar/east-end-outdoor-nature-education-at-elizabeth-morton-federal-wildlife-refuge-ages-10/",
+   "description": "SOFO is offering a monthly program for homeschooling families with students ages 10+ (middle and high school grades) which will take place on the 4th Wednesday of the month at 1pm. We will enjoy identification and classification, nature journaling, graphing and data collection at various locations on Eastern Long Island. Students are encouraged to bring their own composition notebook for journaling and notes from available field guides. We will continue our adventures on Wednesday January 27, 20",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "7614d7670a02b63a"
+  },
+  {
    "source_id": "lib-quogue",
    "source_uid": "51671@2027-01-27T23:00:00+00:00",
    "title": "Titanic: Voyage and Legacy",
@@ -1794,7 +2041,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "352f2649-3d4a-4948-803b-b32d05273a99@2027-01-30T00:00:00-05:00",
+   "source_uid": "b7bed295-c3b8-4a8a-97e1-077305bc9aa1@2027-01-30T00:00:00-05:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-01-30T00:00:00-05:00",
    "end": "2027-01-30T00:00:00-05:00",
@@ -1809,7 +2056,26 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Friday in January: January 15 6:00 PM | 7:15 PM | 8:30 PM Saturdays in January:9, 16, 23, 30, 2027: 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. ",
    "source_name": "Cradle of Aviation Museum",
-   "id": "5d0e481a7858e91a"
+   "id": "aeb192134f838235"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40512-1801299600-1801306800@sofo.org@2027-01-30T09:00:00-05:00",
+   "title": "Seal Cruise, co-sponsored with CRESLI",
+   "start": "2027-01-30T09:00:00-05:00",
+   "end": "2027-01-30T11:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Southampton",
+    "address": "",
+    "lat": 36.6959378,
+    "lon": -77.1586002
+   },
+   "url": "https://sofo.org/calendar/seal-cruise-co-sponsored-with-cresli-28/",
+   "description": "For the fourth year in a row, the Coastal Research and Education Society of Long Island (CRESLI) and the South Fork Natural History Museum and Nature Center (SOFO) are co-sponsoring seal cruises! Join us for a 2-hour expedition led by a CRESLI scientist to observe, photograph, and collect data on the variety and distribution of seals in Shinnecock Bay. You will discover the different seal species found in our waters, along with the traits and behaviors that help these animals flourish. Learn abo",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "12a04a0685263054"
   },
   {
    "source_id": "tca",
@@ -1848,6 +2114,25 @@
    "description": "Journey on a side quest story. See Khan for help to build your character ahead of the program.",
    "source_name": "Port Jefferson Free Library",
    "id": "9f362303c9f353b1"
+  },
+  {
+   "source_id": "sofo",
+   "source_uid": "40564-1801393200-1801393200@sofo.org@2027-01-31T11:00:00-05:00",
+   "title": "Winter Trail Walk, Montauk",
+   "start": "2027-01-31T11:00:00-05:00",
+   "end": "2027-01-31T11:00:00-05:00",
+   "all_day": false,
+   "category": "outdoors",
+   "location": {
+    "name": "Montauk",
+    "address": "",
+    "lat": 41.0419705,
+    "lon": -71.94147
+   },
+   "url": "https://sofo.org/calendar/winter-trail-walk-montauk/",
+   "description": "Join SOFO for a winter walk in Montauk! Learn about some of our winter visitors and explore our trails without our summer foliage, letting us see deeper into the woods along the trail! Animal sightings can include seals, winter birds, and small mammals. Walk Leader: Rebecca Rogers, SOFO Environmental Educator This program is for all ages. For non-members, there is a $5 fee per person for this program. Members are free. Advanced reservations are required for all events. Sign Up Here!",
+   "source_name": "South Fork Natural History Museum (SoFo)",
+   "id": "e6e9fd489744c5ab"
   },
   {
    "source_id": "lib-levittown",
@@ -2630,7 +2915,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "37ded4cf-977f-4ac8-b527-1f661b1298b6@2027-02-20T06:00:00-05:00",
+   "source_uid": "c1651894-1cd2-4904-92f2-91db827e6d2a@2027-02-20T06:00:00-05:00",
    "title": "Nassau Reptile Expo",
    "start": "2027-02-20T06:00:00-05:00",
    "end": "2027-02-20T06:00:01-05:00",
@@ -2645,7 +2930,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "<b>Nassau Reptile Expo at the Cradle of Aviation Museum</b> Saturday, February 20th 9:30 am - 4:00 pm Admission includes access to the Cradle of Aviation Museum galleries and Nassau Reptile Expo. The Expo features over 175 tables of reptile, amphibian, and invertebrate breeders and supply vendors. Please note: Tickets are NOT available through the Cradle of Aviation Museum. To purchase tickets, please visit the link below. <b>Please note: Museum Library passes are not valid for this special even",
    "source_name": "Cradle of Aviation Museum",
-   "id": "942a613e3d5b3a91"
+   "id": "1eea35ac234e9e23"
   },
   {
    "source_id": "lib-portjeff",
@@ -2953,7 +3238,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "928bb8f7-3108-41b8-b979-a86116e07697@2027-03-07T12:00:00-05:00",
+   "source_uid": "3d62bc48-b8cf-4369-bf15-28c0770bd6e6@2027-03-07T12:00:00-05:00",
    "title": "Long Island Family Camp Fair & Activity Expo",
    "start": "2027-03-07T12:00:00-05:00",
    "end": "2027-03-07T15:00:00-05:00",
@@ -2968,7 +3253,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Long Island Family Camp Fair & Activity Expo returns to the Cradle of Aviation Atrium on Sun, March 7, from 12 pm to 3 pm. Admission is FREE. Please note: museum galleries and planetarium shows require separate admission. Admission is free, but registration is required to secure a spot. <b>Tickets are not available through the Cradle of Aviation Museum.</b>",
    "source_name": "Cradle of Aviation Museum",
-   "id": "93619ce3bdd3899b"
+   "id": "c2b20e7d413222ad"
   },
   {
    "source_id": "lib-brentwood",
@@ -3219,7 +3504,7 @@
   },
   {
    "source_id": "cradle-of-aviation",
-   "source_uid": "64fdbadd-babf-4090-851b-7775bd91aa47@2027-03-20T00:00:00-04:00",
+   "source_uid": "b5e58a97-61c0-4ec0-8ce9-817f23d373aa@2027-03-20T00:00:00-04:00",
    "title": "Pink Floyd: The Dark Side of the Moon – A 360° Planetarium Experience",
    "start": "2027-03-20T00:00:00-04:00",
    "end": "2027-03-20T00:00:00-04:00",
@@ -3234,7 +3519,7 @@
    "url": "https://www.cradleofaviation.org/",
    "description": "Join us under the Dome for Pink Floyd: The Dark Side of the Moon Saturday, March 6, 20 6:00 PM | 7:15 PM | 8:30 PM Experience Pink Floyd’s iconic 1973 album, The Dark Side of the Moon, in an immersive, full-dome presentation featuring 360° visuals and surround sound. The show brings all 10 tracks to life through imagery inspired by space, time, and the band’s artistic history. Running time is approximately 45 minutes. Please Note: Tickets are sold by performance through Change Worlds. Please sel",
    "source_name": "Cradle of Aviation Museum",
-   "id": "5f75207c1d167e59"
+   "id": "00e2515f245214a2"
   },
   {
    "source_id": "lib-farmingdale",
